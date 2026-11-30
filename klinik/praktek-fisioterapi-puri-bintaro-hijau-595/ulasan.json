@@ -1,6 +1,6 @@
 {
  "rating": 5.0,
- "jumlah": 143,
+ "jumlah": 144,
  "ulasan": [
   {
    "nama": "Mira A.",
@@ -23,7 +23,7 @@
   {
    "nama": "Mukhaya",
    "bintang": 5,
-   "waktu": "sebulan lalu",
+   "waktu": "2 bulan lalu",
    "teks": "Alhamdulillah, dapat rekomen dr temen, suami dan saya fisioterapi disini, semakin sehat dan kuat. Terapisnya detail dan teliti, nyaman tempatnya."
   },
   {
@@ -35,5 +35,5 @@
  ],
  "link": "https://www.google.com/maps?cid=1336049142106396997",
  "tulis": "https://search.google.com/local/writereview?placeid=ChIJC9cWJAD7aS4RRZm3tZ2ZihI",
- "diperbarui": "2026-11-26"
+ "diperbarui": "2026-11-30"
 }
