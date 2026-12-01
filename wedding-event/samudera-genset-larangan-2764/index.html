@@ -315,6 +315,16 @@ h2{font-size:clamp(34px,5.4vw,76px);max-width:16ch}
 .induk__anak p{color:var(--abu);max-width:38ch}
 .induk__anak a{display:inline-block;margin-top:14px;font-weight:700;text-underline-offset:4px}
 @media (max-width:820px){.induk{grid-template-columns:1fr}.induk__anak{flex-direction:column;align-items:flex-start}}
+
+/* video dari lokasi */
+.vid{display:grid;grid-template-columns:.555fr 1.767fr;gap:12px;align-items:start}
+.vid figure{margin:0}
+.vid video{display:block;width:100%;height:auto;border-radius:14px;background:#000}
+.vid .vid--tegak video{aspect-ratio:472/850}
+.vid .vid--lebar video{aspect-ratio:848/480}
+.vid figcaption{margin-top:12px;font-size:15px;color:#4a5676;max-width:48ch}
+.vid figcaption b{display:block;color:var(--tinta);font-size:18px}
+@media (max-width:820px){.vid{grid-template-columns:1fr;gap:28px}.vid .vid--tegak{width:min(100%,340px);margin-inline:auto}}
 </style>
 </head>
 <body>
@@ -356,10 +366,10 @@ h2{font-size:clamp(34px,5.4vw,76px);max-width:16ch}
 
 <section class="hero" id="top" aria-labelledby="judul">
   <div class="hero__media" aria-hidden="true">
-    <video id="heroVideo" muted loop playsinline autoplay preload="auto" poster="img/poster.webp" data-ket='[[0.0, "Genset silent, siap dikirim ke lokasi"], [2.4, "Terpasang di lokasi acara"], [4.8, "Beberapa unit sekaligus untuk acara besar"], [7.2, "AC standing untuk ruang acara"], [9.7, "Meja dan kursi tertata rapi"], [12.1, "Acara siap dimulai"]]' data-ket-p='[[0.0, "Genset silent, siap dikirim ke lokasi"], [2.4, "Terpasang di lokasi acara"], [4.8, "AC standing untuk ruang acara"], [7.2, "Meja dan kursi tertata rapi"], [9.6, "Acara siap dimulai"]]' data-src="video/hero.mp4" data-src-p="video/hero-p.mp4" data-poster-p="img/poster-p.webp"></video>
+    <video id="heroVideo" muted loop playsinline autoplay preload="auto" poster="img/poster.webp" data-ket='[[0.0, "Armada genset kami di lokasi pekerjaan"], [3.4, "Terpasang di lokasi acara"], [5.6, "AC standing untuk ruang acara"], [8.6, "Meja dan kursi tertata rapi"], [10.8, "Acara siap dimulai"]]' data-ket-p='[[0.0, "Armada genset kami di lokasi pekerjaan"], [2.8, "Unit beroda, siap dipindahkan"], [5.6, "AC standing untuk ruang acara"], [8.2, "Disiapkan bersama meja dan kursi"], [10.8, "Acara siap dimulai"]]' data-src="video/hero.mp4" data-src-p="video/hero-p.mp4" data-poster-p="img/poster-p.webp"></video>
   </div>
   <div class="hero__scrim" aria-hidden="true"></div>
-  <p class="hero__ket" id="ket"><b id="ketNo">01 / 06</b><i aria-hidden="true"></i><span id="ketT">Genset silent, siap dikirim ke lokasi</span></p>
+  <p class="hero__ket" id="ket"><b id="ketNo">01 / 05</b><i aria-hidden="true"></i><span id="ketT">Armada genset kami di lokasi pekerjaan</span></p>
   <button class="hero__jeda" id="jeda" type="button" aria-pressed="false"><svg viewBox="0 0 12 12" aria-hidden="true"><rect x="2" y="1" width="3" height="10" fill="currentColor"/><rect x="7" y="1" width="3" height="10" fill="currentColor"/></svg><span>Jeda video</span></button>
   <div class="wrap hero__isi">
     <div>
@@ -551,6 +561,16 @@ h2{font-size:clamp(34px,5.4vw,76px);max-width:16ch}
     </div>
   </div>
   <div class="wrap">
+    <!--video-lokasi-->
+    <div class="dok__kepala muncul" id="video">
+      <h3>Video dari lokasi</h3>
+      <p>Rekaman asli pekerjaan kami. Tekan tombol putar untuk menontonnya.</p>
+    </div>
+    <div class="vid">
+      <figure class="vid--tegak muncul"><video controls playsinline preload="none" poster="img/lokasi-genset.webp" width="472" height="850" aria-label="Video deretan genset Samudera Lefierte di lokasi pekerjaan"><source src="video/lokasi-genset.mp4" type="video/mp4"></video><figcaption><b>Genset di lokasi</b>Beberapa unit genset beserta instalasi kabelnya.</figcaption></figure>
+      <figure class="vid--lebar muncul"><video controls playsinline preload="none" poster="img/lokasi-acara.webp" width="848" height="480" aria-label="Video ruang acara dengan AC standing, meja, dan kursi dari Samudera Lefierte"><source src="video/lokasi-acara.mp4" type="video/mp4"></video><figcaption><b>AC standing dan perlengkapan acara</b>Penataan AC standing, meja, dan kursi, lengkap dengan unit pendingin di luar ruangan.</figcaption></figure>
+    </div>
+    <!--/video-lokasi-->
     <div class="dok__kepala muncul">
       <h3>Dokumentasi pekerjaan kami</h3>
       <p>Foto dari lokasi acara dan gedung yang telah kami tangani.</p>
@@ -742,6 +762,7 @@ h2{font-size:clamp(34px,5.4vw,76px);max-width:16ch}
   }
 })();
 </script>
+<script>/*video-lokasi: hanya satu video bersuara dalam satu waktu*/(function(){var v=[].slice.call(document.querySelectorAll('.vid video'));v.forEach(function(a){a.addEventListener('play',function(){v.forEach(function(b){if(b!==a)b.pause()})})})})();</script>
 <script>/*baqil-buka*/(function(){try{if(navigator.webdriver||/[?&]saya\b/.test(location.search))return;setTimeout(function(){new Image().src="https://baqil-studio.pages.dev/o/buka?h="+location.host+"&p="+encodeURIComponent(location.pathname)},2500)}catch(e){}})()</script>
 </body>
 </html>
