@@ -82,12 +82,13 @@ h2{font-size:clamp(34px,4.6vw,60px);font-weight:800;max-width:16ch}
 .prod:hover figure img{transform:scale(1.04)}
 .prod h3{font-size:24px;font-weight:800;margin-top:18px}
 .prod p{color:var(--abu);font-size:15px;margin-top:6px}
-.prod--info .info{aspect-ratio:3/4;background:var(--grafit);color:#fff;padding:26px 24px;display:flex;flex-direction:column;gap:10px}
-.prod--info h3{margin-top:0;color:#fff}.prod--info p{color:#b9bbc0}
-.prod--info dl{margin-top:auto;border-top:1px solid rgba(255,255,255,.16)}
-.prod--info dl div{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.16);font-size:14.5px}
-.prod--info dd{font-family:var(--j);font-weight:700}
-.prod--info .kecil{font-size:13.5px}
+.panel{margin-top:28px;background:var(--grafit);color:#fff;display:grid;grid-template-columns:1fr 1.2fr;gap:40px;padding:34px 36px;align-items:center}
+.panel h3{font-size:28px;font-weight:800}
+.panel p{color:#b9bbc0;margin-top:8px;max-width:44ch}
+.panel__kode{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+.panel__kode div{padding:6px 18px;border-left:1px solid rgba(255,255,255,.16)}
+.panel__kode dt{font-size:14px;color:#b9bbc0}
+.panel__kode dd{font-family:var(--j);font-weight:700;font-size:18px;margin-top:2px}
 .prod__lain{margin-top:34px;color:var(--abu);font-size:15.5px}
 .prod__lain b{color:var(--tinta)}
 
@@ -95,8 +96,12 @@ h2{font-size:clamp(34px,4.6vw,60px);font-weight:800;max-width:16ch}
 .motif{background:var(--grafit);color:#fff;overflow:hidden}
 .motif h2{color:#fff}.motif .sub{color:#b9bbc0}
 .motif__kepala{display:flex;justify-content:space-between;align-items:end;gap:40px;flex-wrap:wrap}
-.rak{--tepi:max(24px,calc((100vw - var(--maks))/2));margin-top:56px;display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 var(--tepi) 18px;scroll-padding-inline:var(--tepi);scrollbar-width:thin;scrollbar-color:#555 transparent}
+.rak{--tepi:max(24px,calc((100vw - var(--maks))/2));margin-top:24px;display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 var(--tepi) 18px;scroll-padding-inline:var(--tepi);scrollbar-width:thin;scrollbar-color:#555 transparent}
+.filter{display:flex;flex-wrap:wrap;gap:8px;margin-top:36px}
+.filter button{font:inherit;font-size:14.5px;font-weight:600;padding:9px 16px;min-height:40px;border-radius:999px;border:1px solid rgba(255,255,255,.25);background:transparent;color:#d9dadd;cursor:pointer}
+.filter button.on{background:#fff;color:var(--grafit);border-color:#fff}
 .sampel{flex:0 0 190px;scroll-snap-align:start}
+.sampel[hidden]{display:none}
 .sampel .bilah{height:340px;overflow:hidden;background:#333}
 .sampel .bilah img{width:100%;height:100%;object-fit:cover}
 .sampel b{display:block;margin-top:12px;font-family:var(--j);font-weight:700;font-size:15px;letter-spacing:.01em}
@@ -184,7 +189,10 @@ h2{font-size:clamp(34px,4.6vw,60px);font-weight:800;max-width:16ch}
   .lebih li:nth-child(even){padding-left:0;border-left:0}
   .prod__grid{gap:14px}
   .prod h3{font-size:19px}
-  .prod--info{grid-column:span 2}.prod--info .info{aspect-ratio:auto}
+  .panel{grid-template-columns:1fr;gap:22px;padding:26px 22px}
+  .panel__kode{grid-template-columns:1fr}
+  .panel__kode div{display:flex;justify-content:space-between;padding:11px 0;border-left:0;border-top:1px solid rgba(255,255,255,.16)}
+  .panel__kode dd{font-size:16px;margin:0}
   .sampel{flex-basis:150px}.sampel .bilah{height:260px}
   .rak{--tepi:16px}
   .hasil__grid{grid-template-columns:1fr 1fr}
@@ -262,11 +270,15 @@ h2{font-size:clamp(34px,4.6vw,60px);font-weight:800;max-width:16ch}
     <p class="sub">Semua dapat dibeli sebagai material saja atau sekaligus dengan jasa pemasangan.</p>
     <div class="prod__grid">
       <article class="prod"><figure><img src="img/p-plafon.webp" width="900" height="1600" loading="lazy" alt="Bilah plafon PVC Abung motif serat kayu"></figure><h3>Plafon PVC</h3><p>Bilah lebar 20 cm, tebal 8 mm, panjang 4 dan 6 meter. Motif kayu, putih polos, dan glossy.</p></article>
-      <article class="prod"><figure><img src="img/p-wpc.webp" width="941" height="1672" loading="lazy" alt="Plafon PVC seri 160 kode 160-006 Coklat Tua Elegant"></figure><h3>Plafon PVC Seri 160</h3><p>Model bergaris dengan motif serat kayu, mulai dari abu-abu, coklat muda, kayu jati, hingga coklat tua.</p></article>
-      <article class="prod"><figure><img src="img/p-wallboard.webp" width="517" height="689" loading="lazy" alt="Wallboard PVC QBS 105 motif kayu ukuran 2900 x 400 x 8 mm"></figure><h3>Wallboard</h3><p>Pelapis dinding motif kayu. Contoh: QBS 105, ukuran 2900 x 400 x 8 mm.</p></article>
-      <article class="prod prod--info"><div class="info"><h3>PVC Wall Panel</h3><p>Panel dinding bergaris untuk ruang tamu, kamar, toko, dan kantor.</p><dl><div><dt>Rose Wood</dt><dd>310-001-2900</dd></div><div><dt>Terr&rsquo;ta Wood</dt><dd>310-002-2900</dd></div><div><dt>Teak Red</dt><dd>310-003-2900</dd></div></dl><p class="kecil">Ukuran 60 x 290 cm, isi 5 lembar per boks.</p></div></article>
+      <article class="prod"><figure><img src="img/p-wpc.webp" width="941" height="1672" loading="lazy" alt="Plafon PVC seri 160 kode 160-006 Coklat Tua Elegant"></figure><h3>Plafon PVC Seri 160</h3><p>Model bergaris motif serat kayu: abu-abu, coklat muda, kayu jati, hingga coklat tua.</p></article>
+      <article class="prod"><figure><img src="img/p-wallboard.webp" width="900" height="1200" loading="lazy" alt="Wallboard QBS 105 motif kayu ukuran 2900 x 400 x 8 mm"></figure><h3>Wallboard</h3><p>Pelapis dinding motif kayu. Contoh QBS 105, ukuran 2900 x 400 x 8 mm.</p></article>
+      <article class="prod"><figure><img src="img/p-uvmarble.webp" width="900" height="1200" loading="lazy" alt="Lembaran UV marble UVM 15 ukuran 2900 x 1220 x 3 mm"></figure><h3>UV Marble</h3><p>Lembaran motif marmer mengilap, ukuran 2900 x 1220 x 3 mm. Tersedia UVM 15, UVM 17, dan UVM 21.</p></article>
     </div>
-    <p class="prod__lain">Tersedia juga <b>WPC</b>, <b>UV marble</b>, dan <b>wallpaper</b>. Tanyakan motif dan stok terbaru melalui WhatsApp.</p>
+    <div class="panel">
+      <div class="panel__kiri"><h3>PVC Wall Panel</h3><p>Panel dinding bergaris untuk ruang tamu, kamar, toko, dan kantor. Ukuran 60 x 290 cm, isi 5 lembar per boks.</p></div>
+      <dl class="panel__kode"><div><dt>Rose Wood</dt><dd>310-001-2900</dd></div><div><dt>Terr&rsquo;ta Wood</dt><dd>310-002-2900</dd></div><div><dt>Teak Red</dt><dd>310-003-2900</dd></div></dl>
+    </div>
+    <p class="prod__lain">Tersedia juga <b>WPC</b> dan <b>wallpaper</b>. Tanyakan motif dan stok terbaru melalui WhatsApp.</p>
   </div>
 </section>
 
@@ -277,19 +289,22 @@ h2{font-size:clamp(34px,4.6vw,60px);font-weight:800;max-width:16ch}
       <p class="sub">Sebagian motif yang tersedia di gudang kami. Sebutkan kodenya saat bertanya agar kami dapat langsung memeriksa stok.</p>
     </div>
   </div>
-  <div class="rak" tabindex="0" aria-label="Katalog motif, geser ke samping">
-    <div class="sampel"><div class="bilah"><img src="img/sw-0.webp" width="300" height="720" loading="lazy" alt="Motif kayu jati"></div><b>EC 90493ML-09</b><span>Kayu jati</span></div>
-    <div class="sampel"><div class="bilah"><img src="img/sw-1.webp" width="300" height="540" loading="lazy" alt="Motif kayu walnut"></div><b>TK 9036-M20-23</b><span>Kayu walnut</span></div>
-    <div class="sampel"><div class="bilah"><img src="img/sw-3.webp" width="300" height="720" loading="lazy" alt="Motif kayu ek terang"></div><b>TK 9078M1-09</b><span>Kayu ek terang</span></div>
-    <div class="sampel"><div class="bilah"><img src="img/sw-2.webp" width="300" height="539" loading="lazy" alt="Motif serat kayu natural"></div><b>Serat kayu</b><span>Kayu natural</span></div>
-    <div class="sampel"><div class="bilah"><img src="img/sw-4.webp" width="300" height="540" loading="lazy" alt="Motif hitam doff"></div><b>LS 006 Rata Laminet</b><span>Hitam doff</span></div>
-    <div class="sampel"><div class="bilah"><img src="img/sw-5.webp" width="300" height="540" loading="lazy" alt="Motif kayu putih"></div><b>KPH 121R</b><span>Kayu putih</span></div>
-    <div class="sampel"><div class="bilah"><img src="img/sw-6.webp" width="300" height="410" loading="lazy" alt="Motif marmer putih"></div><b>KPH 138R</b><span>Marmer putih</span></div>
-    <div class="sampel"><div class="bilah"><img src="img/sw-7.webp" width="300" height="539" loading="lazy" alt="Motif anyaman"></div><b>KPH 180R</b><span>Anyaman</span></div>
-    <div class="sampel"><div class="bilah"><img src="img/sw-8.webp" width="300" height="457" loading="lazy" alt="Motif ukiran halus"></div><b>KPH 109R</b><span>Ukiran halus</span></div>
-    <div class="sampel"><div class="bilah"><img src="img/sw-9.webp" width="300" height="486" loading="lazy" alt="Motif tiga dimensi"></div><b>Motif 3D</b><span>Pola bintang</span></div>
-    <div class="sampel"><div class="bilah"><img src="img/sw-10.webp" width="300" height="720" loading="lazy" alt="Plafon PVC seri 160 Coklat Tua Elegant"></div><b>160-006</b><span>Coklat Tua Elegant</span></div>
-    <div class="sampel"><div class="bilah"><img src="img/sw-11.webp" width="300" height="719" loading="lazy" alt="Plafon PVC seri 160 Abu Abu serat kayu"></div><b>160-001</b><span>Abu-abu serat kayu</span></div>
+  <div class="w filter" role="group" aria-label="Saring katalog"><button type="button" class="on" data-f="semua">Semua</button><button type="button" data-f="plafon">Plafon PVC</button><button type="button" data-f="marble">UV Marble</button><button type="button" data-f="wallboard">Wallboard</button><button type="button" data-f="motif">Motif lain</button></div>
+  <div class="rak" id="rak" tabindex="0" aria-label="Katalog motif, geser ke samping">
+    <div class="sampel" data-k="plafon"><div class="bilah"><img src="img/sw-0.webp" width="300" height="720" loading="lazy" alt="Plafon PVC, serat kayu jati"></div><b>EC 90493ML-09</b><span>Plafon PVC, serat kayu jati</span></div>
+    <div class="sampel" data-k="plafon"><div class="bilah"><img src="img/sw-1.webp" width="300" height="540" loading="lazy" alt="Plafon PVC, kayu walnut"></div><b>TK 9036-M20-23</b><span>Plafon PVC, kayu walnut</span></div>
+    <div class="sampel" data-k="plafon"><div class="bilah"><img src="img/sw-3.webp" width="300" height="720" loading="lazy" alt="Plafon PVC, kayu terang"></div><b>TK 9078M1-09</b><span>Plafon PVC, kayu terang</span></div>
+    <div class="sampel" data-k="plafon"><div class="bilah"><img src="img/sw-4.webp" width="300" height="540" loading="lazy" alt="Plafon PVC, hitam doff"></div><b>LS 006 Rata Laminet</b><span>Plafon PVC, hitam doff</span></div>
+    <div class="sampel" data-k="plafon"><div class="bilah"><img src="img/sw-10.webp" width="300" height="720" loading="lazy" alt="Plafon seri 160, coklat tua elegant"></div><b>160-006</b><span>Plafon seri 160, coklat tua elegant</span></div>
+    <div class="sampel" data-k="plafon"><div class="bilah"><img src="img/sw-11.webp" width="300" height="719" loading="lazy" alt="Plafon seri 160, abu-abu serat kayu"></div><b>160-001</b><span>Plafon seri 160, abu-abu serat kayu</span></div>
+    <div class="sampel" data-k="marble"><div class="bilah"><img src="img/sw-12.webp" width="300" height="335" loading="lazy" alt="UV marble, abu-abu urat emas"></div><b>UVM 21</b><span>UV marble, abu-abu urat emas</span></div>
+    <div class="sampel" data-k="marble"><div class="bilah"><img src="img/sw-13.webp" width="300" height="363" loading="lazy" alt="UV marble, krem urat emas"></div><b>UVM 15</b><span>UV marble, krem urat emas</span></div>
+    <div class="sampel" data-k="marble"><div class="bilah"><img src="img/sw-14.webp" width="300" height="400" loading="lazy" alt="UV marble, putih urat emas"></div><b>UVM 17</b><span>UV marble, putih urat emas</span></div>
+    <div class="sampel" data-k="wallboard"><div class="bilah"><img src="img/sw-15.webp" width="300" height="329" loading="lazy" alt="Wallboard, kayu natural"></div><b>QBS 105</b><span>Wallboard, kayu natural</span></div>
+    <div class="sampel" data-k="motif"><div class="bilah"><img src="img/sw-5.webp" width="300" height="540" loading="lazy" alt="Motif kayu putih"></div><b>KPH 121R</b><span>Motif kayu putih</span></div>
+    <div class="sampel" data-k="motif"><div class="bilah"><img src="img/sw-6.webp" width="300" height="410" loading="lazy" alt="Motif marmer putih"></div><b>KPH 138R</b><span>Motif marmer putih</span></div>
+    <div class="sampel" data-k="motif"><div class="bilah"><img src="img/sw-7.webp" width="300" height="539" loading="lazy" alt="Motif anyaman"></div><b>KPH 180R</b><span>Motif anyaman</span></div>
+    <div class="sampel" data-k="motif"><div class="bilah"><img src="img/sw-8.webp" width="300" height="457" loading="lazy" alt="Motif ukiran halus"></div><b>KPH 109R</b><span>Motif ukiran halus</span></div>
   </div>
   <div class="w"><p class="motif__ket">Motif lainnya dapat dilihat langsung di toko atau melalui <a href="https://www.instagram.com/abung_plafon_pvc/" target="_blank" rel="noopener">Instagram</a> dan <a href="https://www.tiktok.com/@abungplafonpvc" target="_blank" rel="noopener">TikTok</a> kami.</p></div>
 </section>
@@ -383,6 +398,10 @@ h2{font-size:clamp(34px,4.6vw,60px);font-weight:800;max-width:16ch}
 (function(){
   var nav=document.getElementById('nav');
   function cek(){nav.classList.toggle('isi',window.scrollY>40)}cek();window.addEventListener('scroll',cek,{passive:true});
+  var rak=document.getElementById('rak');
+  document.querySelectorAll('.filter button').forEach(function(b){b.addEventListener('click',function(){
+    document.querySelectorAll('.filter button').forEach(function(x){x.classList.toggle('on',x===b)});
+    var k=b.dataset.f;rak.querySelectorAll('.sampel').forEach(function(el){el.hidden=!(k==='semua'||el.dataset.k===k)});rak.scrollLeft=0;})});
   var f=document.getElementById('form');
   f.addEventListener('submit',function(e){
     e.preventDefault();var g=document.getElementById('galat'),n=f.nama.value.trim();
