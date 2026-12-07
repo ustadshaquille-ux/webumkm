@@ -1,239 +1,524 @@
 <!doctype html>
-<html lang="id" data-tema="c99" data-model="belah">
+<html lang="id">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Cahaya99 Trans | Sewa mobil, bus, dan antar jemput bandara di Tangerang</title>
 <meta name="description" content="Cahaya99 Trans melayani sewa mobil dengan supir atau lepas kunci, antar jemput bandara, mobil pengantin, dan bus pariwisata dari Kota Tangerang. Daftar harga lengkap tersedia di halaman ini.">
 <meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#ffc864">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Cahaya99 Trans · Tour &amp; Transport Services">
 <meta property="og:description" content="Sewa mobil, bus pariwisata, dan antar jemput bandara dari Kota Tangerang. Daftar harga lengkap.">
-<meta property="og:image" content="img/hero.webp">
-<script>document.documentElement.classList.add("js");if(matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("reduce");</script>
-<noscript><style>.js .anim-hide{visibility:visible!important}</style></noscript>
-<link rel="preload" href="../../aset-mewah/fonts/boska-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../aset-mewah/fonts/hanken-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="img/hero.webp" as="image" fetchpriority="high">
-<link rel="stylesheet" href="../../aset-mewah/lenis.css">
-<link rel="stylesheet" href="../../aset-mewah/mewah.css">
+<meta property="og:image" content="img/m-innova.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"AutoRental","name":"Cahaya99 Trans","telephone":"+62895405551050","image":"img/m-innova.webp","address":{"@type":"PostalAddress","streetAddress":"Komplek Karang Tengah Permai, Jl. Mahoni No. 8A Blok TI, Karang Timur","addressLocality":"Kota Tangerang","addressRegion":"Banten","postalCode":"15157","addressCountry":"ID"},"geo":{"@type":"GeoCoordinates","latitude":-6.2255128,"longitude":106.7181082},"areaServed":["Tangerang","Tangerang Selatan","Jakarta","Depok","Bogor","Bekasi","Bandung"]}</script>
 <style>
-:root{
-  --bg:#eceef1; --bg-2:#f7f8fa; --fg:#121c2b; --fg-2:#566173; --line:rgba(18,28,43,.16); --acc:#1f4f86;
-  --dark:#121c2b; --dark-2:#1b2738; --dark-fg:#eef1f5; --dark-fg-2:rgba(238,241,245,.66); --dark-line:rgba(238,241,245,.2); --acc-d:#e2bf6e;
-}
-.sec{padding-block:clamp(84px,11vw,160px)}
-.sec__kepala{display:grid;grid-template-columns:repeat(12,1fr);column-gap:clamp(16px,2vw,32px);align-items:end;margin-bottom:clamp(36px,5vw,64px)}
-.sec__kepala h2{grid-column:1/span 7;font-size:clamp(2.3rem,4.6vw,4.4rem);line-height:1.02;letter-spacing:-.02em}
-.sec__kepala p{grid-column:9/span 4;color:var(--fg-2);max-width:42ch}
-/* armada */
-.armada__list{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(28px,3vw,44px) clamp(16px,2vw,28px)}
-.unit__f{aspect-ratio:4/3;overflow:hidden;background:var(--bg-2)}
-.unit__f img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
-.unit:hover .unit__f img{transform:scale(1.04)}
-.unit__t{padding-top:16px}
-.unit__k{font-size:.88rem;color:var(--fg-2)}
-.unit h3{font-size:clamp(1.45rem,1.9vw,1.8rem);line-height:1.15;margin-top:2px}
-.unit__h{margin-top:8px;font-size:1.05rem}
-.unit__h span{color:var(--fg-2);font-size:.9rem}
-.unit__a{display:inline-flex;align-items:center;min-height:44px;margin-top:4px;font-size:.95rem;border-bottom:1px solid var(--line);color:var(--acc)}
-.unit__a:hover{border-color:var(--acc)}
+:root{--ink:#112640;--ink2:#4b5d73;--krem:#fff8ec;--putih:#fff;--sun:#ffb23a;--sun2:#ffcf7a;--sun3:#ffe7b8;--hijau:#1fa971;--gar:#e8dfce;--r:26px;--max:1200px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--krem);line-height:1.6;-webkit-font-smoothing:antialiased;padding-bottom:84px}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+ul{list-style:none}
+.container{width:min(var(--max),100% - 32px);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:10px 14px;border-radius:10px;z-index:99}
+.skip:focus{left:8px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:8px}
+/* header */
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,248,236,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--gar)}
+.nav__in{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:19px;letter-spacing:-.01em}
+.logo i{width:34px;height:34px;border-radius:11px;background:var(--sun);display:grid;place-items:center;font-style:normal;font-size:14px;font-weight:800}
+.nav__l{display:flex;gap:26px;font-weight:600;font-size:15px}
+.nav__l a{text-decoration:none;color:var(--ink2);padding:6px 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+.nav__l a:hover{color:var(--ink);border-color:var(--sun)}
+.burger{display:none;width:44px;height:44px;border:0;background:var(--putih);border-radius:14px;cursor:pointer;box-shadow:0 0 0 1px var(--gar)}
+.burger i{display:block;width:18px;height:2px;background:var(--ink);margin:4px auto;border-radius:2px}
+.menu{display:none}
+/* tombol */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 24px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;border:0;cursor:pointer;font-family:inherit;transition:transform .2s,box-shadow .2s,background .2s;min-height:48px}
+.btn:hover{transform:translateY(-2px)}
+.btn--wa{background:var(--hijau);color:#fff;box-shadow:0 8px 20px -8px rgba(31,169,113,.7)}
+.btn--gelap{background:var(--ink);color:#fff}
+.btn--terang{background:#fff;color:var(--ink);box-shadow:0 0 0 1px rgba(17,38,64,.12)}
+.btn--s{padding:10px 18px;font-size:14px;min-height:42px}
+/* hero */
+.hero{margin:14px 0 0}
+.hero__p{background:linear-gradient(135deg,var(--sun2) 0%,var(--sun) 100%);border-radius:36px;padding:clamp(28px,5vw,64px);display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,56px);align-items:center;position:relative;overflow:hidden}
+.hero__p::before{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:rgba(255,255,255,.28)}
+.hero__p>*{position:relative}
+.pil{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.72);padding:7px 14px;border-radius:999px;font-size:13px;font-weight:700}
+.pil::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--hijau)}
+h1{font-size:clamp(34px,5.2vw,62px);line-height:1.05;letter-spacing:-.03em;font-weight:800;margin:18px 0 16px}
+.hero__sub{font-size:clamp(16px,1.5vw,19px);max-width:34em;color:#2c3e56}
+.hero__cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero__fk{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.fk{background:rgba(255,255,255,.78);border-radius:18px;padding:12px 18px;min-width:130px}
+.fk b{display:block;font-size:22px;line-height:1.2;letter-spacing:-.02em}
+.fk small{font-size:12.500px;color:var(--ink2);font-weight:600}
+.fk--n{display:flex;align-items:center;gap:10px}
+.fk--n svg{color:var(--sun);filter:drop-shadow(0 1px 0 rgba(0,0,0,.15))}
+.hero__f{position:relative}
+.hero__f figure{background:#fff;border-radius:30px;padding:12px;box-shadow:0 30px 60px -30px rgba(17,38,64,.55);transform:rotate(2deg)}
+.hero__f img{border-radius:20px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero__chip{position:absolute;left:-14px;bottom:-18px;background:var(--ink);color:#fff;border-radius:20px;padding:14px 20px;box-shadow:0 14px 30px -14px rgba(0,0,0,.6)}
+.hero__chip small{display:block;font-size:12px;opacity:.75}
+.hero__chip b{font-size:20px;letter-spacing:-.01em}
+/* seksi */
+.sec{padding:clamp(56px,8vw,96px) 0}
+.sec--putih{background:#fff}
+.sec--sun{background:var(--sun3)}
+.kep{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:34px}
+h2{font-size:clamp(26px,3.6vw,42px);line-height:1.12;letter-spacing:-.025em;font-weight:800}
+.kep p{max-width:34em;color:var(--ink2);margin-top:10px}
+.label{display:inline-block;font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#b86f00;margin-bottom:10px}
+/* intro */
+.intro{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(24px,5vw,72px);align-items:center}
+.intro p{color:var(--ink2);margin-top:14px;font-size:17px}
+.nilai{display:grid;gap:14px}
+.nl{display:flex;gap:16px;align-items:flex-start;background:#fff;border-radius:22px;padding:20px 22px;box-shadow:0 0 0 1px var(--gar)}
+.nl span{flex:none;width:52px;height:52px;border-radius:16px;display:grid;place-items:center;background:var(--w)}
+.nl h3{font-size:17px;line-height:1.3}
+.nl p{font-size:14.500px;margin:4px 0 0;color:var(--ink2)}
+/* populer */
+.pops{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.pop{background:var(--w);border-radius:var(--r);padding:14px;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.pop:hover{transform:translateY(-6px);box-shadow:0 24px 40px -28px rgba(17,38,64,.5)}
+.pop__foto img{border-radius:18px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.pop__isi{padding:18px 8px 8px;display:flex;flex-direction:column;gap:10px;flex:1}
+.chip{display:inline-block;align-self:flex-start;background:rgba(255,255,255,.8);font-size:12px;font-weight:700;padding:4px 12px;border-radius:999px}
+.pop h3{font-size:22px;letter-spacing:-.015em}
+.spek{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;color:#33465d}
+.spek li::before{content:"•";margin-right:7px;color:#b86f00}
+.pop__bawah{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:auto;padding-top:10px;flex-wrap:wrap}
+.harga{font-size:21px;font-weight:800;letter-spacing:-.02em}
+.harga small{font-size:12.500px;font-weight:600;color:#33465d;letter-spacing:0}
+/* area */
+.areas{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.areas a{display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto;column-gap:14px;align-items:center;text-decoration:none;background:var(--w);border-radius:22px;padding:20px 22px;transition:transform .2s}
+.areas a:hover{transform:translateY(-4px)}
+.areas .pin{grid-row:1/3;width:46px;height:46px;border-radius:14px;background:rgba(255,255,255,.75);display:grid;place-items:center}
+.areas strong{font-size:18px;line-height:1.2}
+.areas small{font-size:13.500px;color:#3a4d64}
+/* banner */
+.bn{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.ban{border-radius:var(--r);padding:clamp(24px,3vw,38px);display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center;background:var(--w);min-height:210px}
+.ban h3{font-size:clamp(22px,2.4vw,28px);letter-spacing:-.02em;line-height:1.2}
+.ban p{margin:8px 0 20px;color:#33465d;max-width:26em}
+.ban__i{width:96px;height:96px;border-radius:28px;background:rgba(255,255,255,.7);display:grid;place-items:center}
+/* semua armada */
+.filter{display:flex;flex-wrap:wrap;gap:8px}
+.filter button{font:inherit;font-weight:700;font-size:14px;padding:9px 18px;border-radius:999px;border:1px solid var(--gar);background:#fff;color:var(--ink2);cursor:pointer;transition:background .2s,color .2s}
+.filter button[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.grid8{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.mob a{display:block;text-decoration:none;background:var(--w);border-radius:24px;padding:12px;height:100%;transition:transform .25s,box-shadow .25s}
+.mob a:hover{transform:translateY(-5px);box-shadow:0 22px 36px -26px rgba(17,38,64,.55)}
+.mob__f img{border-radius:16px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.mob__t{display:grid;gap:2px;padding:14px 6px 6px}
+.mob__t small{font-size:12.500px;color:#33465d;font-weight:600}
+.mob__t strong{font-size:17px;line-height:1.25}
+.mob__t em{font-style:normal;font-weight:800;font-size:16px;margin-top:4px}
+.mob[hidden]{display:none}
 /* harga */
-.hrg{background:var(--bg-2)}
-.tabs{display:flex;gap:6px;flex-wrap:wrap;border-bottom:1px solid var(--line);margin-bottom:clamp(24px,3vw,40px)}
-.tabs button{min-height:48px;padding:0 18px;font-size:.98rem;color:var(--fg-2);border-bottom:2px solid transparent;margin-bottom:-1px;transition:color .3s,border-color .3s}
-.tabs button[aria-selected=true]{color:var(--fg);border-color:var(--fg)}
-.tabs button:hover{color:var(--fg)}
-.tbl table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
-.tbl th,.tbl td{text-align:left;padding:18px 12px 18px 0;border-bottom:1px solid var(--line);font-weight:400}
-.tbl thead th{font-size:.88rem;color:var(--fg-2);padding-top:0}
-.tbl tbody th{font-family:var(--f-display);font-size:clamp(1.15rem,1.5vw,1.4rem)}
-.tbl td{font-size:1.06rem;white-space:nowrap}
-.tbl td:last-child,.tbl thead th:last-child{text-align:right;padding-right:0}
-.ket{margin-top:22px;display:grid;gap:6px;color:var(--fg-2);font-size:.94rem;max-width:72ch}
-.ket li{padding-left:18px;position:relative}
-.ket li::before{content:"";position:absolute;left:0;top:.72em;width:8px;height:1px;background:currentColor}
-.hrg__catatan{margin-top:clamp(36px,4vw,56px);padding-top:20px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:24px;align-items:center;flex-wrap:wrap}
-.hrg__catatan p{color:var(--fg-2);font-size:.94rem;max-width:60ch}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:18px;scrollbar-width:thin}
+.tabs button{flex:none;font:inherit;font-weight:700;font-size:14.500px;padding:11px 20px;border-radius:999px;border:1px solid var(--gar);background:#fff;color:var(--ink2);cursor:pointer;transition:background .2s,color .2s}
+.tabs button[aria-selected="true"]{background:var(--sun);color:var(--ink);border-color:var(--sun)}
+.pnl{background:var(--krem);border-radius:var(--r);padding:clamp(14px,2.4vw,28px);box-shadow:inset 0 0 0 1px var(--gar)}
+.tbl{overflow-x:auto}
+table{width:100%;border-collapse:collapse;min-width:420px}
+th,td{text-align:left;padding:15px 12px;border-bottom:1px solid var(--gar);font-size:16px}
+thead th{font-size:12.500px;letter-spacing:.07em;text-transform:uppercase;color:var(--ink2);font-weight:800}
+tbody th{font-weight:700}
+td{font-weight:600}
+tbody tr:last-child th,tbody tr:last-child td{border-bottom:0}
+.cat{margin-top:16px;display:grid;gap:6px;font-size:14.500px;color:var(--ink2)}
+.cat li::before{content:"✓";margin-right:10px;color:var(--hijau);font-weight:800}
+.catat{margin-top:22px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;color:var(--ink2);font-size:14.500px}
+.catat p{max-width:44em}
+/* paket */
+.pk{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.pak{background:var(--w);border-radius:var(--r);padding:30px 28px;display:flex;flex-direction:column;gap:14px}
+.pak__i{width:54px;height:54px;border-radius:17px;background:rgba(255,255,255,.75);display:grid;place-items:center}
+.pak h3{font-size:22px;letter-spacing:-.015em}
+.pak p{color:#33465d;font-size:15.500px}
+.pak ul{display:grid;gap:7px;font-size:14.500px;color:#2c3e56;margin-bottom:6px}
+.pak ul li::before{content:"✓";margin-right:9px;font-weight:800}
+.pak .btn{margin-top:auto;align-self:flex-start}
 /* syarat */
-.syarat__grid{display:grid;grid-template-columns:repeat(12,1fr);column-gap:clamp(16px,2vw,32px)}
-.syarat__k{grid-column:1/span 5}
-.syarat__k h2{font-size:clamp(2.3rem,4.6vw,4.4rem);line-height:1.02;letter-spacing:-.02em}
-.syarat__k p{margin-top:20px;color:var(--fg-2);max-width:40ch}
-.syarat__isi{grid-column:7/span 6;display:grid;grid-template-columns:1fr 1fr;gap:40px 32px}
-.syarat__isi h3{font-size:1.5rem;margin-bottom:12px}
-.syarat__isi ul{display:grid;gap:8px;color:var(--fg-2)}
-.syarat__isi li{border-bottom:1px solid var(--line);padding-bottom:8px}
-.area{margin-top:clamp(48px,6vw,80px);padding-top:24px;border-top:1px solid var(--line);display:flex;gap:10px 28px;flex-wrap:wrap;align-items:baseline}
-.area p{color:var(--fg-2);margin-right:8px}
-.area ul{display:flex;gap:6px 22px;flex-wrap:wrap;font-family:var(--f-display);font-size:clamp(1.3rem,2vw,1.8rem)}
-.kredit{font-size:.78rem;color:var(--dark-fg-2);margin-top:10px}
-.kredit a{text-decoration:underline}
-@media (max-width:1100px){.armada__list{grid-template-columns:repeat(3,1fr)}}
-@media (max-width:860px){
-  .sec__kepala{display:block}.sec__kepala p{margin-top:16px}
-  .armada__list{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;margin-inline:calc(var(--gutter)*-1);padding-inline:var(--gutter);scrollbar-width:none}
-  .armada__list::-webkit-scrollbar{display:none}
-  .unit{flex:0 0 76%;scroll-snap-align:start}
-  .tabs{flex-wrap:nowrap;overflow-x:auto;margin-inline:calc(var(--gutter)*-1);padding-inline:var(--gutter);scrollbar-width:none}
-  .tabs button{flex:none;padding:0 12px}
-  .tbl thead{display:none}
-  .tbl tr{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--line);padding:14px 0}
-  .tbl tbody th{grid-column:1/-1;border:0;padding:0 0 6px}
-  .tbl td{border:0;padding:2px 0;text-align:left!important;white-space:normal}
-  .tbl td::before{content:attr(data-l);display:block;font-size:.8rem;color:var(--fg-2)}
-  .syarat__grid{display:block}.syarat__isi{margin-top:40px;grid-template-columns:1fr}
+.sy{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.sy>div{background:#fff;border-radius:var(--r);padding:28px;box-shadow:0 0 0 1px var(--gar)}
+.sy h3{font-size:20px;margin-bottom:14px}
+.sy li{padding:11px 0;border-bottom:1px solid var(--gar);display:flex;gap:12px;font-size:15.500px}
+.sy li:last-child{border:0}
+.sy li::before{content:"";flex:none;width:20px;height:20px;border-radius:50%;background:var(--sun3) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='m5.500 10.500 3 3 6-6.500' fill='none' stroke='%23112640' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain;margin-top:2px}
+.sy__cat{margin-top:18px;color:var(--ink2);max-width:46em}
+/* lokasi */
+.lok{display:grid;grid-template-columns:.9fr 1.1fr;gap:22px;align-items:stretch}
+.lok__k{background:#fff;border-radius:var(--r);padding:30px;box-shadow:0 0 0 1px var(--gar);display:flex;flex-direction:column;gap:18px}
+.rate{display:flex;align-items:center;gap:14px}
+.rate b{font-size:44px;line-height:1;letter-spacing:-.04em}
+.rate .st{color:var(--sun);display:flex}
+.rate small{display:block;font-size:13.500px;color:var(--ink2);font-weight:600}
+.jam li{display:flex;justify-content:space-between;padding:9px 12px;border-radius:12px;font-size:15px}
+.jam li.is-hari{background:var(--sun3);font-weight:800}
+.jam b{font-weight:700}
+.lok__m{border-radius:var(--r);overflow:hidden;min-height:380px;box-shadow:0 0 0 1px var(--gar)}
+.lok__m iframe{width:100%;height:100%;min-height:380px;border:0;display:block}
+.alamat{font-size:15.500px;color:#33465d}
+/* pesan */
+.pesan{background:var(--ink);color:#fff}
+.pesan__g{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(28px,5vw,72px);align-items:start}
+.pesan h2{color:#fff}
+.pesan__t p{color:#c5d0de;margin-top:16px;font-size:17px;max-width:30em}
+.pesan__w{margin-top:26px}
+.form{background:#fff;color:var(--ink);border-radius:var(--r);padding:clamp(22px,3vw,34px);display:grid;gap:18px}
+.form fieldset{border:0;display:grid;gap:10px}
+.form legend,.lbl{font-weight:700;font-size:14.500px;margin-bottom:6px}
+.pilih{display:flex;flex-wrap:wrap;gap:8px}
+.pilih input{position:absolute;opacity:0;pointer-events:none}
+.pilih label{display:inline-block;padding:9px 16px;border-radius:999px;border:1px solid var(--gar);font-size:14px;font-weight:600;cursor:pointer;background:var(--krem);transition:background .15s}
+.pilih input:checked+label{background:var(--sun);border-color:var(--sun);font-weight:800}
+.pilih input:focus-visible+label{outline:3px solid var(--ink);outline-offset:2px}
+.form input[type=text],.form textarea{width:100%;font:inherit;padding:13px 16px;border-radius:14px;border:1px solid #cfc6b4;background:#fff;color:var(--ink)}
+.form textarea{min-height:96px;resize:vertical}
+.galat{color:#b3261e;font-size:14px;font-weight:600;min-height:1.2em}
+/* footer */
+.foot{background:#0b1a2d;color:#c5d0de;padding:56px 0 30px}
+.foot__g{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px}
+.foot .logo{color:#fff;margin-bottom:12px}
+.foot h4{color:#fff;font-size:14px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:12px}
+.foot a{display:block;text-decoration:none;padding:4px 0}
+.foot a:hover{color:#fff}
+.foot__c{border-top:1px solid #1f3350;margin-top:36px;padding-top:20px;font-size:13px;color:#8fa0b6}
+.foot__c p+p{margin-top:10px}
+.foot__c a{display:inline;padding:0;text-decoration:underline}
+.kredit{font-size:12px;line-height:1.7}
+/* bar bawah */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;justify-content:center;gap:10px;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(255,248,236,.94);backdrop-filter:blur(10px);border-top:1px solid var(--gar)}
+.bar .btn{flex:0 1 240px}
+@media (min-width:900px){.bar{left:auto;right:22px;bottom:22px;background:transparent;border:0;backdrop-filter:none;padding:0}.bar .btn--terang{display:none}body{padding-bottom:0}}
+/* responsif */
+@media (max-width:1000px){
+ .hero__p,.intro,.lok,.pesan__g{grid-template-columns:1fr}
+ .pops,.pk{grid-template-columns:1fr 1fr}
+ .grid8{grid-template-columns:repeat(2,1fr)}
+ .areas{grid-template-columns:1fr 1fr}
+ .bn,.sy{grid-template-columns:1fr}
+ .nav__l{display:none}
+ .burger{display:block}
+ .menu{display:none;position:fixed;inset:68px 0 auto 0;background:var(--krem);padding:10px 22px 24px;border-bottom:1px solid var(--gar);z-index:49;max-height:calc(100dvh - 68px);overflow:auto}
+ .menu.is-on{display:block}
+ .menu a{display:block;padding:15px 0;border-bottom:1px solid var(--gar);text-decoration:none;font-weight:700;font-size:18px}
+ .hero__f{max-width:520px}
+ .foot__g{grid-template-columns:1fr 1fr}
+}
+@media (max-width:620px){
+ .pops,.pk,.areas{grid-template-columns:1fr}
+ .hero__p{border-radius:28px}
+ .nav .btn{display:none}
+ .foot__g{grid-template-columns:1fr}
+ .ban{grid-template-columns:1fr}
+ .ban__i{width:72px;height:72px}
+ .hero__chip{left:8px}
+ .grid8{gap:12px}
+ .mob__t strong{font-size:15px}
+ th,td{padding:12px 8px;font-size:15px}
 }
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"AutoRental","name":"Cahaya99 Trans","telephone":"+62895405551050","image":"img/hero.webp","address":{"@type":"PostalAddress","streetAddress":"Komplek Karang Tengah Permai, Jl. Mahoni No. 8A Blok TI, Karang Timur","addressLocality":"Kota Tangerang","addressRegion":"Banten","postalCode":"15157","addressCountry":"ID"},"geo":{"@type":"GeoCoordinates","latitude":-6.2255128,"longitude":106.7181082},"areaServed":["Tangerang","Tangerang Selatan","Jakarta","Depok","Bogor","Bekasi","Bandung"]}</script>
 </head>
 <body>
 <a class="skip" href="#isi">Langsung ke isi halaman</a>
-
 <header class="nav" id="nav">
-  <a class="logo" href="#top" aria-label="Cahaya99 Trans, ke atas halaman">
-    <svg viewBox="0 0 28 28" fill="none" aria-hidden="true"><circle cx="14" cy="14" r="2.6" fill="currentColor"/><circle cx="14" cy="14" r="7.6" stroke="currentColor" stroke-width="1.2"/><circle cx="14" cy="14" r="12.9" stroke="currentColor" stroke-width="1.2" opacity=".5"/></svg>
-    <span class="logo__t">Cahaya99 Trans</span>
-  </a>
-  <nav class="nav__links" aria-label="Utama"><a href="#armada">Armada</a><a href="#harga">Daftar harga</a><a href="#layanan">Layanan</a><a href="#syarat">Syarat sewa</a><a href="#lokasi">Lokasi</a></nav>
-  <div class="nav__cta">
-    <a class="btn btn--ghost" href="#hubungi">Pesan</a>
-    <button class="burger" id="burger" aria-label="Buka menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
-  </div>
+ <div class="container nav__in">
+  <a class="logo" href="#top" aria-label="Cahaya99 Trans, ke atas halaman"><i aria-hidden="true">99</i>Cahaya99 Trans</a>
+  <nav class="nav__l" aria-label="Utama"><a href="#armada">Armada</a><a href="#harga">Daftar harga</a><a href="#paket">Paket</a><a href="#syarat">Syarat sewa</a><a href="#lokasi">Lokasi</a></nav>
+  <a class="btn btn--gelap btn--s" href="#hubungi">Pesan unit</a>
+  <button class="burger" id="burger" aria-label="Buka menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+ </div>
 </header>
-
-<div class="menu" id="menu" data-lenis-prevent>
-  <a href="#armada">Armada</a><a href="#harga">Daftar harga</a><a href="#layanan">Layanan</a><a href="#syarat">Syarat sewa</a><a href="#lokasi">Lokasi</a><a href="#hubungi">Pesan</a>
-  <p class="kecil" style="color:var(--dark-fg-2)">WhatsApp 0895-4055-51050<br>Komplek Karang Tengah Permai, Jl. Mahoni No. 8A Blok TI, Karang Timur, Kec. Karang Tengah, Kota Tangerang, Banten 15157</p>
-</div>
+<div class="menu" id="menu"><a href="#armada">Armada</a><a href="#harga">Daftar harga</a><a href="#paket">Paket</a><a href="#syarat">Syarat sewa</a><a href="#lokasi">Lokasi</a><a href="#hubungi">Pesan unit</a></div>
 
 <main id="isi">
-
-<section class="h h--belah" id="top">
-  <div class="container h__grid">
-    <div class="h__teks">
-      <p class="h__id anim-hide" data-masuk><strong>Cahaya99 Trans</strong><span>Tour &amp; transport services, Kota Tangerang</span></p>
-      <h1 class="anim-hide s1" id="heroH1">Sewa mobil dan bus, dengan supir atau lepas kunci.</h1>
-      <p class="h__sub anim-hide" data-masuk>Armada bersih dan terawat untuk perjalanan harian, antar jemput bandara, hingga rombongan wisata. Melayani Tangerang, Jakarta, dan sekitarnya.</p>
-      <div class="h__cta anim-hide" data-masuk><a class="btn btn--solid" href="https://wa.me/62895405551050?text=Selamat%20siang%2C%20Cahaya99%20Trans.%20Saya%20ingin%20menanyakan%20sewa%20mobil." target="_blank" rel="noopener" data-magnet>Pesan melalui WhatsApp</a><a class="btn btn--link" href="#harga">Lihat daftar harga</a></div>
-      <div class="h__bawah anim-hide" data-masuk><figure class="ft ft--kecil is-utuh" style="--r:1.333"><span class="ft__latar" style="background-image:url(img/m-innova.webp)" aria-hidden="true"></span><img src="img/m-innova.webp" width="960" height="720" loading="lazy" alt="Toyota Innova Zenix"></figure><div class="h__fakta"><div class="fk fk--nilai"><p class="fk__n">5,0<small>/5</small></p><p class="fk__l">penilaian di Google</p></div><div class="fk fk--jam"><p class="fk__l">Jam buka hari ini</p><p class="fk__n fk__n--kecil" data-jam-hari-ini>&nbsp;</p></div></div></div>
-    </div>
-    <div class="h__foto anim-hide" data-masuk style="--r:1.333">
-      <figure class="ft ft--utama" style="--r:1.333"><span class="ft__latar" style="background-image:url(img/hero.webp)" aria-hidden="true"></span><img src="img/hero.webp" width="1076" height="606" fetchpriority="high" alt="Rombongan wisata bersama Cahaya99 Trans"></figure>
-      <a class="cap" href="https://wa.me/62895405551050?text=Selamat%20siang%2C%20Cahaya99%20Trans.%20Saya%20ingin%20menanyakan%20sewa%20mobil." target="_blank" rel="noopener" aria-label="Pesan melalui WhatsApp"><svg class="cap__putar" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="capLingkar" d="M60 60 m-46 0 a46 46 0 1 1 92 0 a46 46 0 1 1 -92 0"/></defs><text><textPath href="#capLingkar" textLength="282">PESAN MELALUI WHATSAPP · </textPath></text></svg><svg class="cap__panah" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-    </div>
+<section class="hero container" id="top">
+ <div class="hero__p">
+  <div>
+   <span class="pil">Tour &amp; transport · Kota Tangerang</span>
+   <h1>Sewa mobil dan bus, perjalanan Anda jadi lebih tenang.</h1>
+   <p class="hero__sub">Armada bersih dan terawat untuk perjalanan harian, antar jemput bandara, hingga rombongan wisata. Pilih dengan supir atau lepas kunci, melayani Tangerang, Jakarta, dan sekitarnya.</p>
+   <div class="hero__cta"><a class="btn btn--wa" href="https://wa.me/62895405551050?text=Selamat%20siang%2C%20Cahaya99%20Trans.%20Saya%20ingin%20menanyakan%20sewa%20mobil." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.600 15l-1.400 5 5.200-1.400A10 10 0 1 0 12 2zm5.200 14.100c-.2.600-1.300 1.200-1.800 1.200-.5.100-1 .2-3.300-.7-2.800-1.100-4.500-3.900-4.700-4.100-.1-.2-1.100-1.500-1.100-2.800s.7-2 1-2.300c.2-.3.500-.3.700-.3h.5c.2 0 .4 0 .6.500l.8 2c.1.200.1.300 0 .5l-.4.600-.4.400c-.1.200-.3.300-.1.600.2.300.8 1.300 1.700 2.100 1.200 1 2.100 1.300 2.400 1.500.3.100.5.100.6-.1l.8-1c.2-.3.400-.2.600-.1l1.900.9c.3.100.5.200.5.300.1.200.1.800-.1 1.400z"/></svg> Pesan lewat WhatsApp</a><a class="btn btn--terang" href="#harga">Lihat daftar harga</a></div>
+   <div class="hero__fk">
+    <div class="fk fk--n"><span aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="m12 2.500 2.900 6 6.600.9-4.800 4.600 1.200 6.500L12 17.300l-5.900 3.200 1.200-6.500L2.500 9.400l6.600-.9z"/></svg></span><div><b>5,0 / 5</b><small>penilaian di Google Maps</small></div></div>
+    <div class="fk"><small>Jam buka hari ini</small><b data-jam-hari-ini>08.00–22.00</b></div>
+   </div>
   </div>
+  <div class="hero__f">
+   <figure><img src="img/m-innova.webp" width="960" height="720" fetchpriority="high" alt="Toyota Innova Zenix, salah satu unit Cahaya99 Trans"></figure>
+   <div class="hero__chip"><small>Sewa dengan supir mulai</small><b>Rp450.000 / 12 jam</b></div>
+  </div>
+ </div>
 </section>
 
-<section class="sec container" id="armada" aria-labelledby="arm-h">
-  <div class="sec__kepala"><h2 id="arm-h">Armada pilihan.</h2><p>Unit manual dan matic, dari city car hingga Alphard. Ketersediaan unit dapat ditanyakan langsung melalui WhatsApp.</p></div>
-  <ul class="armada__list"><li class="unit"><figure class="unit__f"><img src="img/m-avanza.webp" width="960" height="720" loading="lazy" alt="Toyota Avanza"></figure>
-<div class="unit__t"><p class="unit__k">MPV · 7 penumpang</p><h3>Toyota Avanza</h3><p class="unit__h"><span>mulai</span> Rp450.000 <span>/ 12 jam</span></p>
-<a class="unit__a" href="https://wa.me/62895405551050?text=Selamat%20siang%2C%20Cahaya99%20Trans.%20Saya%20ingin%20menanyakan%20ketersediaan%20Toyota%20Avanza%20untuk%20tanggal%20..." target="_blank" rel="noopener">Tanyakan ketersediaan</a></div></li><li class="unit"><figure class="unit__f"><img src="img/m-ertiga.webp" width="960" height="720" loading="lazy" alt="Suzuki Ertiga"></figure>
-<div class="unit__t"><p class="unit__k">MPV · 7 penumpang</p><h3>Suzuki Ertiga</h3><p class="unit__h"><span>mulai</span> Rp450.000 <span>/ 12 jam</span></p>
-<a class="unit__a" href="https://wa.me/62895405551050?text=Selamat%20siang%2C%20Cahaya99%20Trans.%20Saya%20ingin%20menanyakan%20ketersediaan%20Suzuki%20Ertiga%20untuk%20tanggal%20..." target="_blank" rel="noopener">Tanyakan ketersediaan</a></div></li><li class="unit"><figure class="unit__f"><img src="img/m-xpander.webp" width="960" height="720" loading="lazy" alt="Mitsubishi Xpander"></figure>
-<div class="unit__t"><p class="unit__k">MPV · 7 penumpang</p><h3>Mitsubishi Xpander</h3><p class="unit__h"><span>mulai</span> Rp550.000 <span>/ 12 jam</span></p>
-<a class="unit__a" href="https://wa.me/62895405551050?text=Selamat%20siang%2C%20Cahaya99%20Trans.%20Saya%20ingin%20menanyakan%20ketersediaan%20Mitsubishi%20Xpander%20untuk%20tanggal%20..." target="_blank" rel="noopener">Tanyakan ketersediaan</a></div></li><li class="unit"><figure class="unit__f"><img src="img/m-innova.webp" width="960" height="720" loading="lazy" alt="Toyota Innova Zenix"></figure>
-<div class="unit__t"><p class="unit__k">MPV premium · 7 penumpang</p><h3>Toyota Innova Zenix</h3><p class="unit__h"><span>mulai</span> Rp750.000 <span>/ 12 jam</span></p>
-<a class="unit__a" href="https://wa.me/62895405551050?text=Selamat%20siang%2C%20Cahaya99%20Trans.%20Saya%20ingin%20menanyakan%20ketersediaan%20Toyota%20Innova%20Zenix%20untuk%20tanggal%20..." target="_blank" rel="noopener">Tanyakan ketersediaan</a></div></li><li class="unit"><figure class="unit__f"><img src="img/m-brio.webp" width="960" height="720" loading="lazy" alt="Honda Brio"></figure>
-<div class="unit__t"><p class="unit__k">City car · 4 penumpang</p><h3>Honda Brio</h3><p class="unit__h"><span>mulai</span> Rp400.000 <span>/ 12 jam</span></p>
-<a class="unit__a" href="https://wa.me/62895405551050?text=Selamat%20siang%2C%20Cahaya99%20Trans.%20Saya%20ingin%20menanyakan%20ketersediaan%20Honda%20Brio%20untuk%20tanggal%20..." target="_blank" rel="noopener">Tanyakan ketersediaan</a></div></li><li class="unit"><figure class="unit__f"><img src="img/m-fortuner.webp" width="960" height="720" loading="lazy" alt="Toyota Fortuner"></figure>
-<div class="unit__t"><p class="unit__k">SUV · 7 penumpang</p><h3>Toyota Fortuner</h3><p class="unit__h"><span>mulai</span> Rp1.500.000 <span>/ 12 jam</span></p>
-<a class="unit__a" href="https://wa.me/62895405551050?text=Selamat%20siang%2C%20Cahaya99%20Trans.%20Saya%20ingin%20menanyakan%20ketersediaan%20Toyota%20Fortuner%20untuk%20tanggal%20..." target="_blank" rel="noopener">Tanyakan ketersediaan</a></div></li><li class="unit"><figure class="unit__f"><img src="img/m-hiace.webp" width="960" height="720" loading="lazy" alt="Toyota Hiace Premio"></figure>
-<div class="unit__t"><p class="unit__k">Minibus · 14 penumpang</p><h3>Toyota Hiace Premio</h3><p class="unit__h"><span>mulai</span> Rp1.500.000 <span>/ 12 jam</span></p>
-<a class="unit__a" href="https://wa.me/62895405551050?text=Selamat%20siang%2C%20Cahaya99%20Trans.%20Saya%20ingin%20menanyakan%20ketersediaan%20Toyota%20Hiace%20Premio%20untuk%20tanggal%20..." target="_blank" rel="noopener">Tanyakan ketersediaan</a></div></li><li class="unit"><figure class="unit__f"><img src="img/m-alphard.webp" width="960" height="720" loading="lazy" alt="Toyota Alphard"></figure>
-<div class="unit__t"><p class="unit__k">MPV mewah · 6 penumpang</p><h3>Toyota Alphard</h3><p class="unit__h"><span>mulai</span> Rp2.800.000 <span>/ 12 jam</span></p>
-<a class="unit__a" href="https://wa.me/62895405551050?text=Selamat%20siang%2C%20Cahaya99%20Trans.%20Saya%20ingin%20menanyakan%20ketersediaan%20Toyota%20Alphard%20untuk%20tanggal%20..." target="_blank" rel="noopener">Tanyakan ketersediaan</a></div></li></ul>
+<section class="sec" aria-labelledby="in-h">
+ <div class="container intro">
+  <div>
+   <span class="label">Tentang kami</span>
+   <h2 id="in-h">Mobil terawat, harga jelas sejak awal.</h2>
+   <p>Cahaya99 Trans berbasis di Karang Tengah, Kota Tangerang. Kami menyediakan sewa mobil dan bus untuk keperluan pribadi, keluarga, maupun perusahaan, dengan armada yang diperiksa sebelum setiap keberangkatan.</p>
+  </div>
+  <div class="nilai">
+   <div class="nl" style="--w:#ffe3bd"><span style="--w:#ffe3bd"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.500"/><path d="M12 9.500V3M9.800 13.300 4 15.500M14.200 13.300l5.800 2.200"/></svg></span><div><h3>Supir berpengalaman</h3><p>Paham rute Jabodetabek dan luar kota, tinggal sebut tujuan dan jam berangkat.</p></div></div>
+   <div class="nl"><span style="--w:#d3f0e2"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4"/><path d="m10.800 12.200 9.200-9.200M17 6l3 3M14 9l2 2"/></svg></span><div><h3>Dengan supir atau lepas kunci</h3><p>Unit manual dan matic, harian maupun bulanan, dengan syarat yang jelas.</p></div></div>
+   <div class="nl"><span style="--w:#d0e8ff"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9 7.500h2M13 7.500h2M9 11.500h2M13 11.500h2M10 21v-4h4v4"/></svg></span><div><h3>Layanan perorangan dan perusahaan</h3><p>Dari satu hari perjalanan sampai kontrak sewa bulanan atau tahunan.</p></div></div>
+  </div>
+ </div>
 </section>
 
-<section class="sec hrg" id="harga" aria-labelledby="hrg-h">
-  <div class="container">
-    <div class="sec__kepala"><h2 id="hrg-h">Daftar harga.</h2><p>Harga transparan untuk setiap jenis layanan. Untuk sewa jangka panjang dan perusahaan, tersedia penawaran khusus.</p></div>
-    <div class="tabs" role="tablist" aria-label="Jenis layanan"><button role="tab" id="t-dalam" aria-controls="p-dalam" aria-selected="true" tabindex="0">Dengan supir · dalam kota</button><button role="tab" id="t-luar" aria-controls="p-luar" aria-selected="false" tabindex="-1">Dengan supir · luar kota</button><button role="tab" id="t-lepas" aria-controls="p-lepas" aria-selected="false" tabindex="-1">Lepas kunci</button><button role="tab" id="t-bandara" aria-controls="p-bandara" aria-selected="false" tabindex="-1">Antar jemput bandara</button><button role="tab" id="t-bus" aria-controls="p-bus" aria-selected="false" tabindex="-1">Bus dan rombongan</button></div>
-    <div role="tabpanel" id="p-dalam" aria-labelledby="t-dalam" class="hrg__p"><div class="tbl"><table><thead><tr><th scope=col>Unit</th><th scope=col>12 jam</th><th scope=col>Full day (24 jam)</th></tr></thead><tbody><tr><th scope=row data-l="Unit">Avanza / Ertiga / Mobilio</th><td data-l="12 jam">Rp450.000</td><td data-l="Full day (24 jam)">Rp600.000</td></tr><tr><th scope=row data-l="Unit">Xpander</th><td data-l="12 jam">Rp550.000</td><td data-l="Full day (24 jam)">Rp700.000</td></tr><tr><th scope=row data-l="Unit">Innova Zenix</th><td data-l="12 jam">Rp750.000</td><td data-l="Full day (24 jam)">Rp950.000</td></tr><tr><th scope=row data-l="Unit">Fortuner / Pajero Sport</th><td data-l="12 jam">Rp1.500.000</td><td data-l="Full day (24 jam)">Rp1.800.000</td></tr><tr><th scope=row data-l="Unit">Hiace Premio</th><td data-l="12 jam">Rp1.500.000</td><td data-l="Full day (24 jam)">Rp1.900.000</td></tr><tr><th scope=row data-l="Unit">Alphard</th><td data-l="12 jam">Rp2.800.000</td><td data-l="Full day (24 jam)">Rp3.500.000</td></tr></tbody></table></div><ul class="ket"><li>Harga sudah termasuk mobil dan supir.</li><li>Belum termasuk BBM, tol, parkir, dan makan supir.</li><li>Pemakaian full day berakhir pukul 23.30 WIB; kelebihan waktu dikenakan biaya lembur.</li></ul></div><div role="tabpanel" id="p-luar" aria-labelledby="t-luar" class="hrg__p" hidden><div class="tbl"><table><thead><tr><th scope=col>Unit</th><th scope=col>12 jam</th><th scope=col>Full day (24 jam)</th></tr></thead><tbody><tr><th scope=row data-l="Unit">Avanza / Ertiga / Mobilio</th><td data-l="12 jam">Rp500.000</td><td data-l="Full day (24 jam)">Rp650.000</td></tr><tr><th scope=row data-l="Unit">Xpander</th><td data-l="12 jam">Rp600.000</td><td data-l="Full day (24 jam)">Rp750.000</td></tr><tr><th scope=row data-l="Unit">Innova Zenix</th><td data-l="12 jam">Rp800.000</td><td data-l="Full day (24 jam)">Rp1.000.000</td></tr><tr><th scope=row data-l="Unit">Fortuner / Pajero Sport</th><td data-l="12 jam">Rp1.700.000</td><td data-l="Full day (24 jam)">Rp2.000.000</td></tr><tr><th scope=row data-l="Unit">Hiace Premio</th><td data-l="12 jam">Rp1.700.000</td><td data-l="Full day (24 jam)">Rp2.100.000</td></tr><tr><th scope=row data-l="Unit">Alphard</th><td data-l="12 jam">Rp3.000.000</td><td data-l="Full day (24 jam)">Rp3.800.000</td></tr></tbody></table></div><ul class="ket"><li>Berlaku untuk tujuan Jawa Barat dan Banten; tujuan lain melalui konfirmasi.</li><li>Perjalanan menginap ditambah biaya penginapan supir Rp150.000 per malam.</li><li>Lembur Rp50.000–Rp75.000 per jam, sesuai unit.</li></ul></div><div role="tabpanel" id="p-lepas" aria-labelledby="t-lepas" class="hrg__p" hidden><div class="tbl"><table><thead><tr><th scope=col>Unit</th><th scope=col>Harian</th><th scope=col>Bulanan</th></tr></thead><tbody><tr><th scope=row data-l="Unit">Honda Brio (A/T)</th><td data-l="Harian">Rp350.000</td><td data-l="Bulanan">Rp6.000.000</td></tr><tr><th scope=row data-l="Unit">Avanza / Xenia (M/T)</th><td data-l="Harian">Rp400.000</td><td data-l="Bulanan">Rp6.500.000</td></tr><tr><th scope=row data-l="Unit">Avanza / Xenia (A/T)</th><td data-l="Harian">Rp450.000</td><td data-l="Bulanan">Rp7.000.000</td></tr><tr><th scope=row data-l="Unit">Ertiga (A/T)</th><td data-l="Harian">Rp450.000</td><td data-l="Bulanan">Rp7.000.000</td></tr><tr><th scope=row data-l="Unit">Xpander (A/T)</th><td data-l="Harian">Rp500.000</td><td data-l="Bulanan">Rp8.000.000</td></tr><tr><th scope=row data-l="Unit">Innova Zenix (A/T)</th><td data-l="Harian">Rp700.000</td><td data-l="Bulanan">Rp12.000.000</td></tr></tbody></table></div><ul class="ket"><li>Pembayaran dilakukan di muka, ditambah deposit yang dikembalikan saat unit kembali.</li><li>Wajib melengkapi dokumen pada bagian Syarat sewa.</li><li>Unit Fortuner dan Alphard hanya tersedia dengan supir.</li></ul></div><div role="tabpanel" id="p-bandara" aria-labelledby="t-bandara" class="hrg__p" hidden><div class="tbl"><table><thead><tr><th scope=col>Rute dari Bandara Soekarno-Hatta</th><th scope=col>Avanza / Ertiga</th><th scope=col>Innova Zenix</th></tr></thead><tbody><tr><th scope=row data-l="Rute dari Bandara Soekarno-Hatta">Kota Tangerang / Ciledug</th><td data-l="Avanza / Ertiga">Rp300.000</td><td data-l="Innova Zenix">Rp400.000</td></tr><tr><th scope=row data-l="Rute dari Bandara Soekarno-Hatta">Bintaro / Pondok Aren</th><td data-l="Avanza / Ertiga">Rp325.000</td><td data-l="Innova Zenix">Rp425.000</td></tr><tr><th scope=row data-l="Rute dari Bandara Soekarno-Hatta">BSD / Serpong</th><td data-l="Avanza / Ertiga">Rp350.000</td><td data-l="Innova Zenix">Rp450.000</td></tr><tr><th scope=row data-l="Rute dari Bandara Soekarno-Hatta">Jakarta Selatan</th><td data-l="Avanza / Ertiga">Rp350.000</td><td data-l="Innova Zenix">Rp475.000</td></tr><tr><th scope=row data-l="Rute dari Bandara Soekarno-Hatta">Jakarta Pusat</th><td data-l="Avanza / Ertiga">Rp350.000</td><td data-l="Innova Zenix">Rp475.000</td></tr><tr><th scope=row data-l="Rute dari Bandara Soekarno-Hatta">Depok</th><td data-l="Avanza / Ertiga">Rp450.000</td><td data-l="Innova Zenix">Rp550.000</td></tr><tr><th scope=row data-l="Rute dari Bandara Soekarno-Hatta">Bogor</th><td data-l="Avanza / Ertiga">Rp550.000</td><td data-l="Innova Zenix">Rp650.000</td></tr><tr><th scope=row data-l="Rute dari Bandara Soekarno-Hatta">Bandung</th><td data-l="Avanza / Ertiga">Rp1.000.000</td><td data-l="Innova Zenix">Rp1.250.000</td></tr></tbody></table></div><ul class="ket"><li>Harga sekali jalan, sudah termasuk supir, BBM, tol, dan parkir bandara.</li><li>Penjemputan disesuaikan dengan jadwal kedatangan pesawat.</li></ul></div><div role="tabpanel" id="p-bus" aria-labelledby="t-bus" class="hrg__p" hidden><div class="tbl"><table><thead><tr><th scope=col>Unit</th><th scope=col>Kapasitas</th><th scope=col>Mulai dari</th></tr></thead><tbody><tr><th scope=row data-l="Unit">Hiace Premio</th><td data-l="Kapasitas">14 kursi</td><td data-l="Mulai dari">Rp1.900.000 / hari</td></tr><tr><th scope=row data-l="Unit">Elf Long</th><td data-l="Kapasitas">19 kursi</td><td data-l="Mulai dari">Rp1.600.000 / hari</td></tr><tr><th scope=row data-l="Unit">Medium bus</th><td data-l="Kapasitas">31–35 kursi</td><td data-l="Mulai dari">Rp2.800.000 / hari</td></tr><tr><th scope=row data-l="Unit">Big bus pariwisata</th><td data-l="Kapasitas">45–59 kursi</td><td data-l="Mulai dari">Rp3.800.000 / hari</td></tr></tbody></table></div><ul class="ket"><li>Harga bus menyesuaikan tujuan, durasi, dan musim; konfirmasi melalui WhatsApp.</li><li>Cocok untuk ziarah, study tour, gathering kantor, dan acara keluarga.</li></ul></div>
-    <div class="hrg__catatan"><p>Harga dapat berubah pada musim liburan dan hari raya. Konfirmasi harga terakhir dan ketersediaan unit melalui WhatsApp sebelum memesan.</p><a class="btn btn--solid" href="https://wa.me/62895405551050?text=Selamat%20siang%2C%20Cahaya99%20Trans.%20Saya%20ingin%20menanyakan%20sewa%20mobil." target="_blank" rel="noopener">Tanyakan harga</a></div>
+<section class="sec sec--putih" id="armada" aria-labelledby="pop-h">
+ <div class="container">
+  <div class="kep"><div><span class="label">Armada</span><h2 id="pop-h">Paling sering dipesan.</h2><p>Tiga pilihan yang paling banyak dicari pelanggan, dari keluarga kecil sampai rombongan.</p></div></div>
+  <div class="pops">
+<article class="pop" style="--w:#ffe3bd">
+  <div class="pop__foto"><img src="img/m-avanza.webp" width="960" height="720" loading="lazy" alt="Toyota Avanza"></div>
+  <div class="pop__isi">
+    <p class="chip">MPV</p>
+    <h3>Toyota Avanza</h3>
+    <ul class="spek"><li>7 kursi</li><li>Manual / Matic</li><li>AC dingin</li></ul>
+    <div class="pop__bawah"><p class="harga"><small>mulai</small> Rp450.000<small> / 12 jam</small></p>
+    <a class="btn btn--gelap btn--s" href="https://wa.me/62895405551050?text=Selamat%20siang%2C%20Cahaya99%20Trans.%20Saya%20ingin%20menanyakan%20ketersediaan%20Toyota%20Avanza%20untuk%20tanggal%20..." target="_blank" rel="noopener">Tanya unit</a></div>
   </div>
+</article>
+<article class="pop" style="--w:#d0e8ff">
+  <div class="pop__foto"><img src="img/m-innova.webp" width="960" height="720" loading="lazy" alt="Toyota Innova Zenix"></div>
+  <div class="pop__isi">
+    <p class="chip">MPV premium</p>
+    <h3>Toyota Innova Zenix</h3>
+    <ul class="spek"><li>7 kursi</li><li>Matic</li><li>AC dingin</li></ul>
+    <div class="pop__bawah"><p class="harga"><small>mulai</small> Rp750.000<small> / 12 jam</small></p>
+    <a class="btn btn--gelap btn--s" href="https://wa.me/62895405551050?text=Selamat%20siang%2C%20Cahaya99%20Trans.%20Saya%20ingin%20menanyakan%20ketersediaan%20Toyota%20Innova%20Zenix%20untuk%20tanggal%20..." target="_blank" rel="noopener">Tanya unit</a></div>
+  </div>
+</article>
+<article class="pop" style="--w:#d3f0e2">
+  <div class="pop__foto"><img src="img/m-hiace.webp" width="960" height="720" loading="lazy" alt="Toyota Hiace Premio"></div>
+  <div class="pop__isi">
+    <p class="chip">Minibus</p>
+    <h3>Toyota Hiace Premio</h3>
+    <ul class="spek"><li>14 kursi</li><li>Manual</li><li>AC dingin</li></ul>
+    <div class="pop__bawah"><p class="harga"><small>mulai</small> Rp1.500.000<small> / 12 jam</small></p>
+    <a class="btn btn--gelap btn--s" href="https://wa.me/62895405551050?text=Selamat%20siang%2C%20Cahaya99%20Trans.%20Saya%20ingin%20menanyakan%20ketersediaan%20Toyota%20Hiace%20Premio%20untuk%20tanggal%20..." target="_blank" rel="noopener">Tanya unit</a></div>
+  </div>
+</article>
+  </div>
+ </div>
 </section>
 
-<section class="peng on-dark" id="layanan" aria-labelledby="lay-h">
-  <div class="container">
-    <h2 id="lay-h">Layanan kami.</h2>
-    <div class="peng__grid">
-      <ul class="peng__list" id="pengList"><li class="item is-on" data-i="0"><button class="item__head" aria-expanded="true" aria-controls="pb0"><span class="item__t">Sewa mobil dengan supir</span></button><div class="item__body" id="pb0"><div><p>Supir berpengalaman yang memahami rute Jabodetabek dan luar kota. Anda cukup menentukan tujuan dan jam berangkat.</p></div></div></li><li class="item" data-i="1"><button class="item__head" aria-expanded="false" aria-controls="pb1"><span class="item__t">Sewa mobil lepas kunci</span></button><div class="item__body" id="pb1"><div><p>Unit manual dan matic untuk harian maupun bulanan, dengan syarat yang jelas sejak awal.</p></div></div></li><li class="item" data-i="2"><button class="item__head" aria-expanded="false" aria-controls="pb2"><span class="item__t">Antar jemput bandara</span></button><div class="item__body" id="pb2"><div><p>Penjemputan dan pengantaran Bandara Soekarno-Hatta dan Halim, disesuaikan dengan jadwal penerbangan.</p></div></div></li><li class="item" data-i="3"><button class="item__head" aria-expanded="false" aria-controls="pb3"><span class="item__t">Mobil pengantin</span></button><div class="item__body" id="pb3"><div><p>Unit bersih dan rapi untuk hari pernikahan, lengkap dengan supir berpakaian resmi.</p></div></div></li><li class="item" data-i="4"><button class="item__head" aria-expanded="false" aria-controls="pb4"><span class="item__t">Bus pariwisata dan rombongan</span></button><div class="item__body" id="pb4"><div><p>Hiace, Elf, hingga bus besar untuk ziarah, study tour, dan gathering kantor.</p></div></div></li><li class="item" data-i="5"><button class="item__head" aria-expanded="false" aria-controls="pb5"><span class="item__t">Kontrak perusahaan</span></button><div class="item__body" id="pb5"><div><p>Sewa bulanan atau tahunan untuk operasional kantor, dengan penawaran harga khusus.</p></div></div></li></ul>
-      <div class="peng__panel" aria-hidden="true"><div class="frame"><img class=is-on src="img/m-innova.webp" width="960" height="720" loading="lazy" alt=""><img src="img/m-xpander.webp" width="960" height="720" loading="lazy" alt=""><img src="img/m-avanza.webp" width="960" height="720" loading="lazy" alt=""><img src="img/m-alphard.webp" width="960" height="720" loading="lazy" alt=""><img src="img/hero.webp" width="960" height="720" loading="lazy" alt=""><img src="img/m-fortuner.webp" width="960" height="720" loading="lazy" alt=""></div></div>
-    </div>
-  </div>
+<section class="sec" aria-labelledby="ar-h">
+ <div class="container">
+  <div class="kep"><div><span class="label">Jangkauan</span><h2 id="ar-h">Area layanan.</h2><p>Berangkat dari Tangerang, kami melayani perjalanan ke berbagai kota di sekitarnya.</p></div></div>
+  <ul class="areas">
+<li style="--w:#ffe3bd"><a href="https://wa.me/62895405551050?text=Selamat%20siang%2C%20Cahaya99%20Trans.%20Saya%20ingin%20sewa%20mobil%20untuk%20area%20Kota%20Tangerang." target="_blank" rel="noopener"><span class="pin" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></svg></span><strong>Kota Tangerang</strong><small>Basis kami</small></a></li>
+<li style="--w:#d3f0e2"><a href="https://wa.me/62895405551050?text=Selamat%20siang%2C%20Cahaya99%20Trans.%20Saya%20ingin%20sewa%20mobil%20untuk%20area%20Tangerang%20Selatan." target="_blank" rel="noopener"><span class="pin" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></svg></span><strong>Tangerang Selatan</strong><small>BSD · Serpong · Bintaro</small></a></li>
+<li style="--w:#d0e8ff"><a href="https://wa.me/62895405551050?text=Selamat%20siang%2C%20Cahaya99%20Trans.%20Saya%20ingin%20sewa%20mobil%20untuk%20area%20Jakarta." target="_blank" rel="noopener"><span class="pin" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></svg></span><strong>Jakarta</strong><small>Seluruh wilayah</small></a></li>
+<li style="--w:#dcd5fb"><a href="https://wa.me/62895405551050?text=Selamat%20siang%2C%20Cahaya99%20Trans.%20Saya%20ingin%20sewa%20mobil%20untuk%20area%20Depok." target="_blank" rel="noopener"><span class="pin" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></svg></span><strong>Depok</strong><small>Sewa dengan supir</small></a></li>
+<li style="--w:#ffd5d5"><a href="https://wa.me/62895405551050?text=Selamat%20siang%2C%20Cahaya99%20Trans.%20Saya%20ingin%20sewa%20mobil%20untuk%20area%20Bogor." target="_blank" rel="noopener"><span class="pin" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></svg></span><strong>Bogor</strong><small>Sewa dengan supir</small></a></li>
+<li style="--w:#fff0b8"><a href="https://wa.me/62895405551050?text=Selamat%20siang%2C%20Cahaya99%20Trans.%20Saya%20ingin%20sewa%20mobil%20untuk%20area%20Bandung." target="_blank" rel="noopener"><span class="pin" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></svg></span><strong>Bandung</strong><small>Luar kota</small></a></li>
+  </ul>
+ </div>
 </section>
 
-<section class="sec container" id="syarat" aria-labelledby="sy-h">
-  <div class="syarat__grid">
-    <div class="syarat__k"><h2 id="sy-h">Syarat sewa.</h2><p>Sewa dengan supir cukup dengan identitas pemesan. Sewa lepas kunci memerlukan dokumen berikut dan dapat disertai survei singkat.</p></div>
-    <div class="syarat__isi">
-      <div><h3>Perorangan</h3><ul><li>KTP dan Kartu Keluarga</li><li>SIM A yang masih berlaku</li><li>Kartu identitas pekerjaan atau usaha</li><li>Akun media sosial aktif</li><li>Deposit sesuai unit</li></ul></div>
-      <div><h3>Perusahaan</h3><ul><li>Surat permohonan sewa (PO)</li><li>NIB dan NPWP perusahaan</li><li>KTP penanggung jawab</li><li>SIM A pengemudi</li><li>Kontrak sewa bulanan atau tahunan</li></ul></div>
-    </div>
-  </div>
-  <div class="area"><p>Area layanan</p><ul><li>Kota Tangerang</li><li>Tangerang Selatan</li><li>Jakarta</li><li>Depok</li><li>Bogor</li><li>Bekasi</li><li>Bandung</li></ul></div>
+<section class="sec sec--sun" aria-label="Layanan khusus">
+ <div class="container bn">
+  <article class="ban" style="--w:#fff">
+   <div><h3>Mobil pengantin</h3><p>Unit bersih dan rapi untuk hari pernikahan, lengkap dengan supir berpakaian resmi.</p><a class="btn btn--gelap btn--s" href="#hubungi" data-pilih="Mobil pengantin">Tanyakan paket</a></div>
+   <div class="ban__i" style="color:#b3446f"><svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.600" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="14" r="5"/><circle cx="15" cy="14" r="5"/><path d="m9 5 1.500 2h3L15 5"/></svg></div>
+  </article>
+  <article class="ban" style="--w:#fff">
+   <div><h3>Antar jemput bandara</h3><p>Penjemputan dan pengantaran Bandara Soekarno-Hatta dan Halim, menyesuaikan jadwal penerbangan.</p><a class="btn btn--gelap btn--s" href="#hubungi" data-pilih="Antar jemput bandara">Pesan jemputan</a></div>
+   <div class="ban__i" style="color:#1d6fb8"><svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.600" stroke-linecap="round" stroke-linejoin="round"><path d="M10.500 13.500 3 11l1-2 8.500 1L17 5.500a2 2 0 0 1 3 3L15.500 13l1 8.500-2 1-2.500-7.500z"/></svg></div>
+  </article>
+ </div>
 </section>
 
-<section class="nilai container" id="ulasan" aria-label="Penilaian pelanggan"><div class="nilai__grid"><p class="nilai__angka" aria-label="Penilaian 5,0 dari 5">5,0<small>/ 5</small></p><div class="nilai__teks"><h2>Penilaian pelanggan di Google Maps.</h2><p>Seluruh ulasan pelanggan Cahaya99 Trans dapat dibaca langsung di Google Maps.</p><a class="btn btn--ghost" href="https://www.google.com/maps/place/Cahaya99Trans/data=!4m7!3m6!1s0x2e69f7b8f0603d63:0x5d0991d3ea919d88!8m2!3d-6.2255128!4d106.7181082!16s%2Fg%2F11gxtjj_5d!19sChIJYz1g8Lj3aS4RiJ2R6tORCV0?hl=id" target="_blank" rel="noopener">Baca ulasan di Google Maps</a></div></div></section>
-
-<section class="lokasi" id="lokasi" aria-labelledby="lok-h">
-  <div class="container lokasi__grid">
-    <div class="lokasi__teks">
-      <h2 id="lok-h">Kantor Cahaya99 Trans.</h2>
-      <p class="alamat">Komplek Karang Tengah Permai, Jl. Mahoni No. 8A Blok TI, Karang Timur, Kec. Karang Tengah, Kota Tangerang, Banten 15157</p>
-      <dl class="jam"><div data-hari="Senin"><dt>Senin</dt><dd>08.00–22.00</dd></div><div data-hari="Selasa"><dt>Selasa</dt><dd>08.00–22.00</dd></div><div data-hari="Rabu"><dt>Rabu</dt><dd>08.00–22.00</dd></div><div data-hari="Kamis"><dt>Kamis</dt><dd>08.00–22.00</dd></div><div data-hari="Jumat"><dt>Jumat</dt><dd>13.00–00.00</dd></div><div data-hari="Sabtu"><dt>Sabtu</dt><dd>08.00–00.00</dd></div><div data-hari="Minggu"><dt>Minggu</dt><dd>08.00–22.00</dd></div></dl>
-      <div class="tombol-baris">
-        <a class="btn btn--solid" href="https://www.google.com/maps/dir/?api=1&amp;destination=-6.2255128,106.7181082" target="_blank" rel="noopener">Petunjuk arah</a>
-      </div>
-    </div>
-    <figure class="lokasi__foto"><div class="peta"><iframe title="Peta lokasi Cahaya99 Trans" src="https://www.openstreetmap.org/export/embed.html?bbox=106.71310820000001,-6.228312799999999,106.7231082,-6.2227128&amp;layer=mapnik&amp;marker=-6.2255128,106.7181082" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div></figure>
+<section class="sec" id="pilihan" aria-labelledby="sm-h">
+ <div class="container">
+  <div class="kep">
+   <div><span class="label">Semua unit</span><h2 id="sm-h">Pilih mobil sesuai kebutuhan.</h2><p>Ketuk salah satu unit untuk menanyakan ketersediaan langsung lewat WhatsApp.</p></div>
+   <div class="filter" role="group" aria-label="Filter jenis unit"><button aria-pressed="true" data-f="semua">Semua</button><button aria-pressed="false" data-f="mpv">MPV</button><button aria-pressed="false" data-f="suv">SUV</button><button aria-pressed="false" data-f="bus">Minibus</button></div>
   </div>
+  <ul class="grid8" id="grid8">
+<li class="mob" data-g="mpv" style="--w:#ffe3bd">
+  <a href="https://wa.me/62895405551050?text=Selamat%20siang%2C%20Cahaya99%20Trans.%20Saya%20ingin%20menanyakan%20ketersediaan%20Toyota%20Avanza%20untuk%20tanggal%20..." target="_blank" rel="noopener" aria-label="Tanyakan Toyota Avanza lewat WhatsApp">
+    <span class="mob__f"><img src="img/m-avanza.webp" width="960" height="720" loading="lazy" alt="Toyota Avanza"></span>
+    <span class="mob__t"><small>MPV · 7 kursi</small><strong>Toyota Avanza</strong><em>Rp450.000</em></span>
+  </a>
+</li>
+<li class="mob" data-g="mpv" style="--w:#d3f0e2">
+  <a href="https://wa.me/62895405551050?text=Selamat%20siang%2C%20Cahaya99%20Trans.%20Saya%20ingin%20menanyakan%20ketersediaan%20Suzuki%20Ertiga%20untuk%20tanggal%20..." target="_blank" rel="noopener" aria-label="Tanyakan Suzuki Ertiga lewat WhatsApp">
+    <span class="mob__f"><img src="img/m-ertiga.webp" width="960" height="720" loading="lazy" alt="Suzuki Ertiga"></span>
+    <span class="mob__t"><small>MPV · 7 kursi</small><strong>Suzuki Ertiga</strong><em>Rp450.000</em></span>
+  </a>
+</li>
+<li class="mob" data-g="mpv" style="--w:#dcd5fb">
+  <a href="https://wa.me/62895405551050?text=Selamat%20siang%2C%20Cahaya99%20Trans.%20Saya%20ingin%20menanyakan%20ketersediaan%20Mitsubishi%20Xpander%20untuk%20tanggal%20..." target="_blank" rel="noopener" aria-label="Tanyakan Mitsubishi Xpander lewat WhatsApp">
+    <span class="mob__f"><img src="img/m-xpander.webp" width="960" height="720" loading="lazy" alt="Mitsubishi Xpander"></span>
+    <span class="mob__t"><small>MPV · 7 kursi</small><strong>Mitsubishi Xpander</strong><em>Rp550.000</em></span>
+  </a>
+</li>
+<li class="mob" data-g="mpv" style="--w:#d0e8ff">
+  <a href="https://wa.me/62895405551050?text=Selamat%20siang%2C%20Cahaya99%20Trans.%20Saya%20ingin%20menanyakan%20ketersediaan%20Toyota%20Innova%20Zenix%20untuk%20tanggal%20..." target="_blank" rel="noopener" aria-label="Tanyakan Toyota Innova Zenix lewat WhatsApp">
+    <span class="mob__f"><img src="img/m-innova.webp" width="960" height="720" loading="lazy" alt="Toyota Innova Zenix"></span>
+    <span class="mob__t"><small>MPV premium · 7 kursi</small><strong>Toyota Innova Zenix</strong><em>Rp750.000</em></span>
+  </a>
+</li>
+<li class="mob" data-g="mpv" style="--w:#ffd5d5">
+  <a href="https://wa.me/62895405551050?text=Selamat%20siang%2C%20Cahaya99%20Trans.%20Saya%20ingin%20menanyakan%20ketersediaan%20Honda%20Brio%20untuk%20tanggal%20..." target="_blank" rel="noopener" aria-label="Tanyakan Honda Brio lewat WhatsApp">
+    <span class="mob__f"><img src="img/m-brio.webp" width="960" height="720" loading="lazy" alt="Honda Brio"></span>
+    <span class="mob__t"><small>City car · 4 kursi</small><strong>Honda Brio</strong><em>Rp400.000</em></span>
+  </a>
+</li>
+<li class="mob" data-g="suv" style="--w:#ffe3bd">
+  <a href="https://wa.me/62895405551050?text=Selamat%20siang%2C%20Cahaya99%20Trans.%20Saya%20ingin%20menanyakan%20ketersediaan%20Toyota%20Fortuner%20untuk%20tanggal%20..." target="_blank" rel="noopener" aria-label="Tanyakan Toyota Fortuner lewat WhatsApp">
+    <span class="mob__f"><img src="img/m-fortuner.webp" width="960" height="720" loading="lazy" alt="Toyota Fortuner"></span>
+    <span class="mob__t"><small>SUV · 7 kursi</small><strong>Toyota Fortuner</strong><em>Rp1.500.000</em></span>
+  </a>
+</li>
+<li class="mob" data-g="bus" style="--w:#d3f0e2">
+  <a href="https://wa.me/62895405551050?text=Selamat%20siang%2C%20Cahaya99%20Trans.%20Saya%20ingin%20menanyakan%20ketersediaan%20Toyota%20Hiace%20Premio%20untuk%20tanggal%20..." target="_blank" rel="noopener" aria-label="Tanyakan Toyota Hiace Premio lewat WhatsApp">
+    <span class="mob__f"><img src="img/m-hiace.webp" width="960" height="720" loading="lazy" alt="Toyota Hiace Premio"></span>
+    <span class="mob__t"><small>Minibus · 14 kursi</small><strong>Toyota Hiace Premio</strong><em>Rp1.500.000</em></span>
+  </a>
+</li>
+<li class="mob" data-g="mpv" style="--w:#dcd5fb">
+  <a href="https://wa.me/62895405551050?text=Selamat%20siang%2C%20Cahaya99%20Trans.%20Saya%20ingin%20menanyakan%20ketersediaan%20Toyota%20Alphard%20untuk%20tanggal%20..." target="_blank" rel="noopener" aria-label="Tanyakan Toyota Alphard lewat WhatsApp">
+    <span class="mob__f"><img src="img/m-alphard.webp" width="960" height="720" loading="lazy" alt="Toyota Alphard"></span>
+    <span class="mob__t"><small>MPV mewah · 6 kursi</small><strong>Toyota Alphard</strong><em>Rp2.800.000</em></span>
+  </a>
+</li>
+  </ul>
+ </div>
 </section>
 
-<section class="pesan on-dark" id="hubungi" aria-labelledby="hub-h">
-  <div class="pesan__bg" data-parallax-bg aria-hidden="true"><img src="img/hero.webp" width="1076" height="606" loading="lazy" alt=""></div>
-  <div class="container pesan__grid">
-    <div class="pesan__teks">
-      <h2 id="hub-h">Pesan unit untuk perjalanan Anda.</h2>
-      <p>Pilih layanan yang dibutuhkan, lalu pesan akan terbuka di WhatsApp dan dapat langsung dikirim kepada Cahaya99 Trans. Sertakan tanggal, tujuan, dan jumlah penumpang agar kami dapat segera mengonfirmasi.</p>
-    </div>
-    <form class="form" id="form" novalidate>
-      <fieldset><legend>Layanan yang dibutuhkan</legend><div class="pilih"><div><input type="radio" name="perlu" id="p0" value="Sewa mobil dengan supir"><label for="p0"><span class="n">Sewa mobil dengan supir</span></label></div><div><input type="radio" name="perlu" id="p1" value="Sewa mobil lepas kunci"><label for="p1"><span class="n">Sewa mobil lepas kunci</span></label></div><div><input type="radio" name="perlu" id="p2" value="Antar jemput bandara"><label for="p2"><span class="n">Antar jemput bandara</span></label></div><div><input type="radio" name="perlu" id="p3" value="Mobil pengantin"><label for="p3"><span class="n">Mobil pengantin</span></label></div><div><input type="radio" name="perlu" id="p4" value="Bus pariwisata dan rombongan"><label for="p4"><span class="n">Bus pariwisata dan rombongan</span></label></div><div><input type="radio" name="perlu" id="p5" value="Kontrak perusahaan"><label for="p5"><span class="n">Kontrak perusahaan</span></label></div><div><input type="radio" name="perlu" id="p6" value="Pertanyaan lainnya"><label for="p6"><span class="n">Pertanyaan lainnya</span></label></div></div></fieldset>
-      <div class="field"><label class="lbl" for="nama">Nama Anda</label><input type="text" id="nama" name="nama" autocomplete="name" placeholder="Nama lengkap"></div>
-      <div class="field"><label class="lbl" for="pesanTeks">Tanggal, tujuan, dan jumlah penumpang</label><textarea id="pesanTeks" name="pesan" placeholder="Contoh: 20 Desember, Tangerang ke Bandung, 6 orang"></textarea></div>
-      <p class="galat" id="galat" role="alert"></p>
-      <button class="btn btn--solid on-light-solid" type="submit" data-magnet>Kirim melalui WhatsApp</button>
-    </form>
+<section class="sec sec--putih" id="harga" aria-labelledby="hg-h">
+ <div class="container">
+  <div class="kep"><div><span class="label">Tarif</span><h2 id="hg-h">Daftar harga.</h2><p>Harga transparan untuk setiap jenis layanan. Untuk sewa jangka panjang dan perusahaan, tersedia penawaran khusus.</p></div></div>
+  <div class="tabs" role="tablist" aria-label="Jenis layanan"><button role="tab" id="t-dalam" aria-controls="p-dalam" aria-selected="true" tabindex="0">Supir · dalam kota</button><button role="tab" id="t-luar" aria-controls="p-luar" aria-selected="false" tabindex="-1">Supir · luar kota</button><button role="tab" id="t-lepas" aria-controls="p-lepas" aria-selected="false" tabindex="-1">Lepas kunci</button><button role="tab" id="t-bandara" aria-controls="p-bandara" aria-selected="false" tabindex="-1">Bandara</button><button role="tab" id="t-bus" aria-controls="p-bus" aria-selected="false" tabindex="-1">Bus & rombongan</button></div>
+  <div role="tabpanel" id="p-dalam" aria-labelledby="t-dalam" class="pnl"><div class="tbl"><table><thead><tr><th scope=col>Unit</th><th scope=col>12 jam</th><th scope=col>Full day (24 jam)</th></tr></thead><tbody><tr><th scope=row data-l="Unit">Avanza / Ertiga / Mobilio</th><td data-l="12 jam">Rp450.000</td><td data-l="Full day (24 jam)">Rp600.000</td></tr><tr><th scope=row data-l="Unit">Xpander</th><td data-l="12 jam">Rp550.000</td><td data-l="Full day (24 jam)">Rp700.000</td></tr><tr><th scope=row data-l="Unit">Innova Zenix</th><td data-l="12 jam">Rp750.000</td><td data-l="Full day (24 jam)">Rp950.000</td></tr><tr><th scope=row data-l="Unit">Fortuner / Pajero Sport</th><td data-l="12 jam">Rp1.500.000</td><td data-l="Full day (24 jam)">Rp1.800.000</td></tr><tr><th scope=row data-l="Unit">Hiace Premio</th><td data-l="12 jam">Rp1.500.000</td><td data-l="Full day (24 jam)">Rp1.900.000</td></tr><tr><th scope=row data-l="Unit">Alphard</th><td data-l="12 jam">Rp2.800.000</td><td data-l="Full day (24 jam)">Rp3.500.000</td></tr></tbody></table></div><ul class="cat"><li>Harga sudah termasuk mobil dan supir.</li><li>Belum termasuk BBM, tol, parkir, dan makan supir.</li><li>Pemakaian full day berakhir pukul 23.30 WIB; kelebihan waktu dikenakan biaya lembur.</li></ul></div><div role="tabpanel" id="p-luar" aria-labelledby="t-luar" class="pnl" hidden><div class="tbl"><table><thead><tr><th scope=col>Unit</th><th scope=col>12 jam</th><th scope=col>Full day (24 jam)</th></tr></thead><tbody><tr><th scope=row data-l="Unit">Avanza / Ertiga / Mobilio</th><td data-l="12 jam">Rp500.000</td><td data-l="Full day (24 jam)">Rp650.000</td></tr><tr><th scope=row data-l="Unit">Xpander</th><td data-l="12 jam">Rp600.000</td><td data-l="Full day (24 jam)">Rp750.000</td></tr><tr><th scope=row data-l="Unit">Innova Zenix</th><td data-l="12 jam">Rp800.000</td><td data-l="Full day (24 jam)">Rp1.000.000</td></tr><tr><th scope=row data-l="Unit">Fortuner / Pajero Sport</th><td data-l="12 jam">Rp1.700.000</td><td data-l="Full day (24 jam)">Rp2.000.000</td></tr><tr><th scope=row data-l="Unit">Hiace Premio</th><td data-l="12 jam">Rp1.700.000</td><td data-l="Full day (24 jam)">Rp2.100.000</td></tr><tr><th scope=row data-l="Unit">Alphard</th><td data-l="12 jam">Rp3.000.000</td><td data-l="Full day (24 jam)">Rp3.800.000</td></tr></tbody></table></div><ul class="cat"><li>Berlaku untuk tujuan Jawa Barat dan Banten; tujuan lain melalui konfirmasi.</li><li>Perjalanan menginap ditambah biaya penginapan supir Rp150.000 per malam.</li><li>Lembur Rp50.000–Rp75.000 per jam, sesuai unit.</li></ul></div><div role="tabpanel" id="p-lepas" aria-labelledby="t-lepas" class="pnl" hidden><div class="tbl"><table><thead><tr><th scope=col>Unit</th><th scope=col>Harian</th><th scope=col>Bulanan</th></tr></thead><tbody><tr><th scope=row data-l="Unit">Honda Brio (A/T)</th><td data-l="Harian">Rp350.000</td><td data-l="Bulanan">Rp6.000.000</td></tr><tr><th scope=row data-l="Unit">Avanza / Xenia (M/T)</th><td data-l="Harian">Rp400.000</td><td data-l="Bulanan">Rp6.500.000</td></tr><tr><th scope=row data-l="Unit">Avanza / Xenia (A/T)</th><td data-l="Harian">Rp450.000</td><td data-l="Bulanan">Rp7.000.000</td></tr><tr><th scope=row data-l="Unit">Ertiga (A/T)</th><td data-l="Harian">Rp450.000</td><td data-l="Bulanan">Rp7.000.000</td></tr><tr><th scope=row data-l="Unit">Xpander (A/T)</th><td data-l="Harian">Rp500.000</td><td data-l="Bulanan">Rp8.000.000</td></tr><tr><th scope=row data-l="Unit">Innova Zenix (A/T)</th><td data-l="Harian">Rp700.000</td><td data-l="Bulanan">Rp12.000.000</td></tr></tbody></table></div><ul class="cat"><li>Pembayaran dilakukan di muka, ditambah deposit yang dikembalikan saat unit kembali.</li><li>Wajib melengkapi dokumen pada bagian Syarat sewa.</li><li>Unit Fortuner dan Alphard hanya tersedia dengan supir.</li></ul></div><div role="tabpanel" id="p-bandara" aria-labelledby="t-bandara" class="pnl" hidden><div class="tbl"><table><thead><tr><th scope=col>Rute dari Bandara Soekarno-Hatta</th><th scope=col>Avanza / Ertiga</th><th scope=col>Innova Zenix</th></tr></thead><tbody><tr><th scope=row data-l="Rute dari Bandara Soekarno-Hatta">Kota Tangerang / Ciledug</th><td data-l="Avanza / Ertiga">Rp300.000</td><td data-l="Innova Zenix">Rp400.000</td></tr><tr><th scope=row data-l="Rute dari Bandara Soekarno-Hatta">Bintaro / Pondok Aren</th><td data-l="Avanza / Ertiga">Rp325.000</td><td data-l="Innova Zenix">Rp425.000</td></tr><tr><th scope=row data-l="Rute dari Bandara Soekarno-Hatta">BSD / Serpong</th><td data-l="Avanza / Ertiga">Rp350.000</td><td data-l="Innova Zenix">Rp450.000</td></tr><tr><th scope=row data-l="Rute dari Bandara Soekarno-Hatta">Jakarta Selatan</th><td data-l="Avanza / Ertiga">Rp350.000</td><td data-l="Innova Zenix">Rp475.000</td></tr><tr><th scope=row data-l="Rute dari Bandara Soekarno-Hatta">Jakarta Pusat</th><td data-l="Avanza / Ertiga">Rp350.000</td><td data-l="Innova Zenix">Rp475.000</td></tr><tr><th scope=row data-l="Rute dari Bandara Soekarno-Hatta">Depok</th><td data-l="Avanza / Ertiga">Rp450.000</td><td data-l="Innova Zenix">Rp550.000</td></tr><tr><th scope=row data-l="Rute dari Bandara Soekarno-Hatta">Bogor</th><td data-l="Avanza / Ertiga">Rp550.000</td><td data-l="Innova Zenix">Rp650.000</td></tr><tr><th scope=row data-l="Rute dari Bandara Soekarno-Hatta">Bandung</th><td data-l="Avanza / Ertiga">Rp1.000.000</td><td data-l="Innova Zenix">Rp1.250.000</td></tr></tbody></table></div><ul class="cat"><li>Harga sekali jalan, sudah termasuk supir, BBM, tol, dan parkir bandara.</li><li>Penjemputan disesuaikan dengan jadwal kedatangan pesawat.</li></ul></div><div role="tabpanel" id="p-bus" aria-labelledby="t-bus" class="pnl" hidden><div class="tbl"><table><thead><tr><th scope=col>Unit</th><th scope=col>Kapasitas</th><th scope=col>Mulai dari</th></tr></thead><tbody><tr><th scope=row data-l="Unit">Hiace Premio</th><td data-l="Kapasitas">14 kursi</td><td data-l="Mulai dari">Rp1.900.000 / hari</td></tr><tr><th scope=row data-l="Unit">Elf Long</th><td data-l="Kapasitas">19 kursi</td><td data-l="Mulai dari">Rp1.600.000 / hari</td></tr><tr><th scope=row data-l="Unit">Medium bus</th><td data-l="Kapasitas">31–35 kursi</td><td data-l="Mulai dari">Rp2.800.000 / hari</td></tr><tr><th scope=row data-l="Unit">Big bus pariwisata</th><td data-l="Kapasitas">45–59 kursi</td><td data-l="Mulai dari">Rp3.800.000 / hari</td></tr></tbody></table></div><ul class="cat"><li>Harga bus menyesuaikan tujuan, durasi, dan musim; konfirmasi melalui WhatsApp.</li><li>Cocok untuk ziarah, study tour, gathering kantor, dan acara keluarga.</li></ul></div>
+  <div class="catat"><p>Harga dapat berubah pada musim liburan dan hari raya. Konfirmasi harga terakhir dan ketersediaan unit melalui WhatsApp sebelum memesan. <strong>(Harga pada halaman ini masih contoh.)</strong></p><a class="btn btn--wa btn--s" href="https://wa.me/62895405551050?text=Selamat%20siang%2C%20Cahaya99%20Trans.%20Saya%20ingin%20menanyakan%20sewa%20mobil." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.600 15l-1.400 5 5.200-1.400A10 10 0 1 0 12 2zm5.200 14.100c-.2.600-1.300 1.200-1.800 1.200-.5.100-1 .2-3.300-.7-2.800-1.100-4.500-3.900-4.700-4.100-.1-.2-1.100-1.500-1.100-2.800s.7-2 1-2.300c.2-.3.500-.3.700-.3h.5c.2 0 .4 0 .6.500l.8 2c.1.200.1.300 0 .5l-.4.600-.4.400c-.1.200-.3.300-.1.600.2.300.8 1.300 1.700 2.100 1.200 1 2.100 1.300 2.400 1.500.3.100.5.100.6-.1l.8-1c.2-.3.400-.2.600-.1l1.900.9c.3.100.5.200.5.300.1.200.1.800-.1 1.400z"/></svg> Tanyakan harga</a></div>
+ </div>
+</section>
+
+<section class="sec" id="paket" aria-labelledby="pk-h">
+ <div class="container">
+  <div class="kep"><div><span class="label">Paket sewa</span><h2 id="pk-h">Pilih skema yang paling pas.</h2><p>Untuk kebutuhan pribadi, keluarga, maupun operasional perusahaan.</p></div></div>
+  <div class="pk">
+   <article class="pak" style="--w:#ffe3bd"><span class="pak__i"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.500"/><path d="M12 9.500V3M9.800 13.300 4 15.500M14.200 13.300l5.800 2.200"/></svg></span><h3>Sewa dengan supir</h3><p>Duduk tenang, supir yang mengantar ke tujuan.</p><ul><li>Dalam kota dan luar kota</li><li>Paket 12 jam atau full day</li><li>Antar jemput bandara</li></ul><a class="btn btn--gelap btn--s" href="#hubungi" data-pilih="Sewa mobil dengan supir">Pesan dengan supir</a></article>
+   <article class="pak" style="--w:#d3f0e2"><span class="pak__i"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4"/><path d="m10.800 12.200 9.200-9.200M17 6l3 3M14 9l2 2"/></svg></span><h3>Sewa lepas kunci</h3><p>Setir sendiri, untuk harian maupun bulanan.</p><ul><li>Unit manual dan matic</li><li>Pembayaran di muka + deposit</li><li>Dokumen sesuai syarat sewa</li></ul><a class="btn btn--gelap btn--s" href="#hubungi" data-pilih="Sewa mobil lepas kunci">Pesan lepas kunci</a></article>
+   <article class="pak" style="--w:#d0e8ff"><span class="pak__i"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9 7.500h2M13 7.500h2M9 11.500h2M13 11.500h2M10 21v-4h4v4"/></svg></span><h3>Kontrak perusahaan</h3><p>Sewa bulanan atau tahunan untuk operasional kantor.</p><ul><li>Penawaran harga khusus</li><li>Invoice dan kontrak resmi</li><li>Unit dan supir tetap</li></ul><a class="btn btn--gelap btn--s" href="#hubungi" data-pilih="Kontrak perusahaan">Minta penawaran</a></article>
   </div>
+ </div>
+</section>
+
+<section class="sec sec--putih" id="syarat" aria-labelledby="sy-h">
+ <div class="container">
+  <div class="kep"><div><span class="label">Dokumen</span><h2 id="sy-h">Syarat sewa.</h2><p>Sewa dengan supir cukup dengan identitas pemesan. Sewa lepas kunci memerlukan dokumen berikut dan dapat disertai survei singkat.</p></div></div>
+  <div class="sy">
+   <div><h3>Perorangan</h3><ul><li>KTP dan Kartu Keluarga</li><li>SIM A yang masih berlaku</li><li>Kartu identitas pekerjaan atau usaha</li><li>Akun media sosial aktif</li><li>Deposit sesuai unit</li></ul></div>
+   <div><h3>Perusahaan</h3><ul><li>Surat permohonan sewa (PO)</li><li>NIB dan NPWP perusahaan</li><li>KTP penanggung jawab</li><li>SIM A pengemudi</li><li>Kontrak sewa bulanan atau tahunan</li></ul></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec" id="lokasi" aria-labelledby="lk-h">
+ <div class="container">
+  <div class="kep"><div><span class="label">Kantor</span><h2 id="lk-h">Kantor Cahaya99 Trans.</h2></div></div>
+  <div class="lok">
+   <div class="lok__k">
+    <div class="rate"><b>5,0</b><div><span class="st" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="m12 2.500 2.900 6 6.600.9-4.800 4.600 1.200 6.500L12 17.300l-5.900 3.200 1.200-6.500L2.500 9.400l6.600-.9z"/></svg><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="m12 2.500 2.900 6 6.600.9-4.800 4.600 1.200 6.500L12 17.300l-5.900 3.200 1.200-6.500L2.500 9.400l6.600-.9z"/></svg><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="m12 2.500 2.900 6 6.600.9-4.800 4.600 1.200 6.500L12 17.300l-5.900 3.200 1.200-6.500L2.500 9.400l6.600-.9z"/></svg><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="m12 2.500 2.900 6 6.600.9-4.800 4.600 1.200 6.500L12 17.300l-5.900 3.200 1.200-6.500L2.500 9.400l6.600-.9z"/></svg><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="m12 2.500 2.900 6 6.600.9-4.800 4.600 1.200 6.500L12 17.300l-5.900 3.200 1.200-6.500L2.500 9.400l6.600-.9z"/></svg></span><small>Penilaian pelanggan di Google Maps</small></div></div>
+    <p class="alamat">Komplek Karang Tengah Permai, Jl. Mahoni No. 8A Blok TI, Karang Timur, Kec. Karang Tengah, Kota Tangerang, Banten 15157</p>
+    <ul class="jam" id="jam"><li data-hari="0"><span>Senin</span><b>08.00–22.00</b></li><li data-hari="1"><span>Selasa</span><b>08.00–22.00</b></li><li data-hari="2"><span>Rabu</span><b>08.00–22.00</b></li><li data-hari="3"><span>Kamis</span><b>08.00–22.00</b></li><li data-hari="4"><span>Jumat</span><b>13.00–22.00</b></li><li data-hari="5"><span>Sabtu</span><b>08.00–24.00</b></li><li data-hari="6"><span>Minggu</span><b>08.00–22.00</b></li></ul>
+    <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn btn--gelap btn--s" href="https://www.google.com/maps/dir/?api=1&amp;destination=-6.2255128,106.7181082" target="_blank" rel="noopener">Petunjuk arah</a><a class="btn btn--terang btn--s" href="https://www.google.com/maps/place/Cahaya99Trans/data=!4m7!3m6!1s0x2e69f7b8f0603d63:0x5d0991d3ea919d88!8m2!3d-6.2255128!4d106.7181082!16s%2Fg%2F11gxtjj_5d!19sChIJYz1g8Lj3aS4RiJ2R6tORCV0?hl=id" target="_blank" rel="noopener">Baca ulasan</a></div>
+   </div>
+   <div class="lok__m"><iframe title="Peta lokasi Cahaya99 Trans" src="https://www.openstreetmap.org/export/embed.html?bbox=106.71310820000001,-6.228312799999999,106.7231082,-6.2227128&amp;layer=mapnik&amp;marker=-6.2255128,106.7181082" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec pesan" id="hubungi" aria-labelledby="hb-h">
+ <div class="container pesan__g">
+  <div class="pesan__t">
+   <span class="label" style="color:var(--sun2)">Pesan sekarang</span>
+   <h2 id="hb-h">Pesan unit untuk perjalanan Anda.</h2>
+   <p>Pilih layanan yang dibutuhkan, lalu pesan akan terbuka di WhatsApp dan dapat langsung dikirim kepada Cahaya99 Trans. Sertakan tanggal, tujuan, dan jumlah penumpang agar kami dapat segera mengonfirmasi.</p>
+  </div>
+  <form class="form" id="form" novalidate>
+   <fieldset><legend>Layanan yang dibutuhkan</legend><div class="pilih"><div><input type="radio" name="perlu" id="p0" value="Sewa mobil dengan supir"><label for="p0">Sewa mobil dengan supir</label></div><div><input type="radio" name="perlu" id="p1" value="Sewa mobil lepas kunci"><label for="p1">Sewa mobil lepas kunci</label></div><div><input type="radio" name="perlu" id="p2" value="Antar jemput bandara"><label for="p2">Antar jemput bandara</label></div><div><input type="radio" name="perlu" id="p3" value="Mobil pengantin"><label for="p3">Mobil pengantin</label></div><div><input type="radio" name="perlu" id="p4" value="Bus pariwisata dan rombongan"><label for="p4">Bus pariwisata dan rombongan</label></div><div><input type="radio" name="perlu" id="p5" value="Kontrak perusahaan"><label for="p5">Kontrak perusahaan</label></div><div><input type="radio" name="perlu" id="p6" value="Pertanyaan lainnya"><label for="p6">Pertanyaan lainnya</label></div></div></fieldset>
+   <div><label class="lbl" for="nama">Nama Anda</label><input type="text" id="nama" name="nama" autocomplete="name" placeholder="Nama lengkap"></div>
+   <div><label class="lbl" for="pesanTeks">Tanggal, tujuan, dan jumlah penumpang</label><textarea id="pesanTeks" name="pesan" placeholder="Contoh: 20 Desember, Tangerang ke Bandung, 6 orang"></textarea></div>
+   <p class="galat" id="galat" role="alert"></p>
+   <button class="btn btn--wa" type="submit"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.600 15l-1.400 5 5.200-1.400A10 10 0 1 0 12 2zm5.200 14.100c-.2.600-1.300 1.200-1.800 1.200-.5.100-1 .2-3.300-.7-2.800-1.100-4.500-3.900-4.700-4.100-.1-.2-1.100-1.500-1.100-2.800s.7-2 1-2.300c.2-.3.500-.3.700-.3h.5c.2 0 .4 0 .6.500l.8 2c.1.200.1.300 0 .5l-.4.600-.4.400c-.1.200-.3.300-.1.600.2.300.8 1.300 1.700 2.100 1.200 1 2.100 1.300 2.400 1.500.3.100.5.100.6-.1l.8-1c.2-.3.400-.2.600-.1l1.900.9c.3.100.5.200.5.300.1.200.1.800-.1 1.400z"/></svg> Kirim melalui WhatsApp</button>
+  </form>
+ </div>
 </section>
 </main>
 
 <footer class="foot">
-  <div class="container">
-    <div class="foot__grid">
-      <div><p class="kecil">Alamat</p><p>Komplek Karang Tengah Permai, Jl. Mahoni No. 8A Blok TI, Karang Timur, Kec. Karang Tengah, Kota Tangerang, Banten 15157</p></div>
-      <div><p class="kecil">Hubungi</p><div class="foot__links"><a href="https://wa.me/62895405551050" target="_blank" rel="noopener">WhatsApp 0895-4055-51050</a></div></div>
-      <div><p class="kecil">Halaman</p><div class="foot__links"><a href="#armada">Armada</a><a href="#harga">Daftar harga</a><a href="#layanan">Layanan</a><a href="#syarat">Syarat sewa</a></div></div>
-    </div>
-    <p class="foot__big" aria-hidden="true"><span>Cahaya99 Trans</span></p>
+ <div class="container">
+  <div class="foot__g">
+   <div><a class="logo" href="#top" style="padding:0"><i aria-hidden="true">99</i>Cahaya99 Trans</a><p>Komplek Karang Tengah Permai, Jl. Mahoni No. 8A Blok TI, Karang Timur, Kec. Karang Tengah, Kota Tangerang, Banten 15157</p></div>
+   <div><h4>Hubungi</h4><a href="https://wa.me/62895405551050" target="_blank" rel="noopener">WhatsApp 0895-4055-51050</a></div>
+   <div><h4>Halaman</h4><a href="#armada">Armada</a><a href="#harga">Daftar harga</a><a href="#paket">Paket sewa</a><a href="#syarat">Syarat sewa</a></div>
   </div>
-  <div class="container"><p class="foot__credit">Contoh tampilan website, dibuat oleh Baqil &middot; <a href="https://wa.me/628131880038" target="_blank" rel="noopener">0813-1880-038</a></p><p class="kredit">Foto armada sementara dari Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:2022_Toyota_Avanza_1.5_G_W101LE_(Philippines).jpg" target="_blank" rel="noopener">Ethan Llamas</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:2022_Toyota_Kijang_Innova_Zenix_V_(Indonesia)_front_view.jpg" target="_blank" rel="noopener">Andra Febrian</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:2021_Toyota_Fortuner_SRZ_2.7_4x2_(Indonesia)_front_view_01.jpg" target="_blank" rel="noopener">Andra Febrian</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:2022_Mitsubishi_Xpander_Ultimate_1.5_NC2W_(20220221).jpg" target="_blank" rel="noopener">オーバードライブ83</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:2019_Toyota_HiAce_Premio_2.8_GDH322R_(20190722).jpg" target="_blank" rel="noopener">オーバードライブ83</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:2023_Toyota_Alphard_Hybrid_Z.jpg" target="_blank" rel="noopener">TTTNIS</a> (CC0), <a href="https://commons.wikimedia.org/wiki/File:2019_Suzuki_Ertiga_%22Suzuki_Sport%22_(front),_West_Surabaya.jpg" target="_blank" rel="noopener">Alex Neman</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:2023_Honda_Brio_RS_(Indonesia)_front_view.jpg" target="_blank" rel="noopener">Andra Febrian</a> (CC BY-SA 4.0).</p></div>
+  <div class="foot__c">
+   <p>Contoh tampilan website, dibuat oleh Baqil &middot; <a href="https://wa.me/628131880038" target="_blank" rel="noopener">0813-1880-038</a></p>
+   <p class="kredit">Foto armada sementara dari Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:2022_Toyota_Avanza_1.5_G_W101LE_(Philippines).jpg" target="_blank" rel="noopener">Ethan Llamas</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:2022_Toyota_Kijang_Innova_Zenix_V_(Indonesia)_front_view.jpg" target="_blank" rel="noopener">Andra Febrian</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:2021_Toyota_Fortuner_SRZ_2.7_4x2_(Indonesia)_front_view_01.jpg" target="_blank" rel="noopener">Andra Febrian</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:2022_Mitsubishi_Xpander_Ultimate_1.5_NC2W_(20220221).jpg" target="_blank" rel="noopener">オーバードライブ83</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:2019_Toyota_HiAce_Premio_2.8_GDH322R_(20190722).jpg" target="_blank" rel="noopener">オーバードライブ83</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:2023_Toyota_Alphard_Hybrid_Z.jpg" target="_blank" rel="noopener">TTTNIS</a> (CC0), <a href="https://commons.wikimedia.org/wiki/File:2019_Suzuki_Ertiga_%22Suzuki_Sport%22_(front),_West_Surabaya.jpg" target="_blank" rel="noopener">Alex Neman</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:2023_Honda_Brio_RS_(Indonesia)_front_view.jpg" target="_blank" rel="noopener">Andra Febrian</a> (CC BY-SA 4.0).</p>
+  </div>
+ </div>
 </footer>
 
-<div class="bar" id="bar"><a class="btn btn--ghost" href="#harga">Daftar harga</a><a class="btn btn--solid" href="https://wa.me/62895405551050?text=Selamat%20siang%2C%20Cahaya99%20Trans.%20Saya%20ingin%20menanyakan%20sewa%20mobil." target="_blank" rel="noopener">WhatsApp</a></div>
+<div class="bar" id="bar"><a class="btn btn--terang" href="#harga">Daftar harga</a><a class="btn btn--wa" href="https://wa.me/62895405551050?text=Selamat%20siang%2C%20Cahaya99%20Trans.%20Saya%20ingin%20menanyakan%20sewa%20mobil." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.600 15l-1.400 5 5.200-1.400A10 10 0 1 0 12 2zm5.200 14.100c-.2.600-1.300 1.200-1.800 1.200-.5.100-1 .2-3.300-.7-2.800-1.100-4.500-3.900-4.700-4.100-.1-.2-1.100-1.500-1.100-2.800s.7-2 1-2.300c.2-.3.500-.3.700-.3h.5c.2 0 .4 0 .6.500l.8 2c.1.200.1.300 0 .5l-.4.600-.4.400c-.1.200-.3.300-.1.600.2.300.8 1.300 1.700 2.100 1.200 1 2.100 1.300 2.400 1.500.3.100.5.100.6-.1l.8-1c.2-.3.400-.2.600-.1l1.900.9c.3.100.5.200.5.300.1.200.1.800-.1 1.400z"/></svg> WhatsApp</a></div>
 
-<script>window.SITE={"wa": "62895405551050", "nama": "Cahaya99 Trans", "jam": {"Senin": "08.00–22.00", "Selasa": "08.00–22.00", "Rabu": "08.00–22.00", "Kamis": "08.00–22.00", "Jumat": "13.00–00.00", "Sabtu": "08.00–00.00", "Minggu": "08.00–22.00"}};</script>
 <script>
-(function(){var tabs=[].slice.call(document.querySelectorAll('[role=tab]'));
-function pilih(t,f){tabs.forEach(function(b){var on=b===t;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;document.getElementById(b.getAttribute('aria-controls')).hidden=!on;});if(f)t.focus();if(window.ScrollTrigger)ScrollTrigger.refresh();}
-tabs.forEach(function(b,i){b.addEventListener('click',function(){pilih(b)});b.addEventListener('keydown',function(e){var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(d){e.preventDefault();pilih(tabs[(i+d+tabs.length)%tabs.length],true);}});});})();
+(function(){
+ var NO="62895405551050", $=function(s,c){return (c||document).querySelector(s)}, $$=function(s,c){return [].slice.call((c||document).querySelectorAll(s))};
+ // menu
+ var bg=$("#burger"), mn=$("#menu");
+ function tutup(){mn.classList.remove("is-on");bg.setAttribute("aria-expanded","false")}
+ bg.addEventListener("click",function(){var o=mn.classList.toggle("is-on");bg.setAttribute("aria-expanded",o?"true":"false")});
+ $$("a",mn).forEach(function(a){a.addEventListener("click",tutup)});
+ document.addEventListener("keydown",function(e){if(e.key==="Escape")tutup()});
+ // tab harga
+ var tabs=$$('[role=tab]');
+ function pilihTab(t){tabs.forEach(function(x){var on=x===t;x.setAttribute("aria-selected",on);x.tabIndex=on?0:-1;$("#"+x.getAttribute("aria-controls")).hidden=!on});}
+ tabs.forEach(function(t,i){
+  t.addEventListener("click",function(){pilihTab(t)});
+  t.addEventListener("keydown",function(e){var n=null;if(e.key==="ArrowRight")n=tabs[(i+1)%tabs.length];if(e.key==="ArrowLeft")n=tabs[(i-1+tabs.length)%tabs.length];if(n){e.preventDefault();n.focus();pilihTab(n)}});
+ });
+ // filter armada
+ $$(".filter button").forEach(function(b){b.addEventListener("click",function(){
+  $$(".filter button").forEach(function(x){x.setAttribute("aria-pressed",x===b)});
+  var f=b.dataset.f;$$("#grid8 .mob").forEach(function(m){m.hidden=!(f==="semua"||m.dataset.g===f)});
+ })});
+ // jam buka (WIB)
+ var JAM=['08.00-22.00', '08.00-22.00', '08.00-22.00', '08.00-22.00', '13.00-22.00', '08.00-00.00', '08.00-22.00'];
+ var hari=(function(){try{var w=new Intl.DateTimeFormat("en-US",{weekday:"short",timeZone:"Asia/Jakarta"}).format(new Date());return ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"].indexOf(w)}catch(e){return (new Date().getDay()+6)%7}})();
+ var el=$("[data-jam-hari-ini]");if(el&&hari>-1)el.textContent=JAM[hari].replace("-","–").replace("00.00","24.00");
+ var li=$('#jam li[data-hari="'+hari+'"]');if(li)li.classList.add("is-hari");
+ // pilih layanan dari tombol
+ $$("[data-pilih]").forEach(function(a){a.addEventListener("click",function(){var r=$$('input[name=perlu]').filter(function(x){return x.value===a.dataset.pilih})[0];if(r)r.checked=true})});
+ // form -> WhatsApp
+ $("#form").addEventListener("submit",function(e){
+  e.preventDefault();
+  var r=$("input[name=perlu]:checked"),n=$("#nama").value.trim(),p=$("#pesanTeks").value.trim(),g=$("#galat");
+  if(!r){g.textContent="Pilih layanan yang dibutuhkan terlebih dahulu.";return}
+  if(!n){g.textContent="Mohon isi nama Anda.";$("#nama").focus();return}
+  g.textContent="";
+  var t="Selamat siang, Cahaya99 Trans.\nSaya "+n+" ingin menanyakan: "+r.value+"."+(p?"\n"+p:"");
+  window.open("https://wa.me/"+NO+"?text="+encodeURIComponent(t),"_blank","noopener");
+ });
+})();
 </script>
-<script src="../../aset-mewah/vendor/gsap.min.js"></script>
-<script src="../../aset-mewah/vendor/ScrollTrigger.min.js"></script>
-<script src="../../aset-mewah/vendor/SplitText.min.js"></script>
-<script src="../../aset-mewah/vendor/lenis.min.js"></script>
-<script src="../../aset-mewah/ripple.js"></script>
-<script src="../../aset-mewah/mewah.js"></script>
 <script>/*baqil-buka*/(function(){try{if(navigator.webdriver||/[?&]saya\b/.test(location.search))return;setTimeout(function(){new Image().src="https://baqil-studio.pages.dev/o/buka?h="+location.host+"&p="+encodeURIComponent(location.pathname)},2500)}catch(e){}})()</script></body>
 </html>
