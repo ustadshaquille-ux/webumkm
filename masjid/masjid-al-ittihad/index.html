@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Masjid Al Ittihad | Jadwal shalat, kajian, zakat, dan informasi jamaah</title>
-<meta name="description" content="Website resmi Masjid Al Ittihad: jadwal shalat, agenda kajian, profil takmir, layanan zakat dan infak, laporan keuangan, video kajian, galeri, dan Rismalit.">
+<title>Masjid Jami Al-Ittihad Permata Pamulang | Jadwal shalat, kajian, zakat, dan informasi jamaah</title>
+<meta name="description" content="Website Masjid Jami Al-Ittihad Permata Pamulang: jadwal shalat, agenda kajian, profil takmir, layanan zakat dan infak, laporan keuangan, video kajian, galeri, dan Rismalit.">
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#0f3d2e">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -16,7 +16,7 @@
 html{scroll-behavior:smooth;scroll-padding-top:80px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 body{font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--kr);line-height:1.65;-webkit-font-smoothing:antialiased}
-img,svg{display:block;max-width:100%}
+img,svg{display:block;max-width:100%}img{height:auto}
 a{color:inherit}ul{list-style:none}
 .c{width:min(var(--max),100% - 32px);margin-inline:auto}
 :focus-visible{outline:3px solid var(--em);outline-offset:3px;border-radius:8px}
@@ -131,6 +131,14 @@ h2.t{font-size:clamp(28px,4vw,44px)}
 .ft .logo{color:#fff;margin-bottom:10px}.ft h4{color:#fff;font-size:13.5px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:10px}
 .ft a{display:block;text-decoration:none;padding:3px 0}.ft a:hover{color:#fff}
 .ft__c{margin-top:30px;padding-top:18px;border-top:1px solid #1a4636;font-size:13px;color:#86a395}.ft__c a{display:inline;text-decoration:underline}
+.hf{border-radius:28px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(0,0,0,.6),0 0 0 6px rgba(201,161,74,.35)}.hf img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.kj article.ps{flex-direction:column;padding:0;overflow:hidden;gap:0}.kj .ps img{width:100%;aspect-ratio:16/9;object-fit:cover}.kj .ps>div{padding:18px 22px 22px}
+.bt img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.gl div{background-size:cover!important;background-position:center!important;color:transparent!important}
+.rm__f{border-radius:24px;overflow:hidden;margin-bottom:16px}.rm__f img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.sos{display:flex;flex-wrap:wrap;gap:10px}
+.peta iframe{width:100%;height:100%;min-height:320px;border:0;border-radius:var(--r)}.peta{padding:0;overflow:hidden}
+@media (max-width:980px){.hf{order:-1}}
 @media (max-width:980px){
  .hero__g,.zk,.kp,.rm,.kt{grid-template-columns:1fr}
  .kub{width:min(260px,60%);order:-1}
@@ -147,7 +155,7 @@ h2.t{font-size:clamp(28px,4vw,44px)}
 <body>
 <a class="skip" href="#isi">Langsung ke isi halaman</a>
 <header class="nav"><div class="c nav__in">
- <a class="logo" href="#top" aria-label="Masjid Al Ittihad, ke atas halaman"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#0f3d2e"/><path d="M12 28V19c0-5 3.500-8 8-12 4.500 4 8 7 8 12v9z" fill="#c9a14a"/><path d="M18 28v-5a2 2 0 0 1 4 0v5z" fill="#0f3d2e"/></svg>Masjid Al Ittihad</a>
+ <a class="logo" href="#top" aria-label="Masjid Al-Ittihad, ke atas halaman"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#0f3d2e"/><path d="M12 28V19c0-5 3.500-8 8-12 4.500 4 8 7 8 12v9z" fill="#c9a14a"/><path d="M18 28v-5a2 2 0 0 1 4 0v5z" fill="#0f3d2e"/></svg>Masjid Al-Ittihad</a>
  <nav class="nav__l" aria-label="Utama"><a href="#shalat">Jadwal</a><a href="#kajian">Kajian</a><a href="#takmir">Takmir</a><a href="#zakat">Zakat</a><a href="#keuangan">Keuangan</a><a href="#video">Video</a><a href="#kontak">Kontak</a></nav>
  <a class="btn btn--hj btn--s" href="#zakat">Infak</a>
  <button class="burger" id="bg" aria-label="Buka menu" aria-expanded="false"><i></i><i></i></button>
@@ -158,13 +166,11 @@ h2.t{font-size:clamp(28px,4vw,44px)}
 <section class="hero" id="top"><div class="c hero__g">
  <div>
   <p class="salam">Assalamu’alaikum warahmatullahi wabarakatuh</p>
-  <h1>Selamat datang di Masjid Al Ittihad.</h1>
+  <h1>Selamat datang di Masjid Al-Ittihad Permata Pamulang.</h1>
   <p>Pusat ibadah, ilmu, dan kebersamaan jamaah. Temukan jadwal shalat, agenda kajian, laporan keuangan yang terbuka, serta kegiatan remaja masjid di satu tempat.</p>
   <div class="hero__b"><a class="btn btn--em" href="#shalat">Lihat jadwal shalat</a><a class="btn btn--out" href="#kajian">Agenda kajian</a></div>
  </div>
- <div class="kub" aria-hidden="true">
-  <svg viewBox="0 0 400 360" fill="currentColor"><rect x="40" y="170" width="14" height="150" rx="3"/><path d="M47 80c-7 14-9 26-9 40h18c0-14-2-26-9-40z"/><rect x="346" y="170" width="14" height="150" rx="3"/><path d="M353 80c-7 14-9 26-9 40h18c0-14-2-26-9-40z"/><path d="M130 190c0-60 34-84 70-132 36 48 70 72 70 132z"/><rect x="200" y="30" width="0" height="0"/><path d="M200 30v28M192 40h16" stroke="#c9a14a" stroke-width="4" fill="none" stroke-linecap="round"/><rect x="100" y="190" width="200" height="130" rx="4"/><path d="M180 320v-60a20 20 0 0 1 40 0v60z" fill="#0f3d2e"/><path d="M118 320v-40a12 12 0 0 1 24 0v40zM258 320v-40a12 12 0 0 1 24 0v40z" fill="#0f3d2e"/><rect x="20" y="320" width="360" height="10" rx="3"/></svg>
- </div>
+ <figure class="hf"><img src="img/jamaah.webp" width="960" height="720" fetchpriority="high" alt="Jamaah dan pengurus Masjid Al-Ittihad Permata Pamulang"></figure>
 </div></section>
 
 <section class="now c" id="shalat" aria-labelledby="sh-h">
@@ -178,25 +184,25 @@ h2.t{font-size:clamp(28px,4vw,44px)}
    <li data-n="Maghrib"><span>Maghrib</span><b>18.04</b></li>
    <li data-n="Isya"><span>Isya</span><b>19.18</b></li>
   </ul>
-  <p class="now__c" id="ctt">Jadwal otomatis untuk wilayah Tangerang. Shalat Jumat dimulai pukul 11.45 (contoh).</p>
+  <p class="now__c" id="ctt">Jadwal otomatis untuk wilayah Pamulang dan sekitarnya.</p>
  </div>
 </section>
 
 <section class="sec" id="kajian" aria-labelledby="kj-h"><div class="c">
- <div class="sh"><div><span class="eb">Kajian</span><h2 class="t" id="kj-h">Agenda kajian.</h2><p>Kajian rutin yang terbuka untuk jamaah. (Jadwal pada halaman ini masih contoh.)</p></div></div>
+ <div class="sh"><div><span class="eb">Kajian</span><h2 class="t" id="kj-h">Agenda kajian.</h2><p>Kajian rutin yang terbuka untuk seluruh jamaah. Poster dan jadwal terbaru selalu dibagikan di media sosial masjid.</p></div></div>
  <div class="kj">
-  <article><div class="tgl"><b>Sen</b><span>Rutin</span></div><div><h3>Kajian Tafsir Ba’da Maghrib</h3><p>Pembahasan tafsir Al-Qur’an bersama ustadz tamu.</p><small>Setiap Senin · 18.30</small></div></article>
-  <article><div class="tgl"><b>Jum</b><span>Rutin</span></div><div><h3>Kuliah Subuh Jumat</h3><p>Kajian singkat setelah shalat Subuh berjamaah.</p><small>Setiap Jumat · 05.00</small></div></article>
-  <article><div class="tgl"><b>Ahd</b><span>Rutin</span></div><div><h3>Kajian Keluarga Muslim</h3><p>Parenting dan keluarga sakinah, terbuka untuk ibu dan bapak.</p><small>Setiap Ahad · 09.00</small></div></article>
+  <article class="ps"><img src="img/p-riyadh.webp" width="590" height="333" loading="lazy" alt="Poster kajian kitab Riyadhush Shalihin"><div><h3>Kajian Kitab Riyadhush Shalihin</h3><p>Kajian rutin pembahasan hadits per bab bersama asatidz.</p><small>Jadwal terbaru di Facebook dan Instagram</small></div></article>
+  <article class="ps"><img src="img/p-wajiz.webp" width="590" height="334" loading="lazy" alt="Poster kajian fiqih Islam Al-Wajiz kitab An Nikah"><div><h3>Kajian Fiqih Al-Wajiz, Kitab An Nikah</h3><p>Kajian fiqih keluarga, lanjutan setiap pekan.</p><small>Jadwal terbaru di Facebook dan Instagram</small></div></article>
+  <article class="ps"><img src="img/p-tafsir.webp" width="590" height="333" loading="lazy" alt="Poster kajian tafsir Shafwah At-Tafaasir"><div><h3>Tafsir Al-Qur’an, Kitab Shafwah At-Tafaasir</h3><p>Kajian tafsir rutin untuk jamaah umum.</p><small>Jadwal terbaru di Facebook dan Instagram</small></div></article>
  </div>
 </div></section>
 
 <section class="sec sec--p" aria-labelledby="bt-h"><div class="c">
  <div class="sh"><div><span class="eb">Kabar masjid</span><h2 class="t" id="bt-h">Berita dan kegiatan.</h2></div></div>
  <div class="bt">
-  <article><div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.600" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V10l8-6 8 6v11M9 21v-6h6v6"/></svg></div><div class="i"><small>Contoh berita</small><h3>Renovasi tempat wudhu tahap pertama</h3><p>Pengurus menyampaikan perkembangan renovasi dan kebutuhan dana yang masih terbuka bagi jamaah.</p></div></article>
-  <article><div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.600" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg></div><div class="i"><small>Contoh berita</small><h3>Pendaftaran TPA dibuka</h3><p>Belajar mengaji untuk anak usia dini hingga SD.</p></div></article>
-  <article><div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.600" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.500-7-10a4 4 0 0 1 7-2.500A4 4 0 0 1 19 11c0 5.500-7 10-7 10z"/></svg></div><div class="i"><small>Contoh berita</small><h3>Santunan anak yatim</h3><p>Kegiatan bulanan bersama jamaah dan remaja masjid.</p></div></article>
+  <article><img src="img/maulid.webp" width="848" height="478" loading="lazy" alt="Jamaah pada kajian Maulid Nabi"><div class="i"><small>Dokumentasi kegiatan</small><h3>Kajian Maulid Nabi Muhammad SAW 1448 H</h3><p>DKM melaporkan dokumentasi pelaksanaan kajian memperingati Maulid Nabi bersama jamaah.</p></div></article>
+  <article><img src="img/hadroh.webp" width="960" height="540" loading="lazy" alt="Penampilan hadroh di masjid"><div class="i"><small>Dokumentasi kegiatan</small><h3>Penampilan hadroh</h3><p>Lantunan shalawat mengiringi kegiatan di masjid.</p></div></article>
+  <article><img src="img/kajian.webp" width="848" height="478" loading="lazy" alt="Kajian bersama asatidz"><div class="i"><small>Dokumentasi kegiatan</small><h3>Kajian bersama asatidz</h3><p>Kajian rutin yang dihadiri jamaah sekitar Permata Pamulang.</p></div></article>
  </div>
 </div></section>
 
@@ -214,9 +220,9 @@ h2.t{font-size:clamp(28px,4vw,44px)}
  <div>
   <span class="eb">Zakat dan infak</span>
   <h2 class="t" id="zk-h">Tunaikan amanah, salurkan lewat UPZ masjid.</h2>
-  <p style="color:#cfe0d6;margin-top:14px;font-size:17px">Unit Pengumpul Zakat Masjid Al Ittihad menerima dan menyalurkan zakat, infak, dan sedekah kepada yang berhak. Setiap penyaluran dicatat dan dilaporkan secara terbuka.</p>
-  <div class="rek"><small>Rekening infak masjid (contoh)</small><b>Bank — nomor rekening menyusul</b><small>a.n. Masjid Al Ittihad</small></div>
-  <div class="hero__b"><a class="btn btn--em" href="#kontak">Konfirmasi donasi</a></div>
+  <p style="color:#cfe0d6;margin-top:14px;font-size:17px">Unit Pengumpul Zakat Masjid Al-Ittihad menerima dan menyalurkan zakat, infak, dan sedekah kepada yang berhak. Setiap penyaluran dicatat dan dilaporkan secara terbuka.</p>
+  <div class="rek"><small>Rekening infak masjid</small><b>Bank Syariah Indonesia (BSI)</b><small>a.n. Masjid Jami Al-Ittihad (Operasional)</small></div>
+  <div class="hero__b"><a class="btn btn--em" href="https://wa.me/6287713352005?text=Assalamu%E2%80%99alaikum%2C%20saya%20ingin%20konfirmasi%20donasi%20untuk%20Masjid%20Al-Ittihad." target="_blank" rel="noopener">Konfirmasi donasi via WhatsApp</a></div>
  </div>
  <div class="zk__l">
   <div><b>Zakat fitrah dan mal</b><span>Dihitung dan disalurkan oleh amil.</span></div>
@@ -237,43 +243,38 @@ h2.t{font-size:clamp(28px,4vw,44px)}
 </div></section>
 
 <section class="sec" id="video" aria-labelledby="vd-h"><div class="c">
- <div class="sh"><div><span class="eb">Video kajian</span><h2 class="t" id="vd-h">Tonton ulang kajian.</h2><p>Rekaman kajian dari kanal YouTube masjid, mudah diakses kapan saja. (Judul contoh.)</p></div></div>
+ <div class="sh"><div><span class="eb">Video kajian</span><h2 class="t" id="vd-h">Tonton ulang kajian.</h2><p>Rekaman kajian tersedia di kanal YouTube ITTIHAD-TV. (Judul di bawah contoh.)</p></div></div>
  <div class="vd">
-  <a href="#kontak"><div class="th"><span class="play"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></div><h3>Keutamaan shalat berjamaah</h3><small>Kajian Subuh · contoh</small></a>
-  <a href="#kontak"><div class="th"><span class="play"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></div><h3>Mendidik anak dengan keteladanan</h3><small>Kajian keluarga · contoh</small></a>
-  <a href="#kontak"><div class="th"><span class="play"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></div><h3>Fiqih zakat untuk karyawan</h3><small>Kajian Ahad · contoh</small></a>
+  <a href="https://www.youtube.com/results?search_query=ITTIHAD-TV+Permata+Pamulang" target="_blank" rel="noopener"><div class="th"><span class="play"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></div><h3>Keutamaan shalat berjamaah</h3><small>Kajian Subuh · contoh</small></a>
+  <a href="https://www.youtube.com/results?search_query=ITTIHAD-TV+Permata+Pamulang" target="_blank" rel="noopener"><div class="th"><span class="play"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></div><h3>Mendidik anak dengan keteladanan</h3><small>Kajian keluarga · contoh</small></a>
+  <a href="https://www.youtube.com/results?search_query=ITTIHAD-TV+Permata+Pamulang" target="_blank" rel="noopener"><div class="th"><span class="play"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></div><h3>Fiqih zakat untuk karyawan</h3><small>Kajian Ahad · contoh</small></a>
  </div>
 </div></section>
 
 <section class="sec sec--p" id="galeri" aria-labelledby="gl-h"><div class="c">
- <div class="sh"><div><span class="eb">Galeri</span><h2 class="t" id="gl-h">Dokumentasi kegiatan.</h2><p>Foto asli kegiatan masjid akan dipasang setelah dikirim pengurus.</p></div></div>
- <div class="gl"><div>Foto masjid</div><div>Kajian</div><div>Ramadhan</div><div>TPA</div><div>Santunan</div></div>
+ <div class="sh"><div><span class="eb">Galeri</span><h2 class="t" id="gl-h">Dokumentasi kegiatan.</h2><p>Sebagian dokumentasi kegiatan. Foto lengkap ada di <a href="https://www.facebook.com/Ittihadpermatapamulang" target="_blank" rel="noopener">Facebook Ittihad Permata Pamulang</a>.</p></div></div>
+ <div class="gl"><div role="img" aria-label="Jamaah memadati masjid" style="background:url(img/ramai.webp)"></div><div role="img" aria-label="Mimbar masjid" style="background:url(img/mimbar.webp)"></div><div role="img" aria-label="Shalat berjamaah" style="background:url(img/shalat.webp)"></div><div role="img" aria-label="Kuliah Subuh" style="background:url(img/p-fajar.webp)"></div><div role="img" aria-label="Kajian" style="background:url(img/kajian.webp)"></div></div>
 </div></section>
 
 <section class="sec" aria-labelledby="rm-h"><div class="c rm">
- <div><span class="eb" style="color:#6b5113">Remaja masjid</span><h2 id="rm-h">Rismalit, Remaja Islam Masjid Al Ittihad.</h2><p>Wadah remaja untuk belajar, berorganisasi, dan berkarya bersama dalam bingkai nilai Islam.</p><a class="btn btn--hj" href="#kontak">Gabung Rismalit</a></div>
+ <div><div class="rm__f"><img src="img/hadroh.webp" width="960" height="540" loading="lazy" alt="Remaja masjid"></div><span class="eb" style="color:#6b5113">Remaja masjid</span><h2 id="rm-h">Rismalit, Remaja Islam Masjid Al-Ittihad.</h2><p>Wadah remaja untuk belajar, berorganisasi, dan berkarya bersama dalam bingkai nilai Islam.</p><a class="btn btn--hj" href="#kontak">Gabung Rismalit</a></div>
  <ul><li>Kajian dan mentoring remaja</li><li>Bakti sosial dan santunan</li><li>Pelatihan kepemimpinan</li><li>Kegiatan Ramadhan dan hari besar</li></ul>
 </div></section>
 
 <section class="sec sec--p" id="kontak" aria-labelledby="kt-h"><div class="c">
  <div class="sh"><div><span class="eb">Kontak</span><h2 class="t" id="kt-h">Hubungi pengurus.</h2></div></div>
  <div class="kt">
-  <div class="kt__k">
-   <p><b>Alamat</b><br>Alamat lengkap masjid menyusul setelah data diterima.</p>
-   <p><b>Sekretariat</b><br>Buka setiap hari setelah shalat Ashar.</p>
-   <p><b>WhatsApp pengurus</b><br>Nomor menyusul.</p>
-   <a class="btn btn--hj" href="#top" style="justify-self:start">Kembali ke atas</a>
-  </div>
-  <div class="peta"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.600" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.200-7-11.500A7 7 0 0 1 19 9.500C19 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></svg><b>Peta lokasi</b><br>akan dipasang setelah alamat diterima</div></div>
+  <div class="kt__k"><p><b>Alamat</b><br>Masjid Jami Al-Ittihad, Permata Pamulang, Tangerang Selatan.</p><p><b>WhatsApp pengurus</b><br><a href="https://wa.me/6287713352005" target="_blank" rel="noopener">0877-1335-2005 (Abu Luqman)</a></p><p><b>Media sosial</b></p><div class="sos"><a class="btn btn--hj btn--s" href="https://www.facebook.com/Ittihadpermatapamulang" target="_blank" rel="noopener">Facebook</a><a class="btn btn--hj btn--s" href="https://www.instagram.com/ittihadpp" target="_blank" rel="noopener">Instagram @ittihadpp</a><a class="btn btn--hj btn--s" href="https://www.youtube.com/results?search_query=ITTIHAD-TV+Permata+Pamulang" target="_blank" rel="noopener">YouTube ITTIHAD-TV</a></div></div>
+  <div class="peta"><iframe title="Peta Masjid Al-Ittihad Permata Pamulang" src="https://maps.google.com/maps?q=Masjid%20Al%20Ittihad%20Permata%20Pamulang&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
  </div>
 </div></section>
 </main>
 
 <footer class="ft"><div class="c">
  <div class="ft__g">
-  <div><a class="logo" href="#top" style="padding:0">Masjid Al Ittihad</a><p>Pusat ibadah, ilmu, dan kebersamaan jamaah.</p></div>
+  <div><a class="logo" href="#top" style="padding:0">Masjid Al-Ittihad</a><p>Pusat ibadah, ilmu, dan kebersamaan jamaah.</p></div>
   <div><h4>Halaman</h4><a href="#shalat">Jadwal shalat</a><a href="#kajian">Agenda kajian</a><a href="#takmir">Profil takmir</a><a href="#keuangan">Laporan keuangan</a></div>
-  <div><h4>Layanan</h4><a href="#zakat">Zakat dan infak</a><a href="#video">Video kajian</a><a href="#galeri">Galeri</a><a href="#kontak">Kontak</a></div>
+  <div><h4>Ikuti kami</h4><a href="https://www.facebook.com/Ittihadpermatapamulang" target="_blank" rel="noopener">Facebook</a><a href="https://www.instagram.com/ittihadpp" target="_blank" rel="noopener">Instagram @ittihadpp</a><a href="https://www.youtube.com/results?search_query=ITTIHAD-TV+Permata+Pamulang" target="_blank" rel="noopener">YouTube ITTIHAD-TV</a></div><div style="display:none"><h4>Layanan</h4><a href="#zakat">Zakat dan infak</a><a href="#video">Video kajian</a><a href="#galeri">Galeri</a><a href="#kontak">Kontak</a></div>
  </div>
  <p class="ft__c">Contoh tampilan website, dibuat oleh Baqil &middot; <a href="https://wa.me/628131880038" target="_blank" rel="noopener">0813-1880-038</a></p>
 </div></footer>
@@ -285,7 +286,7 @@ h2.t{font-size:clamp(28px,4vw,44px)}
  bg.addEventListener("click",function(){var o=mn.classList.toggle("on");bg.setAttribute("aria-expanded",o)});
  [].forEach.call(mn.querySelectorAll("a"),function(a){a.addEventListener("click",function(){mn.classList.remove("on");bg.setAttribute("aria-expanded","false")})});
  var HARI=["Ahad","Senin","Selasa","Rabu","Kamis","Jumat","Sabtu"],BLN=["Januari","Februari","Maret","April","Mei","Juni","Juli","Agustus","September","Oktober","November","Desember"];
- var n=new Date();$("#tgl").textContent=HARI[n.getDay()]+", "+n.getDate()+" "+BLN[n.getMonth()]+" "+n.getFullYear()+" · Tangerang";
+ var n=new Date();$("#tgl").textContent=HARI[n.getDay()]+", "+n.getDate()+" "+BLN[n.getMonth()]+" "+n.getFullYear()+" · Pamulang";
  function tampil(t){
   var P=[["Subuh","Fajr"],["Terbit","Sunrise"],["Dzuhur","Dhuhr"],["Ashar","Asr"],["Maghrib","Maghrib"],["Isya","Isha"]];
   [].forEach.call(document.querySelectorAll("#wkt li"),function(li,i){var v=t[P[i][1]];if(v)li.querySelector("b").textContent=v.slice(0,5).replace(":",".")});
@@ -295,7 +296,7 @@ h2.t{font-size:clamp(28px,4vw,44px)}
   if(sel<0)sel=0;document.querySelectorAll("#wkt li")[sel].classList.add("is-next");
  }
  tampil({});
- try{fetch("https://api.aladhan.com/v1/timingsByCity?city=Tangerang&country=Indonesia&method=20").then(function(r){return r.json()}).then(function(j){if(j&&j.data&&j.data.timings)tampil(j.data.timings)}).catch(function(){})}catch(e){}
+ try{fetch("https://api.aladhan.com/v1/timings?latitude=-6.3428&longitude=106.7385&method=20").then(function(r){return r.json()}).then(function(j){if(j&&j.data&&j.data.timings)tampil(j.data.timings)}).catch(function(){})}catch(e){}
 })();
 </script>
 </body>
