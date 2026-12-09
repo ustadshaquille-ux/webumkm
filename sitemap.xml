@@ -1,4 +1,99 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://webumkm.my.id/</loc><lastmod>2026-11-19</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://webumkm.my.id/</loc><lastmod>2026-12-09</lastmod><priority>1.0</priority></url>
+  <url><loc>https://webumkm.my.id/solutions/</loc><lastmod>2026-12-09</lastmod><priority>0.7</priority></url>
+  <url><loc>https://webumkm.my.id/work/</loc><lastmod>2026-12-09</lastmod><priority>0.7</priority></url>
+  <url><loc>https://webumkm.my.id/clients/</loc><lastmod>2026-12-09</lastmod><priority>0.7</priority></url>
+  <url><loc>https://webumkm.my.id/contact/</loc><lastmod>2026-12-09</lastmod><priority>0.7</priority></url>
+  <url><loc>https://webumkm.my.id/p/lpk-tritama/</loc><lastmod>2026-12-09</lastmod><priority>0.7</priority></url>
+  <url><loc>https://webumkm.my.id/p/fisio-puri-bintaro/</loc><lastmod>2026-12-09</lastmod><priority>0.7</priority></url>
+  <url><loc>https://webumkm.my.id/p/smart-kitchen-set/</loc><lastmod>2026-12-09</lastmod><priority>0.7</priority></url>
+  <url><loc>https://webumkm.my.id/p/kontruksijaya88/</loc><lastmod>2026-12-09</lastmod><priority>0.7</priority></url>
+  <url><loc>https://webumkm.my.id/p/samudera-lefierte/</loc><lastmod>2026-12-09</lastmod><priority>0.7</priority></url>
+  <url><loc>https://webumkm.my.id/p/demo-engine/</loc><lastmod>2026-12-09</lastmod><priority>0.7</priority></url>
+  <url><loc>https://webumkm.my.id/p/showroom-3d/</loc><lastmod>2026-12-09</lastmod><priority>0.7</priority></url>
+  <url><loc>https://webumkm.my.id/p/griya-lembayung/</loc><lastmod>2026-12-09</lastmod><priority>0.7</priority></url>
+  <url><loc>https://webumkm.my.id/p/atlas-concierge/</loc><lastmod>2026-12-09</lastmod><priority>0.7</priority></url>
+  <url><loc>https://webumkm.my.id/p/tbagsbook/</loc><lastmod>2026-12-09</lastmod><priority>0.7</priority></url>
+  <url><loc>https://webumkm.my.id/p/salve-co/</loc><lastmod>2026-12-09</lastmod><priority>0.7</priority></url>
+  <url><loc>https://webumkm.my.id/p/noire/</loc><lastmod>2026-12-09</lastmod><priority>0.7</priority></url>
+  <url><loc>https://webumkm.my.id/p/live-order-flow-terminal/</loc><lastmod>2026-12-09</lastmod><priority>0.7</priority></url>
+  <url><loc>https://webumkm.my.id/p/macro-divergence-terminal/</loc><lastmod>2026-12-09</lastmod><priority>0.7</priority></url>
+  <url><loc>https://webumkm.my.id/p/equity-terminal/</loc><lastmod>2026-12-09</lastmod><priority>0.7</priority></url>
+  <url><loc>https://webumkm.my.id/layanan/</loc><lastmod>2026-12-09</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="id" href="https://webumkm.my.id/layanan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webumkm.my.id/services/"/></url>
+  <url><loc>https://webumkm.my.id/services/</loc><lastmod>2026-12-09</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="id" href="https://webumkm.my.id/layanan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webumkm.my.id/services/"/></url>
+  <url><loc>https://webumkm.my.id/layanan/jasa-pembuatan-website/</loc><lastmod>2026-12-09</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="id" href="https://webumkm.my.id/layanan/jasa-pembuatan-website/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webumkm.my.id/services/website-development/"/></url>
+  <url><loc>https://webumkm.my.id/layanan/jasa-pembuatan-website-tangerang/</loc><lastmod>2026-12-09</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="id" href="https://webumkm.my.id/layanan/jasa-pembuatan-website-tangerang/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webumkm.my.id/services/web-developer-jakarta-tangerang/"/></url>
+  <url><loc>https://webumkm.my.id/layanan/jasa-pembuatan-website-jakarta/</loc><lastmod>2026-12-09</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="id" href="https://webumkm.my.id/layanan/jasa-pembuatan-website-jakarta/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webumkm.my.id/services/web-developer-jakarta-tangerang/"/></url>
+  <url><loc>https://webumkm.my.id/layanan/jasa-pembuatan-website-umkm/</loc><lastmod>2026-12-09</lastmod><priority>0.9</priority></url>
+  <url><loc>https://webumkm.my.id/layanan/jasa-pembuatan-company-profile/</loc><lastmod>2026-12-09</lastmod><priority>0.9</priority></url>
+  <url><loc>https://webumkm.my.id/layanan/jasa-pembuatan-landing-page/</loc><lastmod>2026-12-09</lastmod><priority>0.9</priority></url>
+  <url><loc>https://webumkm.my.id/layanan/jasa-pembuatan-toko-online/</loc><lastmod>2026-12-09</lastmod><priority>0.9</priority></url>
+  <url><loc>https://webumkm.my.id/layanan/aplikasi-kasir-pos/</loc><lastmod>2026-12-09</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="id" href="https://webumkm.my.id/layanan/aplikasi-kasir-pos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webumkm.my.id/services/pos-system/"/></url>
+  <url><loc>https://webumkm.my.id/layanan/aplikasi-stok-barang-dan-invoice/</loc><lastmod>2026-12-09</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="id" href="https://webumkm.my.id/layanan/aplikasi-stok-barang-dan-invoice/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webumkm.my.id/services/inventory-invoicing-software/"/></url>
+  <url><loc>https://webumkm.my.id/layanan/aplikasi-absensi-karyawan/</loc><lastmod>2026-12-09</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="id" href="https://webumkm.my.id/layanan/aplikasi-absensi-karyawan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webumkm.my.id/services/attendance-payroll-app/"/></url>
+  <url><loc>https://webumkm.my.id/layanan/aplikasi-booking-reservasi-online/</loc><lastmod>2026-12-09</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="id" href="https://webumkm.my.id/layanan/aplikasi-booking-reservasi-online/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webumkm.my.id/services/booking-system/"/></url>
+  <url><loc>https://webumkm.my.id/layanan/jasa-pembuatan-aplikasi/</loc><lastmod>2026-12-09</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="id" href="https://webumkm.my.id/layanan/jasa-pembuatan-aplikasi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webumkm.my.id/services/custom-software-development/"/></url>
+  <url><loc>https://webumkm.my.id/layanan/software-house-tangerang/</loc><lastmod>2026-12-09</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="id" href="https://webumkm.my.id/layanan/software-house-tangerang/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webumkm.my.id/services/software-house-indonesia/"/></url>
+  <url><loc>https://webumkm.my.id/layanan/jasa-pembuatan-aplikasi-desktop/</loc><lastmod>2026-12-09</lastmod><priority>0.9</priority></url>
+  <url><loc>https://webumkm.my.id/layanan/dashboard-laporan-dan-otomasi/</loc><lastmod>2026-12-09</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="id" href="https://webumkm.my.id/layanan/dashboard-laporan-dan-otomasi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webumkm.my.id/services/dashboard-automation/"/></url>
+  <url><loc>https://webumkm.my.id/layanan/website-klinik/</loc><lastmod>2026-12-09</lastmod><priority>0.9</priority></url>
+  <url><loc>https://webumkm.my.id/layanan/website-kontraktor/</loc><lastmod>2026-12-09</lastmod><priority>0.9</priority></url>
+  <url><loc>https://webumkm.my.id/layanan/website-sekolah-dan-lembaga-pelatihan/</loc><lastmod>2026-12-09</lastmod><priority>0.9</priority></url>
+  <url><loc>https://webumkm.my.id/layanan/website-rental-dan-travel/</loc><lastmod>2026-12-09</lastmod><priority>0.9</priority></url>
+  <url><loc>https://webumkm.my.id/layanan/website-perumahan-dan-properti/</loc><lastmod>2026-12-09</lastmod><priority>0.9</priority></url>
+  <url><loc>https://webumkm.my.id/layanan/website-restoran-dan-kafe/</loc><lastmod>2026-12-09</lastmod><priority>0.9</priority></url>
+  <url><loc>https://webumkm.my.id/layanan/website-salon-dan-barbershop/</loc><lastmod>2026-12-09</lastmod><priority>0.9</priority></url>
+  <url><loc>https://webumkm.my.id/layanan/website-wedding-dan-event-organizer/</loc><lastmod>2026-12-09</lastmod><priority>0.9</priority></url>
+  <url><loc>https://webumkm.my.id/services/website-development/</loc><lastmod>2026-12-09</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webumkm.my.id/services/website-development/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://webumkm.my.id/layanan/jasa-pembuatan-website/"/></url>
+  <url><loc>https://webumkm.my.id/services/web-developer-jakarta-tangerang/</loc><lastmod>2026-12-09</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webumkm.my.id/services/web-developer-jakarta-tangerang/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://webumkm.my.id/layanan/jasa-pembuatan-website-tangerang/"/></url>
+  <url><loc>https://webumkm.my.id/services/software-house-indonesia/</loc><lastmod>2026-12-09</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webumkm.my.id/services/software-house-indonesia/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://webumkm.my.id/layanan/software-house-tangerang/"/></url>
+  <url><loc>https://webumkm.my.id/services/pos-system/</loc><lastmod>2026-12-09</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webumkm.my.id/services/pos-system/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://webumkm.my.id/layanan/aplikasi-kasir-pos/"/></url>
+  <url><loc>https://webumkm.my.id/services/inventory-invoicing-software/</loc><lastmod>2026-12-09</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webumkm.my.id/services/inventory-invoicing-software/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://webumkm.my.id/layanan/aplikasi-stok-barang-dan-invoice/"/></url>
+  <url><loc>https://webumkm.my.id/services/attendance-payroll-app/</loc><lastmod>2026-12-09</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webumkm.my.id/services/attendance-payroll-app/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://webumkm.my.id/layanan/aplikasi-absensi-karyawan/"/></url>
+  <url><loc>https://webumkm.my.id/services/booking-system/</loc><lastmod>2026-12-09</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webumkm.my.id/services/booking-system/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://webumkm.my.id/layanan/aplikasi-booking-reservasi-online/"/></url>
+  <url><loc>https://webumkm.my.id/services/custom-software-development/</loc><lastmod>2026-12-09</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webumkm.my.id/services/custom-software-development/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://webumkm.my.id/layanan/jasa-pembuatan-aplikasi/"/></url>
+  <url><loc>https://webumkm.my.id/services/dashboard-automation/</loc><lastmod>2026-12-09</lastmod><priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webumkm.my.id/services/dashboard-automation/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://webumkm.my.id/layanan/dashboard-laporan-dan-otomasi/"/></url>
 </urlset>

@@ -11,6 +11,16 @@ Allow: /sitemap.xml
 Allow: /robots.txt
 Allow: /og.jpg
 Allow: /google57e1949bbe64548b.html
+# 10 Des 2026: halaman portofolio + halaman layanan (SEO) boleh dicari.
+Allow: /solutions/
+Allow: /work/
+Allow: /clients/
+Allow: /contact/$
+Allow: /p/
+Allow: /showroom/
+Allow: /layanan/
+Allow: /services/
+Allow: /proyek.json
 Disallow: /
 
 Sitemap: https://webumkm.my.id/sitemap.xml

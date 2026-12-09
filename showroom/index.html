@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#F4F4F2" />
+    <meta name="color-scheme" content="light" />
+
+    <!-- ══ SEO DASAR — edit di sini ══════════════════════════════ -->
+    <title>Baqil · Software House in Tangerang &amp; Jakarta: Websites, Apps &amp; Business Systems</title>
+    <meta
+      name="description"
+      content="Baqil is a software house in Tangerang building websites, applications and business systems: booking, point of sale, attendance, quotations and reports. See a working demo of your own business before you commit."
+    />
+    <meta name="robots" content="index,follow,max-image-preview:large" />
+    <meta name="author" content="Bagas &amp; Shaquille" />
+    <meta
+      name="keywords"
+      content="Baqil, webumkm, software house, software house Tangerang, jasa pembuatan aplikasi, aplikasi kasir, aplikasi absensi, jasa pembuatan website, website UMKM, jasa website Tangerang, web developer Tangerang, website developer Jakarta, company profile, landing page, Indonesia"
+    />
+    <link rel="canonical" href="https://webumkm.my.id/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Baqil — Bagas &amp; Shaquille" />
+    <meta
+      property="og:description"
+      content="A software house that builds websites, apps and business systems around the way your business works. 1,490 demo websites built, client systems live."
+    />
+    <meta property="og:url" content="https://webumkm.my.id/" />
+    <meta property="og:site_name" content="Baqil" />
+    <!-- JPG 1200x630: pratinjau tautan di WhatsApp/LinkedIn (WebP transparan lama tampil terpotong / gelap) -->
+    <meta property="og:image" content="https://webumkm.my.id/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="en_US" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Live build + kursor desainer: sembunyikan konten SEBELUM render supaya tidak berkedip (lihat Swarm.tsx) -->
+    <script>
+      try {
+        var q = new URLSearchParams(location.search).has("build");
+        // 10 Des 2026: intro hanya di tab Home (tanpa hash atau #/), tetap main walau reduce-motion.
+        // Tautan hash lama (#projects) bukan Home; ?prerender = mesin pembuat HTML statis, tanpa intro.
+        var p = new URLSearchParams(location.search).has("prerender");
+        if (!p && (q || (location.pathname === "/" && !location.hash && localStorage.getItem("baqil-built-v3") !== "1")))
+          document.documentElement.classList.add("building");
+      } catch (e) {}
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "ProfessionalService",
+            "@id": "https://webumkm.my.id/#baqil",
+            "name": "Baqil",
+            "alternateName": ["Bagas & Shaquille", "Baqil Web Studio", "webumkm"],
+            "description": "Software house building websites, applications and business systems for businesses in Tangerang, Jakarta and across Indonesia.",
+            "url": "https://webumkm.my.id/",
+            "image": "https://webumkm.my.id/og.jpg",
+            "logo": "https://webumkm.my.id/favicon.svg",
+            "email": "baqilshop@gmail.com",
+            "address": { "@type": "PostalAddress", "addressLocality": "Tangerang", "addressRegion": "Banten", "addressCountry": "ID" },
+            "areaServed": ["Tangerang", "Tangerang Selatan", "Jakarta", "Indonesia"],
+            "founder": [{ "@type": "Person", "name": "Bagas" }, { "@type": "Person", "name": "Shaquille" }],
+            "knowsAbout": ["Website Development", "Company Profile Website", "Landing Page", "Web Application", "React", "Next.js", "Three.js"],
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "Software services",
+              "itemListElement": [
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Business website / company profile" } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Landing page" } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Web application with admin panel" } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Point of sale and inventory system" } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Attendance and payroll system" } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Online booking and registration system" } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Interactive 3D showroom" } }
+              ]
+            }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://webumkm.my.id/#web",
+            "name": "Baqil",
+            "url": "https://webumkm.my.id/",
+            "publisher": { "@id": "https://webumkm.my.id/#baqil" }
+          }
+        ]
+      }
+    </script>
+
+    <script type="module" crossorigin src="/assets/index-B68W-_B7.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CH4UfAvl.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
