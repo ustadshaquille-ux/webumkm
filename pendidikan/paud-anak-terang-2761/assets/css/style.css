@@ -59,7 +59,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 /* ---------- Tipografi ---------- */
 .f-display, h1, h2, h3, .logo, .besar, .kutip__t, .item__t { font-family: var(--f-display); font-weight: 400; font-variation-settings: "SOFT" 60, "WONK" 0; }
 h1, h2 { text-wrap: balance; }
-h2 { font-size: clamp(2.5rem, 5.2vw, 5.4rem); line-height: 1; letter-spacing: -.022em; }
+h2 { font-size: clamp(2.5rem, 5.2vw, 5.4rem); line-height: 1.02; letter-spacing: -.015em; }
 h3 { font-size: clamp(1.7rem, 2.5vw, 2.4rem); line-height: 1.1; letter-spacing: -.012em; }
 .kecil { font-size: .9rem; line-height: 1.55; color: var(--fg-2); }
 .on-dark .kecil { color: var(--dark-fg-2); }
@@ -125,7 +125,7 @@ p { max-width: 62ch; }
 .hero__shade { position: absolute; inset: 0; background: linear-gradient(to top, rgba(10, 18, 42, .86) 0%, rgba(10, 18, 42, .36) 46%, rgba(10, 18, 42, .42) 100%); pointer-events: none; }
 .hero__body { position: relative; padding-block: calc(var(--nav-h) + 40px) clamp(28px, 4.5vh, 56px); pointer-events: none; }
 .hero__body a, .hero__body .btn { pointer-events: auto; }
-.hero h1 { font-size: clamp(3.1rem, 8.2vw, 8.8rem); line-height: .96; letter-spacing: -.03em; max-width: 11em; font-weight: 400; }
+.hero h1 { font-size: clamp(3.1rem, 8vw, 8.6rem); line-height: .98; letter-spacing: -.012em; word-spacing: .04em; font-variation-settings: "SOFT" 80, "WONK" 0, "opsz" 96; max-width: 11em; font-weight: 400; }
 .hero h1 .mask { padding-block: .09em .16em; margin-block: -.09em -.16em; }
 .hero__foot { display: grid; grid-template-columns: minmax(0, 40ch) auto; justify-content: space-between; align-items: end; gap: 28px 48px; margin-top: clamp(28px, 5vh, 56px); padding-top: clamp(20px, 3vh, 32px); border-top: 1px solid rgba(255, 255, 255, .28); }
 .hero__sub { font-size: 1.1rem; line-height: 1.6; color: rgba(255, 255, 255, .88); }
@@ -223,7 +223,7 @@ p { max-width: 62ch; }
 .jarak { margin-top: clamp(30px, 4vw, 56px); border-top: 1px solid var(--line); }
 .jarak div { display: flex; justify-content: space-between; gap: 20px; padding: 15px 0; border-bottom: 1px solid var(--line); }
 .jarak dt { color: var(--fg-2); }
-.jarak dd { font-weight: 500; text-align: right; }
+.jarak dd { font-weight: 500; text-align: right; white-space: nowrap; }
 .lokasi__teks .btn { margin-top: 32px; }
 .lokasi__foto { grid-column: 7 / span 6; }
 .lokasi__foto .frame { aspect-ratio: 3 / 2; }
