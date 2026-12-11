@@ -230,6 +230,15 @@ tbody tr:last-child th,tbody tr:last-child td{border-bottom:0}
  th,td{padding:12px 8px;font-size:15px}
 }
 .lok{align-items:start}.lok__k{justify-content:center}.lok__m,.lok__m iframe{min-height:300px}
+
+.tg{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(24px,4vw,56px);align-items:center}
+.tg p{color:var(--ink2);margin-top:14px;max-width:38em}
+.tg ul{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.tg li{background:var(--sun3);border-radius:999px;padding:8px 16px;font-weight:600;font-size:15px}
+.tg__f{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.tg__f img{width:150px;height:150px;border-radius:50%;object-fit:cover;border:5px solid var(--sun);background:#fff}
+.tg__f img:nth-child(2){margin-top:34px}
+@media(max-width:860px){.tg{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -237,12 +246,12 @@ tbody tr:last-child th,tbody tr:last-child td{border-bottom:0}
 <header class="nav" id="nav">
  <div class="container nav__in">
   <a class="logo" href="#top" aria-label="Cahaya99 Trans, ke atas halaman"><img src="img/logo.webp" width="40" height="40" alt="" style="width:40px;height:40px;border-radius:50%">Cahaya99 Trans</a>
-  <nav class="nav__l" aria-label="Utama"><a href="#armada">Armada</a><a href="#harga">Daftar harga</a><a href="#lokasi">Lokasi</a></nav>
+  <nav class="nav__l" aria-label="Utama"><a href="#tentang">Tentang</a><a href="#armada">Armada</a><a href="#harga">Daftar harga</a><a href="#lokasi">Lokasi</a></nav>
   <a class="btn btn--gelap btn--s" href="#hubungi">Pesan unit</a>
   <button class="burger" id="burger" aria-label="Buka menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
  </div>
 </header>
-<div class="menu" id="menu"><a href="#armada">Armada</a><a href="#harga">Daftar harga</a><a href="#lokasi">Lokasi</a><a href="#hubungi">Pesan unit</a></div>
+<div class="menu" id="menu"><a href="#tentang">Tentang</a><a href="#armada">Armada</a><a href="#harga">Daftar harga</a><a href="#lokasi">Lokasi</a><a href="#hubungi">Pesan unit</a></div>
 
 <main id="isi">
 <section class="hero container" id="top">
@@ -258,6 +267,18 @@ tbody tr:last-child th,tbody tr:last-child td{border-bottom:0}
    <figure><img src="img/m-hiace.webp" width="960" height="720" fetchpriority="high" alt="Toyota Hiace Premio, unit terkecil Cahaya99 Trans"></figure>
    <div class="hero__chip"><small>Sewa bus mulai</small><b>Rp1.600.000 / hari</b></div>
   </div>
+ </div>
+</section>
+
+<section class="sec sec--putih" id="tentang" aria-labelledby="tg-h">
+ <div class="container tg">
+  <div>
+   <span class="label">Tentang kami</span><h2 id="tg-h">Tentang perusahaan.</h2>
+   <p>Cahaya99 Trans adalah agen/biro wisata perjalanan yang berdiri sejak tahun 2018. Kami berpengalaman di bidang pariwisata maupun transportasi, melayani paket wisata dan perjalanan tour domestik, serta rental transportasi wisata dengan kendaraan yang bersih, aman, terawat, dan nyaman.</p>
+   <ul><li>Paket Tour</li><li>Sewa Bus Pariwisata (Big Bus &amp; Medium Bus)</li><li>Rental Hiace &amp; Elf</li><li>Rental Mobil</li><li>Reservasi Wisata, Hotel &amp; Resto</li><li>Travel Dokumentasi</li></ul>
+   <p>Totalitas, loyalitas, dan integritas adalah modal kami dalam menjalankan usaha ini. Dengan pengalaman di jasa biro perjalanan, kami yakin dapat menjadi mitra perjalanan Anda dengan pelayanan yang baik dan memuaskan.</p>
+  </div>
+  <div class="tg__f"><img src="img/t-hiace.webp" alt="Hiace Cahaya99 Trans" width="150" height="150" loading="lazy"><img src="img/t-medium.webp" alt="Bus medium Cahaya99 Trans" width="150" height="150" loading="lazy"><img src="img/t-pohon.webp" alt="Rombongan wisata pelanggan" width="150" height="150" loading="lazy"></div>
  </div>
 </section>
 
@@ -312,7 +333,7 @@ tbody tr:last-child th,tbody tr:last-child td{border-bottom:0}
   <div class="foot__g">
    <div><a class="logo" href="#top" style="padding:0"><img src="img/logo.webp" width="40" height="40" alt="" style="width:40px;height:40px;border-radius:50%">Cahaya99 Trans</a><p>Komplek Karang Tengah Permai, Jl. Mahoni No. 8A Blok TI, Karang Timur, Kec. Karang Tengah, Kota Tangerang, Banten 15157</p></div>
    <div><h4>Hubungi</h4><a href="https://wa.me/62895405551050" target="_blank" rel="noopener">WhatsApp 0895-4055-51050</a><a href="https://www.instagram.com/cahaya99trans" target="_blank" rel="noopener">Instagram @cahaya99trans</a><a href="https://www.tiktok.com/@cahaya99_trans" target="_blank" rel="noopener">TikTok @cahaya99_trans</a></div>
-   <div><h4>Halaman</h4><a href="#armada">Armada</a><a href="#harga">Daftar harga</a></div>
+   <div><h4>Halaman</h4><a href="#tentang">Tentang</a><a href="#armada">Armada</a><a href="#harga">Daftar harga</a></div>
   </div>
   <div class="foot__c">
    <p>Contoh tampilan website, dibuat oleh Baqil &middot; <a href="https://wa.me/628131880038" target="_blank" rel="noopener">0813-1880-038</a></p>
