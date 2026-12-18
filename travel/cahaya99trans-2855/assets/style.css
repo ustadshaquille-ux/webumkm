@@ -306,7 +306,7 @@ tbody tr:hover{background:#fcfbf9}
 .nib{margin-top:10px;font-size:13px;opacity:.7;letter-spacing:.02em}
 .legal{margin-top:18px;font-size:14px;color:var(--muted)}
 .dok{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.dok img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:18px;background:var(--line)}
+.dok img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 68%;border-radius:18px;background:var(--line)}
 @media (max-width:860px){.dok{grid-template-columns:1fr 1fr;gap:10px}.dok img{border-radius:12px}}
 .units--4{grid-template-columns:repeat(4,1fr)}
 @media (max-width:1080px){.units--4{grid-template-columns:repeat(2,1fr)}}
