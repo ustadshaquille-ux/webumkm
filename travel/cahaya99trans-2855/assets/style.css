@@ -342,3 +342,10 @@ tbody tr:hover{background:#fcfbf9}
 @media (max-width:860px){.dokfull--3{columns:2}}
 @media (max-width:600px){.dokfull,.dokfull--3{columns:1}.dokfull img{border-radius:14px}}
 @media (max-width:1240px) and (min-width:1081px){.nav__l{gap:20px}.nav__l a{font-size:14.5px}}
+/* cuplikan beranda: satu baris rata tinggi, foto utuh (lebar sebanding bentuk foto) */
+.dokrow{display:flex;gap:16px;align-items:flex-start}
+.dokrow figure{margin:0;min-width:0}
+.dokrow img{width:100%;height:auto;border-radius:18px;background:var(--line);transition:opacity .25s}
+.dokrow:hover img{opacity:.92}
+@media (max-width:600px){.dokrow{flex-direction:column}.dokrow figure{flex:none!important;width:100%}.dokrow img{border-radius:14px}}
+.dokfull figure{flex:none!important}
