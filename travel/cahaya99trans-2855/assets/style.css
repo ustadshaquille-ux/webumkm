@@ -332,3 +332,4 @@ tbody tr:hover{background:#fcfbf9}
 .hblok .incl+.tbl{margin-top:0}
 .rows{margin-top:clamp(36px,5vw,56px)}
 @media (max-width:700px){.incl{grid-template-columns:1fr}.incl>div{border-left:0;border-top:1px solid rgba(255,255,255,.12);padding:14px 20px}.incl>div:first-child{border-top:0}}
+.unit__t .unit__k{font-size:13px;color:var(--muted);margin-top:-2px}
