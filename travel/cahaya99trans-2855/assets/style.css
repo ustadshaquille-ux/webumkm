@@ -85,7 +85,7 @@ h1,h2,h3{font-weight:600;letter-spacing:-.025em;line-height:1.12;color:var(--ink
 .sec--intro{padding-bottom:clamp(56px,7vw,88px)}
 
 /* kartu unit */
-.units{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.units{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .unit a{display:flex;flex-direction:column;height:100%;background:#fff;border-radius:var(--r);padding:10px;transition:box-shadow .35s var(--ease)}
 .unit a:hover{box-shadow:0 24px 48px -30px rgba(20,21,23,.35)}
 .unit__m{display:block;border-radius:16px;aspect-ratio:10/7;overflow:hidden}
@@ -300,3 +300,11 @@ tbody tr:hover{background:#fcfbf9}
  .row__b .btn{flex:1 1 100%}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+
+/* 18 Des 2026: mobil + driver, NIB, dokumentasi tour */
+.units__h{font-size:clamp(20px,2vw,24px);font-weight:600;letter-spacing:-.015em;margin:clamp(36px,4vw,52px) 0 18px}
+.nib{margin-top:10px;font-size:13px;opacity:.7;letter-spacing:.02em}
+.legal{margin-top:18px;font-size:14px;color:var(--muted)}
+.dok{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.dok img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:18px;background:var(--line)}
+@media (max-width:860px){.dok{grid-template-columns:1fr 1fr;gap:10px}.dok img{border-radius:12px}}
