@@ -333,19 +333,20 @@ tbody tr:hover{background:#fcfbf9}
 .rows{margin-top:clamp(36px,5vw,56px)}
 @media (max-width:700px){.incl{grid-template-columns:1fr}.incl>div{border-left:0;border-top:1px solid rgba(255,255,255,.12);padding:14px 20px}.incl>div:first-child{border-top:0}}
 .unit__t .unit__k{font-size:13px;color:var(--muted);margin-top:-2px}
-/* dokumentasi: foto utuh, bertingkat (18 Des 2026) */
-.dokfull{display:block;columns:2;column-gap:16px}
-.dokfull figure{break-inside:avoid;margin:0 0 16px}
-.dokfull img{width:100%;height:auto;border-radius:18px;background:var(--line);transition:opacity .25s}
-.dokfull a:hover img{opacity:.92}
-.dokfull--3{columns:3}
-@media (max-width:860px){.dokfull--3{columns:2}}
-@media (max-width:600px){.dokfull,.dokfull--3{columns:1}.dokfull img{border-radius:14px}}
-@media (max-width:1240px) and (min-width:1081px){.nav__l{gap:20px}.nav__l a{font-size:14.5px}}
-/* cuplikan beranda: satu baris rata tinggi, foto utuh (lebar sebanding bentuk foto) */
+/* dokumentasi (18 Des 2026): foto UTUH tanpa potong. Baris rata tinggi, urut kiri->kanan:
+   lebar tiap foto sebanding bentuknya (--ar = lebar/tinggi), jadi satu baris tingginya sama */
+.dokfull{display:flex;flex-wrap:wrap;gap:12px}
+.dokfull::after{content:"";flex:999 1 0}
+.dokfull figure{margin:0;min-width:0;flex:var(--ar) 1 calc(var(--ar) * 250px)}
+.dokfull img,.dokrow img{width:100%;height:auto;border-radius:16px;background:var(--line);transition:opacity .25s}
+.dokfull a{display:block}
+.dokfull a:hover img,.dokrow:hover img{opacity:.92}
 .dokrow{display:flex;gap:16px;align-items:flex-start}
-.dokrow figure{margin:0;min-width:0}
-.dokrow img{width:100%;height:auto;border-radius:18px;background:var(--line);transition:opacity .25s}
-.dokrow:hover img{opacity:.92}
-@media (max-width:600px){.dokrow{flex-direction:column}.dokrow figure{flex:none!important;width:100%}.dokrow img{border-radius:14px}}
-.dokfull figure{flex:none!important}
+.dokrow figure{margin:0;min-width:0;flex:var(--ar) 1 0}
+@media (max-width:600px){
+ .dokfull,.dokrow{flex-direction:column;gap:12px}
+ .dokfull figure,.dokrow figure{flex:none;width:100%}
+ .dokfull::after{display:none}
+ .dokfull img,.dokrow img{border-radius:12px}
+}
+@media (max-width:1240px) and (min-width:1081px){.nav__l{gap:20px}.nav__l a{font-size:14.5px}}
