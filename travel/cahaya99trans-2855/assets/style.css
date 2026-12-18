@@ -333,3 +333,12 @@ tbody tr:hover{background:#fcfbf9}
 .rows{margin-top:clamp(36px,5vw,56px)}
 @media (max-width:700px){.incl{grid-template-columns:1fr}.incl>div{border-left:0;border-top:1px solid rgba(255,255,255,.12);padding:14px 20px}.incl>div:first-child{border-top:0}}
 .unit__t .unit__k{font-size:13px;color:var(--muted);margin-top:-2px}
+/* dokumentasi: foto utuh, bertingkat (18 Des 2026) */
+.dokfull{display:block;columns:2;column-gap:16px}
+.dokfull figure{break-inside:avoid;margin:0 0 16px}
+.dokfull img{width:100%;height:auto;border-radius:18px;background:var(--line);transition:opacity .25s}
+.dokfull a:hover img{opacity:.92}
+.dokfull--3{columns:3}
+@media (max-width:860px){.dokfull--3{columns:2}}
+@media (max-width:600px){.dokfull,.dokfull--3{columns:1}.dokfull img{border-radius:14px}}
+@media (max-width:1240px) and (min-width:1081px){.nav__l{gap:20px}.nav__l a{font-size:14.5px}}
