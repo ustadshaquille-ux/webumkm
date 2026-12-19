@@ -108,22 +108,7 @@
     });
   }
 
-  /* ---------- Vila: geser samping saat gulir (desktop), geser jari (HP) ---------- */
-  const mm = gsap.matchMedia();
-  mm.add("(min-width: 900px)", () => {
-    if (reduce) return;
-    const track = $("#vilaTrack"), view = $("#vilaView"), bar = $("#vilaBar");
-    const g = () => parseFloat(getComputedStyle(view).paddingLeft) || 0;
-    const dist = () => Math.max(0, track.scrollWidth + 2 * g() - view.clientWidth);
-    gsap.to(track, {
-      x: () => -dist(), ease: "none",
-      scrollTrigger: {
-        trigger: "#vila", start: "top top", end: () => "+=" + Math.round(Math.max(dist() * 1.5, 480)), pin: true, scrub: 0.7, anticipatePin: 1, invalidateOnRefresh: true,
-        onUpdate: s => { bar.style.transform = `scaleX(${s.progress})`; },
-      },
-    });
-    return () => { bar.style.transform = ""; };
-  });
+  /* Program: kartu statis (grid di laptop, geser jari di HP). Tidak ada pin. */
 
   /* ---------- Pengalaman: daftar + foto bergantian ---------- */
   const items = $$("#pengList .item"), pimgs = $$(".peng__panel img");
