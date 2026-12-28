@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="only light">
+<title>Pilih website untuk usaha Anda | Baqil Studio</title>
+<meta name="description" content="Ketik nama usaha Anda dan lihat websitenya dalam enam gaya. Satu halaman Rp350.000, lima halaman Rp500.000 untuk tahun pertama, termasuk alamat website dan hosting.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Baqil Studio">
+<meta property="og:title" content="Pilih website untuk usaha Anda">
+<meta property="og:description" content="Ketik nama usaha Anda, lihat websitenya, harganya langsung terhitung.">
+<meta property="og:image" content="https://webumkm.my.id/pilih/img/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:url" content="https://webumkm.my.id/pilih/">
+<meta name="theme-color" content="#f8f8f6">
+<link rel="icon" href="img/ikon.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Geist:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="pilih.css?v=1">
+</head>
+<body>
+<a class="lompat" href="#gaya">Langsung ke pilihan gaya</a>
+<header class="atas">
+  <a class="merek" href="https://webumkm.my.id/"><img src="img/lambang.webp" width="30" height="36" alt=""><span>Baqil Studio</span></a>
+  <nav aria-label="Bagian halaman"><a href="#harga">Harga</a><a href="#contoh">Contoh</a><a href="#tanya">Tanya jawab</a></nav>
+</header>
+
+<main>
+<div class="rakit">
+  <section id="mulai">
+    <h1>Ketik nama usaha Anda, lihat websitenya.</h1>
+    <p class="awal">Satu halaman <b data-rp="satu">Rp350.000</b>, lima halaman <b data-rp="lima">Rp500.000</b>. Untuk satu tahun, sudah termasuk alamat website dan hosting. Dibayar setelah selesai dan Anda setujui.</p>
+    <label class="lbl" for="n">Nama usaha</label>
+    <input id="n" class="isian besar" type="text" maxlength="60" autocomplete="organization" placeholder="Contoh: Klinik Melati">
+    <p class="salah" id="n-salah" hidden>Tuliskan nama usaha Anda terlebih dahulu, supaya kami tahu pilihan ini milik siapa.</p>
+    <fieldset><legend class="lbl">Bidang usaha</legend><div class="pil" id="b"></div></fieldset>
+  </section>
+
+  <aside aria-label="Pratinjau website"><div class="lekat">
+    <div class="bingkai"><div class="bar"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 7V5a3.5 3.5 0 0 1 7 0v2M3 7h10v7H3z"/></svg><span id="bar"></span></div><div class="jendela" id="utama"></div></div>
+    <div class="bawahan"><div class="ganti" role="group" aria-label="Ukuran pratinjau"><button type="button" data-lihat="pc" aria-pressed="true">Laptop</button><button type="button" data-lihat="hp" aria-pressed="false">Ponsel</button></div><button type="button" class="teks" data-buka>Lihat sampai bawah</button></div>
+    <p class="kecil">Ini gambaran gayanya. Website Anda dibuat dengan foto, warna, dan tulisan usaha Anda sendiri.</p>
+    <div class="tetap"><div><strong data-total></strong><span data-rinci></span></div><a class="tombol" data-kirim target="_blank" rel="noopener" href="#ringkas">Kirim ke WhatsApp</a></div>
+  </div></aside>
+
+  <section id="gaya">
+    <h2>Pilih gayanya</h2>
+    <p>Belum yakin? Pakai saja yang kami sarankan, nanti masih bisa diganti.</p>
+    <div class="kartu" id="g" role="radiogroup" aria-label="Gaya website"></div>
+    <fieldset><legend class="lbl">Warna untuk gaya <span id="gnama"></span></legend><div class="warna" id="w"></div></fieldset>
+    <p class="asli" id="asli"></p>
+  </section>
+
+  <section id="halaman">
+    <h2>Berapa halaman?</h2>
+    <div class="dua" role="radiogroup" aria-label="Jumlah halaman">
+      <label class="opsi"><input type="radio" name="p" value="1"><span class="lembar" aria-hidden="true"><i></i></span><b>Satu halaman</b><strong data-rp="satu"></strong><small>Semua informasi dalam satu halaman yang digulir ke bawah. Cukup untuk memperkenalkan usaha.</small></label>
+      <label class="opsi"><input type="radio" name="p" value="5"><span class="lembar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><b>Lima halaman</b><strong data-rp="lima"></strong><small>Setiap bagian punya halaman sendiri dan menu di atas. Cocok untuk profil perusahaan.</small></label>
+    </div>
+    <fieldset id="hbox"><legend class="lbl">Halaman yang Anda perlukan</legend><div class="pil" id="h"></div></fieldset>
+    <p class="kecil" id="hket" aria-live="polite"></p>
+  </section>
+
+  <section id="alamat">
+    <h2>Alamat websitenya</h2>
+    <p>Ini yang diketik orang untuk membuka website Anda. Biaya di bawah ini untuk satu tahun.</p>
+    <div class="ketik" id="abox"><label class="sr" for="a">Nama alamat website</label><input id="a" class="isian" type="text" maxlength="40" inputmode="url" autocapitalize="none" autocomplete="off" spellcheck="false" placeholder="namausaha"><span id="aext"></span><button type="button" class="tombol tipis" id="cek">Cek alamat</button></div>
+    <p class="kecil" id="ahasil" aria-live="polite"></p>
+    <div class="baris" id="d" role="radiogroup" aria-label="Akhiran alamat"></div>
+  </section>
+
+  <section id="lain">
+    <h2>Ada kebutuhan lain?</h2>
+    <p>Bagian ini boleh dikosongkan.</p>
+    <fieldset><legend class="lbl">Fitur khusus</legend><div class="pil" id="f"></div><p class="kecil">Harga fitur khusus kami hitung setelah tahu kebutuhan Anda, dan ditulis sebelum dikerjakan.</p></fieldset>
+    <fieldset><legend class="lbl">Bahan yang sudah ada</legend><div class="pil" data-bebas="bahan"></div></fieldset>
+    <fieldset><legend class="lbl">Kapan dibutuhkan</legend><div class="pil" data-bebas="waktu" data-satu></div></fieldset>
+    <label class="lbl" for="suka">Website yang Anda suka</label>
+    <input id="suka" class="isian" type="text" maxlength="200" inputmode="url" placeholder="Tempel alamatnya di sini">
+    <label class="lbl" for="cat">Catatan</label>
+    <textarea id="cat" class="isian" rows="3" maxlength="500" placeholder="Hal yang wajib ada, atau yang tidak Anda sukai"></textarea>
+  </section>
+
+  <section id="ringkas">
+    <h2>Pilihan Anda</h2>
+    <dl id="daftar"></dl>
+    <div class="jumlah"><span>Total tahun pertama</span><strong data-total></strong></div>
+    <p class="kecil" id="jket"></p>
+    <a class="tombol lebar" data-kirim target="_blank" rel="noopener" href="#ringkas">Kirim pilihan ke WhatsApp</a>
+    <button type="button" class="tombol tipis lebar" id="salin">Salin link pilihan ini</button>
+    <p class="kecil">Mengirim pilihan belum berarti memesan. Link bisa Anda teruskan ke pemilik atau rekan kerja.</p>
+  </section>
+</div>
+
+<section id="harga" class="penuh">
+  <h2>Daftar harga</h2>
+  <div class="duakolom">
+    <table>
+      <caption class="sr">Harga pembuatan website untuk tahun pertama</caption>
+      <tbody>
+        <tr><th scope="row">Website satu halaman<small>Sering disebut landing page</small></th><td data-rp="satu"></td></tr>
+        <tr><th scope="row">Website lima halaman<small>Sering disebut company profile</small></th><td data-rp="lima"></td></tr>
+        <tr><th scope="row">Tambah halaman</th><td><span data-rp="tambah"></span> per halaman</td></tr>
+        <tr><th scope="row">Alamat .com sebagai pengganti .my.id</th><td id="hcom"></td></tr>
+        <tr><th scope="row">Tahun berikutnya<small>Alamat, hosting, dan perawatan</small></th><td>Sama dengan harga paket</td></tr>
+        <tr><th scope="row">Toko online, kasir, pemesanan jadwal<small>Dibuat sesuai cara kerja usaha Anda</small></th><td>Konsultasi gratis</td></tr>
+      </tbody>
+    </table>
+    <div><h3>Sudah termasuk di semua paket</h3>
+      <ul class="cek"><li>Alamat website .my.id selama satu tahun</li><li>Hosting, yaitu tempat menyimpan website, selama satu tahun</li><li>Halaman khusus untuk mengganti foto, teks, dan harga sendiri</li><li>Perubahan sampai sesuai dengan keinginan Anda</li><li>Tombol WhatsApp, peta, dan jam buka</li><li>Tampilan yang rapi di ponsel dan laptop</li><li>Didaftarkan ke Google</li></ul></div>
+  </div>
+</section>
+
+<section id="contoh" class="penuh">
+  <h2>Website klien kami</h2>
+  <p class="awal">Semuanya sudah berjalan dan bisa Anda buka sekarang.</p>
+  <div class="klien" id="klien"></div>
+</section>
+
+<section id="cara" class="penuh">
+  <h2>Setelah Anda mengirim pilihan</h2>
+  <ol>
+    <li><h3>Kami membalas di WhatsApp</h3><p>Anda mengirim foto usaha, daftar layanan, dan nomor yang aktif. Tulisannya bisa kami bantu susun.</p></li>
+    <li><h3>Website dibuat</h3><p>Satu halaman sekitar satu hari setelah foto dan teksnya lengkap. Untuk halaman lebih banyak, perkiraannya kami sampaikan di awal.</p></li>
+    <li><h3>Anda memeriksa</h3><p>Buka hasilnya di ponsel Anda. Bagian yang belum cocok kami ubah sampai sesuai.</p></li>
+    <li><h3>Anda membayar, website dipasang</h3><p>Pembayaran lewat transfer setelah Anda setuju. Kemudian kami ajari cara mengubah isinya.</p></li>
+  </ol>
+</section>
+
+<section id="tanya" class="penuh">
+  <h2>Yang sering ditanyakan</h2>
+  <div class="tj">
+    <details><summary>Harganya per bulan atau per tahun?</summary><p>Per tahun. <span data-rp="satu"></span> untuk satu halaman sudah mencakup pembuatan, alamat website, dan hosting selama satu tahun pertama. Tidak ada biaya bulanan.</p></details>
+    <details><summary>Tahun berikutnya membayar berapa?</summary><p>Sama dengan harga paket Anda, sudah mencakup alamat website, hosting, dan perawatan. Kami mengabari sebelum jatuh tempo, jadi Anda bisa memilih lanjut atau tidak.</p></details>
+    <details><summary>Apakah ada biaya lain?</summary><p>Biaya bertambah hanya kalau Anda meminta halaman tambahan, alamat selain .my.id, atau fitur khusus. Jumlahnya selalu kami sampaikan sebelum dikerjakan.</p></details>
+    <details><summary>Domain dan hosting itu apa?</summary><p>Domain adalah alamat website, seperti alamat rumah. Contohnya namausaha.my.id. Hosting adalah tempat menyimpan websitenya supaya bisa dibuka kapan saja. Keduanya sudah termasuk.</p></details>
+    <details><summary>Lebih baik .my.id atau .com?</summary><p>Keduanya sama-sama berfungsi. Alamat .my.id lebih hemat dan cocok untuk memulai. Alamat .com lebih dikenal orang dan cocok kalau Anda sering menawarkan jasa ke perusahaan.</p></details>
+    <details><summary>Bisakah saya mengubah isinya sendiri?</summary><p>Bisa. Anda mendapat halaman khusus untuk mengganti foto, harga, dan teks dari ponsel, dan kami ajari caranya. Untuk menambah halaman baru, kami yang mengerjakan.</p></details>
+    <details><summary>Bagaimana kalau hasilnya tidak cocok?</summary><p>Sampaikan bagian yang belum sesuai, lalu kami ubah. Anda baru membayar setelah menyetujui hasilnya.</p></details>
+    <details><summary>Apakah website saya muncul di Google?</summary><p>Kalau orang mengetik nama usaha Anda, biasanya muncul dalam 1 sampai 4 minggu. Untuk kata umum seperti "sewa mobil", waktunya lebih lama karena saingannya banyak, dan urutannya ditentukan Google.</p></details>
+    <details><summary>Saya belum punya logo atau foto. Bagaimana?</summary><p>Tetap bisa dimulai. Nama usaha Anda ditulis dengan huruf yang rapi sebagai pengganti logo, dan foto dari ponsel sudah cukup asalkan terang.</p></details>
+  </div>
+  <p class="awal">Pertanyaan Anda belum ada di sini? <a id="tanyawa" target="_blank" rel="noopener" href="#">Tanyakan lewat WhatsApp</a></p>
+</section>
+</main>
+
+<footer class="kaki"><span>Baqil Studio, Tangerang</span><a href="https://webumkm.my.id/">webumkm.my.id</a></footer>
+
+<div class="palang"><div><strong data-total></strong><span data-rinci></span></div><button type="button" class="tombol tipis" data-buka>Lihat</button><a class="tombol" data-kirim target="_blank" rel="noopener" href="#ringkas">Kirim</a></div>
+
+<dialog id="layar" aria-label="Pratinjau penuh"><div class="lbar"><div class="ganti" role="group" aria-label="Ukuran pratinjau"><button type="button" data-lihat="pc">Laptop</button><button type="button" data-lihat="hp">Ponsel</button></div><span id="lnama"></span><button type="button" class="tombol tipis" id="tutup">Tutup</button></div><div class="ljendela" id="penuh"></div></dialog>
+<noscript><p class="kecil" style="padding:20px">Halaman pilihan ini memerlukan JavaScript. Silakan hubungi kami di WhatsApp 0813-1880-038.</p></noscript>
+<script src="data.js?v=1"></script>
+<script src="pilih.js?v=1"></script>
+</body>
+</html>
