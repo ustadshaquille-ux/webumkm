@@ -7,27 +7,23 @@
     <meta name="color-scheme" content="light" />
 
     <!-- ══ SEO DASAR — edit di sini ══════════════════════════════ -->
-    <title>Baqil · Software House in Tangerang &amp; Jakarta: Websites, Apps &amp; Business Systems</title>
+    <title>Baqil Studio | Web Developer &amp; Software House in Tangerang</title>
     <meta
       name="description"
-      content="Baqil is a software house in Tangerang building websites, applications and business systems: booking, point of sale, attendance, quotations and reports. See a working demo of your own business before you commit."
+      content="Baqil Studio is a web and software developer in Tangerang, near Jakarta. Websites, apps, point of sale, booking and attendance systems. See a working demo first."
     />
     <meta name="robots" content="index,follow,max-image-preview:large" />
     <meta name="author" content="Bagas &amp; Shaquille" />
-    <meta
-      name="keywords"
-      content="Baqil, webumkm, software house, software house Tangerang, jasa pembuatan aplikasi, aplikasi kasir, aplikasi absensi, jasa pembuatan website, website UMKM, jasa website Tangerang, web developer Tangerang, website developer Jakarta, company profile, landing page, Indonesia"
-    />
     <link rel="canonical" href="https://webumkm.my.id/" />
 
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Baqil — Bagas &amp; Shaquille" />
+    <meta property="og:title" content="Baqil Studio | Web Developer &amp; Software House in Tangerang" />
     <meta
       property="og:description"
-      content="A software house that builds websites, apps and business systems around the way your business works. 1,490 demo websites built, client systems live."
+      content="Baqil Studio is a web and software developer in Tangerang, near Jakarta. Websites, apps, point of sale, booking and attendance systems. See a working demo first."
     />
     <meta property="og:url" content="https://webumkm.my.id/" />
-    <meta property="og:site_name" content="Baqil" />
+    <meta property="og:site_name" content="Baqil Studio" />
     <!-- JPG 1200x630: pratinjau tautan di WhatsApp/LinkedIn (WebP transparan lama tampil terpotong / gelap) -->
     <meta property="og:image" content="https://webumkm.my.id/og.jpg" />
     <meta property="og:image:width" content="1200" />
@@ -46,7 +42,9 @@
           document.documentElement.classList.add("building");
       } catch (e) {}
     </script>
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/ikon-192.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -59,48 +57,166 @@
         "@context": "https://schema.org",
         "@graph": [
           {
-            "@type": "ProfessionalService",
+            "@type": [
+              "Organization",
+              "ProfessionalService"
+            ],
             "@id": "https://webumkm.my.id/#baqil",
-            "name": "Baqil",
-            "alternateName": ["Bagas & Shaquille", "Baqil Web Studio", "webumkm"],
-            "description": "Software house building websites, applications and business systems for businesses in Tangerang, Jakarta and across Indonesia.",
+            "name": "Baqil Studio",
+            "alternateName": [
+              "Baqil",
+              "Baqil Web Studio",
+              "webumkm"
+            ],
+            "description": "Web developer and software house in Tangerang, Indonesia, building websites, applications and business systems for businesses in Tangerang, Jakarta and across Indonesia.",
             "url": "https://webumkm.my.id/",
             "image": "https://webumkm.my.id/og.jpg",
-            "logo": "https://webumkm.my.id/favicon.svg",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://webumkm.my.id/logo-baqil-studio.jpg",
+              "width": 512,
+              "height": 512
+            },
             "email": "baqilshop@gmail.com",
-            "address": { "@type": "PostalAddress", "addressLocality": "Tangerang", "addressRegion": "Banten", "addressCountry": "ID" },
-            "areaServed": ["Tangerang", "Tangerang Selatan", "Jakarta", "Indonesia"],
-            "founder": [{ "@type": "Person", "name": "Bagas" }, { "@type": "Person", "name": "Shaquille" }],
-            "knowsAbout": ["Website Development", "Company Profile Website", "Landing Page", "Web Application", "React", "Next.js", "Three.js"],
+            "telephone": "+628131880038",
+            "priceRange": "Rp350.000+",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Tangerang",
+              "addressRegion": "Banten",
+              "addressCountry": "ID"
+            },
+            "areaServed": [
+              "Tangerang",
+              "Tangerang Selatan",
+              "Jakarta",
+              "Indonesia"
+            ],
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "contactType": "sales",
+              "telephone": "+628131880038",
+              "email": "baqilshop@gmail.com",
+              "availableLanguage": [
+                "id",
+                "en"
+              ]
+            },
+            "founder": [
+              {
+                "@type": "Person",
+                "name": "Bagas",
+                "jobTitle": "Founder"
+              },
+              {
+                "@type": "Person",
+                "name": "Shaquille",
+                "jobTitle": "Founder"
+              }
+            ],
+            "sameAs": [
+              "https://www.instagram.com/baqil.web/"
+            ],
+            "knowsAbout": [
+              "Web development",
+              "Software development",
+              "Company profile website",
+              "Landing page",
+              "Web application",
+              "Point of sale software",
+              "Attendance software",
+              "React",
+              "TypeScript",
+              "Three.js"
+            ],
             "hasOfferCatalog": {
               "@type": "OfferCatalog",
-              "name": "Software services",
+              "name": "Web and software development services",
               "itemListElement": [
-                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Business website / company profile" } },
-                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Landing page" } },
-                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Web application with admin panel" } },
-                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Point of sale and inventory system" } },
-                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Attendance and payroll system" } },
-                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Online booking and registration system" } },
-                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Interactive 3D showroom" } }
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Website development",
+                    "url": "https://webumkm.my.id/services/website-development/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Custom software development",
+                    "url": "https://webumkm.my.id/services/custom-software-development/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Point of sale system",
+                    "url": "https://webumkm.my.id/services/pos-system/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Inventory and invoicing software",
+                    "url": "https://webumkm.my.id/services/inventory-invoicing-software/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Attendance and payroll app",
+                    "url": "https://webumkm.my.id/services/attendance-payroll-app/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Online booking system",
+                    "url": "https://webumkm.my.id/services/booking-system/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Dashboards and automation",
+                    "url": "https://webumkm.my.id/services/dashboard-automation/"
+                  }
+                }
               ]
             }
           },
           {
             "@type": "WebSite",
             "@id": "https://webumkm.my.id/#web",
-            "name": "Baqil",
+            "name": "Baqil Studio",
+            "alternateName": [
+              "Baqil",
+              "webumkm.my.id"
+            ],
             "url": "https://webumkm.my.id/",
-            "publisher": { "@id": "https://webumkm.my.id/#baqil" }
+            "inLanguage": [
+              "en",
+              "id"
+            ],
+            "publisher": {
+              "@id": "https://webumkm.my.id/#baqil"
+            }
           }
         ]
       }
     </script>
 
-    <script type="module" crossorigin src="/assets/index-DoOdv1jf.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BEcy4C-D.css">
+    <script type="module" crossorigin src="/assets/index-CWKxRt6d.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-Qm2Gux3V.css">
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root"></div>
   </body>
 </html>

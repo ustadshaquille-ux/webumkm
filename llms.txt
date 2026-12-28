@@ -1,0 +1,59 @@
+# Baqil Studio
+
+> Web developer and software house in Tangerang, Indonesia, run by its two founders, Bagas and Shaquille. Builds business websites, web apps, point of sale, inventory, attendance and booking systems for businesses in Tangerang, South Tangerang, Jakarta and online.
+
+- Website satu halaman: Rp350.000 untuk tahun pertama. Website lima halaman: Rp499.000 untuk tahun pertama. Termasuk domain .my.id, hosting dan halaman admin.
+- Kontak: WhatsApp +62 813-1880-038, baqilshop@gmail.com
+- Portfolio: https://webumkm.my.id/work/
+
+## Layanan (Bahasa Indonesia)
+- [Jasa pembuatan website](https://webumkm.my.id/layanan/jasa-pembuatan-website/): Jasa pembuatan website profesional untuk usaha: cepat di HP, muncul di Google, pesan langsung masuk WhatsApp, dan bisa Anda ubah sendiri lewat admin. Lihat demonya dulu.
+- [Website Tangerang](https://webumkm.my.id/layanan/jasa-pembuatan-website-tangerang/): Jasa pembuatan website di Tangerang: Ciledug, Larangan, Karang Tengah, Karawaci, Cipondoh. Bisa bertemu langsung, lihat demo dulu, bayar setelah selesai.
+- [Website Tangerang Selatan](https://webumkm.my.id/layanan/jasa-pembuatan-website-tangerang-selatan/): Jasa pembuatan website di Tangerang Selatan: BSD, Serpong, Bintaro, Pondok Aren, Pamulang dan Ciputat. Lihat website klien kami di wilayah Anda.
+- [Jakarta](https://webumkm.my.id/layanan/jasa-pembuatan-website-jakarta/): Jasa pembuatan website dan aplikasi untuk usaha di Jakarta Selatan, Jakarta Barat dan sekitarnya. Demo dulu, admin sendiri, dikerjakan langsung oleh developernya.
+- [Website UMKM](https://webumkm.my.id/layanan/jasa-pembuatan-website-umkm/): Jasa website untuk UMKM: lihat demo dari usaha Anda dulu, website usaha dibayar setelah online, admin sendiri, pesan langsung masuk WhatsApp.
+- [Company profile](https://webumkm.my.id/layanan/jasa-pembuatan-company-profile/): Website company profile untuk perusahaan, CV dan PT: tampil meyakinkan di depan klien dan tender, portofolio proyek, legalitas, dan admin untuk memperbarui sendiri.
+- [Landing page](https://webumkm.my.id/layanan/jasa-pembuatan-landing-page/): Landing page untuk iklan Meta, Google dan TikTok: satu halaman, satu tujuan, cepat dibuka, dan setiap klik diarahkan ke WhatsApp atau formulir.
+- [Toko online & katalog](https://webumkm.my.id/layanan/jasa-pembuatan-toko-online/): Website toko online dan katalog produk dengan pemesanan lewat WhatsApp: tanpa potongan marketplace, stok dan harga diatur sendiri dari admin.
+- [Aplikasi kasir · POS](https://webumkm.my.id/layanan/aplikasi-kasir-pos/): Aplikasi kasir (POS) dibuat sesuai usaha Anda: transaksi cepat, struk cetak atau WhatsApp, diskon, laporan tutup harian, bisa di tablet atau PC.
+- [Stok barang · gudang · invoice](https://webumkm.my.id/layanan/aplikasi-stok-barang-dan-invoice/): Aplikasi stok barang dan gudang: barang masuk-keluar, peringatan stok menipis, penawaran harga jadi invoice dalam satu menit, catatan supplier.
+- [Absensi · payroll](https://webumkm.my.id/layanan/aplikasi-absensi-karyawan/): Aplikasi absensi karyawan dari HP dengan lokasi GPS dan foto selfie, jadwal shift, izin dan cuti, gaji harian atau bulanan dihitung otomatis.
+- [Booking · reservasi · pendaftaran](https://webumkm.my.id/layanan/aplikasi-booking-reservasi-online/): Sistem booking dan reservasi online: kalender jadwal, pendaftaran, pengingat WhatsApp otomatis, dan riwayat pelanggan dalam satu daftar.
+- [Aplikasi custom](https://webumkm.my.id/layanan/jasa-pembuatan-aplikasi/): Jasa pembuatan aplikasi custom sesuai alur kerja usaha Anda: aplikasi web, HP dan desktop, terhubung dengan WhatsApp dan sistem yang sudah dipakai.
+- [Software house · Tangerang](https://webumkm.my.id/layanan/software-house-tangerang/): Software house di Tangerang untuk UMKM dan perusahaan: website, aplikasi kasir, absensi, booking, dashboard, dan aplikasi custom. Demo dulu, admin sendiri.
+- [Aplikasi desktop](https://webumkm.my.id/layanan/jasa-pembuatan-aplikasi-desktop/): Aplikasi desktop Windows untuk pekerjaan yang tetap di satu komputer: bisa offline, cepat, terhubung printer dan alat kantor, dengan fitur AI bila perlu.
+- [Dashboard · otomasi · chatbot](https://webumkm.my.id/layanan/dashboard-laporan-dan-otomasi/): Dashboard laporan penjualan dan kinerja dalam satu layar, laporan terjadwal otomatis, chatbot WhatsApp, dan pengumpulan data tanpa input manual.
+- [Jasa web developer](https://webumkm.my.id/layanan/jasa-web-developer/): Cari jasa web developer untuk usaha Anda? Bicara langsung dengan developernya, lihat demo sebelum membayar, dan terima website dengan halaman admin sendiri.
+- [Jasa software developer](https://webumkm.my.id/layanan/jasa-software-developer/): Jasa software developer dan programmer untuk usaha di Jakarta, Tangerang dan online: aplikasi internal, integrasi, otomasi dan perbaikan sistem yang ada.
+- [Harga pembuatan website](https://webumkm.my.id/layanan/harga-jasa-pembuatan-website/): Harga jasa pembuatan website yang jelas: satu halaman Rp350.000, lima halaman Rp499.000 untuk tahun pertama. Termasuk domain .my.id, hosting dan admin.
+- [Biaya pembuatan aplikasi](https://webumkm.my.id/layanan/biaya-pembuatan-aplikasi/): Apa yang menentukan biaya pembuatan aplikasi web, Android atau desktop, biaya yang sering lupa dihitung, dan cara memulai dengan anggaran kecil.
+- [Aplikasi Android](https://webumkm.my.id/layanan/jasa-pembuatan-aplikasi-android/): Jasa pembuatan aplikasi Android untuk usaha di Jakarta, Tangerang dan kota lain: aplikasi sales, absensi, pemesanan. Dipasang langsung atau lewat Play Store.
+- [Software house Jakarta](https://webumkm.my.id/layanan/software-house-jakarta/): Software house untuk usaha di Jakarta Selatan dan Jakarta Barat: aplikasi internal, website perusahaan dan otomasi, langsung dengan developernya.
+- [Website klinik](https://webumkm.my.id/layanan/website-klinik/): Website klinik dan praktik dengan booking jadwal via WhatsApp, daftar layanan, ulasan pasien, artikel kesehatan, dan admin untuk pemilik klinik.
+- [Website kontraktor](https://webumkm.my.id/layanan/website-kontraktor/): Website kontraktor dan jasa renovasi: portofolio proyek, permintaan survei lewat WhatsApp, dan sistem absensi serta upah tukang harian.
+- [Sekolah · LPK · kursus](https://webumkm.my.id/layanan/website-sekolah-dan-lembaga-pelatihan/): Website sekolah, LPK dan lembaga kursus dengan pendaftaran online, informasi program, legalitas, galeri kegiatan, dan admin untuk staf.
+- [Rental · sewa · travel](https://webumkm.my.id/layanan/website-rental-dan-travel/): Website untuk rental genset, sewa alat event, rental mobil dan travel: katalog armada, cek ketersediaan tanggal, dan pemesanan langsung ke WhatsApp.
+- [Perumahan · properti](https://webumkm.my.id/layanan/website-perumahan-dan-properti/): Website perumahan dan developer properti: siteplan interaktif 3D, status unit tersedia atau terjual, tipe rumah, simulasi KPR, dan kontak marketing.
+- [Restoran · kafe · kuliner](https://webumkm.my.id/layanan/website-restoran-dan-kafe/): Website restoran dan kafe: menu online dengan foto, reservasi meja, pesan antar lewat WhatsApp, jam buka dan lokasi, plus aplikasi kasir bila dibutuhkan.
+- [Salon · barbershop · spa](https://webumkm.my.id/layanan/website-salon-dan-barbershop/): Website salon, barbershop dan spa dengan booking online per kapster, daftar layanan dan harga, galeri hasil, dan pengingat jadwal lewat WhatsApp.
+- [Wedding · event organizer](https://webumkm.my.id/layanan/website-wedding-dan-event-organizer/): Website wedding organizer, EO dan vendor pernikahan: portofolio acara, paket layanan, cek tanggal kosong, dan konsultasi langsung lewat WhatsApp.
+
+## Services (English)
+- [Website development](https://webumkm.my.id/services/website-development/): Business websites built from scratch in Indonesia: fast on a phone, found on Google, enquiries straight to WhatsApp, and an admin you edit yourself. See a demo first.
+- [Jakarta · Tangerang](https://webumkm.my.id/services/web-developer-jakarta-tangerang/): Web developers based in Tangerang serving Jakarta, South Tangerang, BSD and Bintaro. Websites, booking systems and business apps, built by the people you talk to.
+- [Software house · Indonesia](https://webumkm.my.id/services/software-house-indonesia/): A two-founder software house in Tangerang, Indonesia, building websites, point of sale, attendance, booking and custom applications for businesses at home and abroad.
+- [Hire a software developer](https://webumkm.my.id/services/hire-software-developer-indonesia/): Hire web and software developers in Indonesia without a recruiter: two founders in Tangerang who design, build and maintain your product, in English.
+- [Point of sale](https://webumkm.my.id/services/pos-system/): A point of sale system built around how you sell: fast checkout, printed or WhatsApp receipts, discounts and payment methods, and a daily closing report.
+- [Inventory · invoicing](https://webumkm.my.id/services/inventory-invoicing-software/): Inventory software that tracks stock in, out and between warehouses, warns before items run out, and turns quotations into invoices in a minute.
+- [Attendance · payroll](https://webumkm.my.id/services/attendance-payroll-app/): Staff clock in from their phone with GPS and a selfie, shifts and leave in one place, and daily or monthly wages worked out from actual attendance.
+- [Booking · registration](https://webumkm.my.id/services/booking-system/): An online booking and registration system: customers pick an open slot, reminders go out automatically, and every request sits in one list with its status.
+- [Custom software](https://webumkm.my.id/services/custom-software-development/): Custom software built around your workflow: we map how the work is done today, then build the web, mobile or desktop system from the database up.
+- [Dashboards · automation](https://webumkm.my.id/services/dashboard-automation/): Sales and performance dashboards on one screen, scheduled reports to WhatsApp or email, chat bots, and data collection that no longer needs copying by hand.
+
+## Panduan
+- [Software house adalah apa, dan kapan Anda membutuhkannya?](https://webumkm.my.id/panduan/software-house-adalah/): Software house adalah perusahaan yang membuat perangkat lunak untuk pihak lain. Kenali cara kerjanya, bedanya dengan web developer dan software developer.
+- [Cara agar website muncul di Google, langkah demi langkah.](https://webumkm.my.id/panduan/cara-agar-website-muncul-di-google/): Langkah agar website muncul di Google: cek indeks, daftar Search Console, kirim sitemap, tulis halaman per layanan, dan lengkapi Profil Bisnis Google.
+- [Domain dan hosting adalah apa? Penjelasan tanpa istilah rumit.](https://webumkm.my.id/panduan/domain-dan-hosting-adalah/): Domain adalah alamat website, hosting adalah tempat menyimpannya. Penjelasan sederhana, beda .com, .id, .co.id dan .my.id, serta cara memilihnya.
+- [Cara membuat website untuk usaha, dari nol sampai online.](https://webumkm.my.id/panduan/cara-membuat-website-usaha/): Cara membuat website untuk usaha: menentukan tujuan, menyiapkan isi, memilih antara buat sendiri gratis atau memakai jasa, sampai website online.
+- [Cara memilih jasa pembuatan website tanpa menyesal.](https://webumkm.my.id/panduan/cara-memilih-jasa-pembuatan-website/): Tujuh hal yang perlu diperiksa sebelum memilih jasa pembuatan website: hasil kerja aktif, kepemilikan domain, biaya tahun kedua, admin, dan tanda bahaya.
+- [Aplikasi kasir jadi atau custom, mana yang lebih masuk akal?](https://webumkm.my.id/panduan/aplikasi-kasir-jadi-atau-custom/): Kapan aplikasi kasir langganan sudah cukup, kapan perlu aplikasi kasir custom, dan cara menghitung biaya keduanya selama tiga tahun.

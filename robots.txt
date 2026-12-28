@@ -21,6 +21,14 @@ Allow: /showroom/
 Allow: /layanan/
 Allow: /services/
 Allow: /proyek.json
+# 29 Des 2026: artikel panduan, ikon untuk hasil pencarian, ringkasan untuk mesin AI.
+Allow: /panduan/
+Allow: /llms.txt
+Allow: /favicon.ico
+Allow: /ikon-192.png
+Allow: /apple-touch-icon.png
+Allow: /logo-baqil-studio.jpg
+Allow: /2be05fa6a1931df1fc2885015dd70ec8.txt
 Disallow: /
 
 Sitemap: https://webumkm.my.id/sitemap.xml
