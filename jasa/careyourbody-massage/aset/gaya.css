@@ -57,6 +57,7 @@ legend,.dua label span{font-weight:600;margin-bottom:.8rem;display:block;padding
 .nota{background:var(--malam);border:1px solid #5a4b2e;padding:clamp(1.5rem,2.6vw,2.4rem);position:sticky;top:104px}
 .nota dl{display:grid;gap:.75rem;margin:1.4rem 0;padding-bottom:1.4rem;border-bottom:1px dashed #5a4b2e}
 .nota dl div{display:flex;justify-content:space-between;gap:1.2rem}.nota dt{color:var(--abu)}.nota dd{margin:0;text-align:right}
+.nota dl:not(:has(+.total)){margin-bottom:0}
 .total{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:.4rem 1rem}
 .total b{font:400 clamp(2.2rem,3.6vw,3rem)/1 var(--judul);color:var(--emas-muda);white-space:nowrap}.total s{color:var(--abu);margin-left:auto}
 .nota .tombol{width:100%;margin-top:1.6rem}.kecil{font-size:.95rem;color:var(--abu);margin-top:1rem}
