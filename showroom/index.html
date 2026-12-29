@@ -208,10 +208,45 @@
       }
     </script>
 
-    <script type="module" crossorigin src="/assets/index-BR6LI29i.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-Qm2Gux3V.css">
+    <script type="module" crossorigin src="/assets/index-DFejG0xF.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CwTTCGp5.css">
   </head>
   <body>
     <div id="root"></div>
+  <script>
+      /* Google Analytics. Hanya di alamat resmi. Buntut alamat dan isi pesan WhatsApp sengaja tidak dikirim. */
+      (function () {
+        if (location.hostname !== "webumkm.my.id" || /prerender/.test(location.search)) return;
+        var id = "G-XFMJB1D1Y8", q = new URLSearchParams(location.search), s = new URLSearchParams(), r = "";
+        window.dataLayer = window.dataLayer || [];
+        function g() { dataLayer.push(arguments); }
+        ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term", "gclid"].forEach(function (k) { if (q.get(k)) s.set(k, q.get(k)); });
+        s = s.toString();
+        try { r = document.referrer ? new URL(document.referrer).origin + "/" : ""; } catch (e) {}
+        g("set", { page_location: location.origin + location.pathname + (s ? "?" + s : ""), page_referrer: r, allow_google_signals: false, allow_ad_personalization_signals: false });
+        g("js", new Date());
+        g("config", id);
+        var kini = location.pathname, asli = history.pushState;
+        function pindah() {
+          setTimeout(function () {
+            if (location.pathname === kini) return;
+            var dari = location.origin + kini;
+            kini = location.pathname;
+            g("set", { page_location: location.origin + kini, page_referrer: dari, page_title: document.title });
+            g("event", "page_view");
+          }, 300);
+        }
+        history.pushState = function () { var h = asli.apply(this, arguments); pindah(); return h; };
+        addEventListener("popstate", pindah);
+        document.addEventListener("click", function (e) {
+          var a = e.target.closest && e.target.closest('a[href*="wa.me/"]');
+          if (a) g("event", "klik_whatsapp", { halaman: location.pathname, transport_type: "beacon" });
+        }, true);
+        var j = document.createElement("script");
+        j.async = true;
+        j.src = "https://www.googletagmanager.com/gtag/js?id=" + id;
+        document.head.appendChild(j);
+      })();
+    </script>
   <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "d95b62987a34413bbf4b70810ebc49bb"}'></script></body>
 </html>

@@ -30,6 +30,8 @@ Allow: /ikon-192.png
 Allow: /apple-touch-icon.png
 Allow: /logo-baqil-studio.jpg
 Allow: /2be05fa6a1931df1fc2885015dd70ec8.txt
+# 30 Des 2026
+Allow: /kebijakan-privasi/
 Disallow: /
 
 Sitemap: https://webumkm.my.id/sitemap.xml
