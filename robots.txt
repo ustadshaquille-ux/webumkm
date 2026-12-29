@@ -4,6 +4,7 @@
 User-agent: *
 Allow: /$
 Allow: /assets/
+Allow: /fonts/
 Allow: /projects/
 Allow: /favicon.svg
 Allow: /handshake
