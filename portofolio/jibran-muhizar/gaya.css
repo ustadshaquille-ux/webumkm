@@ -47,7 +47,9 @@ table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,t
 .kerja h2{margin-bottom:clamp(32px,4vw,56px)}ol{list-style:none;padding:0}ol li{display:grid;grid-template-columns:132px 1fr auto;gap:8px 32px;align-items:center;padding:20px 0;border-top:1px solid #c9d6d5}
 .logo{width:132px;height:72px;display:grid;place-items:center;overflow:hidden;background:#f1f5f4;padding:10px}.logo img{width:auto;max-width:100%;max-height:52px;object-fit:contain;mix-blend-mode:multiply}.logo.gelap{background:#0a0a0a}.logo.gelap img{mix-blend-mode:normal}
 ol h3{font-size:clamp(20px,2vw,28px)}time{font-variant-numeric:tabular-nums;color:#46656a}
-.bisa{display:grid;grid-template-columns:2fr 1fr 1fr;gap:32px 64px;margin-top:clamp(48px,5vw,80px)}.bisa p{margin-top:6px;max-width:52ch}
+.ubin{list-style:none;padding:0;margin-top:14px;display:flex;gap:10px}.ubin li{width:84px;height:80px;border-radius:20px;background:#fff;border:1px solid #c9d6d5;display:grid;place-items:center}.ubin img{width:auto;max-width:62px;max-height:50px}.ubin img[src*=canva]{max-height:58px}
+@media(max-width:1180px){.bisa{grid-template-columns:auto 1fr!important}.bisa>div:first-child{grid-column:1/-1}}
+.bisa{display:grid;grid-template-columns:1fr auto auto;gap:32px 64px;margin-top:clamp(48px,5vw,80px)}.bisa p{margin-top:6px;max-width:52ch}
 .akhir h2{max-width:11ch;font-size:clamp(38px,8.4vw,136px)}.kontak{display:flex;flex-wrap:wrap;gap:12px 36px;align-items:center;margin-top:clamp(48px,7vw,104px)}.kontak a{min-height:48px;display:flex;align-items:center;text-decoration:none;font-size:20px}.kontak .utama{background:#fff;color:var(--tinta);font-weight:700;padding:0 32px;border-radius:99px;min-height:60px}
 dialog{width:100%;height:100%;max-width:none;max-height:none;border:0;background:rgba(4,16,19,.95);color:#fff;padding:0}dialog::backdrop{background:none}dialog[open]{display:grid;place-items:center}
 .isi img{width:auto;max-width:92vw;max-height:84svh}.isi iframe{border:0;height:min(84svh,960px);aspect-ratio:9/16;max-width:94vw;background:#000;display:block}
@@ -58,7 +60,7 @@ dialog{width:100%;height:100%;max-width:none;max-height:none;border:0;background
  body{font-size:17px}nav{display:none}header{gap:12px}
  .awal{min-height:0;padding-top:84px;grid-template:auto auto/minmax(0,1fr) 47vw;column-gap:12px}h1{grid-area:1/1/2/3;font-size:18.4vw}
  .intro{grid-area:2/1;margin:22px 0 32px;font-size:clamp(16px,4.3vw,26px)}.intro a{padding:0 22px}.orang{grid-area:2/2;margin:18px -8px 0 0}
- .kepala{grid-template-columns:1fr}.akun,.media,.bisa,.susun{grid-template-columns:1fr}
+ .kepala{grid-template-columns:1fr}.akun,.media,.susun{grid-template-columns:1fr}.bisa{grid-template-columns:minmax(0,1fr)!important}.ubin li{width:76px;height:72px;border-radius:18px}.ubin img{max-width:56px}
  .feed{grid-template-columns:repeat(3,1fr);gap:3px;margin-inline:calc(var(--t)*-1)}
  .deret,.lima,.empat{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:8px;margin-inline:calc(var(--t)*-1);padding-inline:var(--t);scroll-padding-inline:var(--t);scrollbar-width:none}
  .deret{margin-top:20px;align-items:flex-start}.deret .k,.deret .k:nth-child(n+5){flex:0 0 46vw;scroll-snap-align:start}.deret .k:nth-child(n+5){flex-basis:54.5vw}
