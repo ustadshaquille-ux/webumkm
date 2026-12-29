@@ -105,6 +105,21 @@
     lb.querySelector('[data-lb-prev]').addEventListener('click', function () { show(idx - 1) })
     lb.querySelector('[data-lb-next]').addEventListener('click', function () { show(idx + 1) })
     lb.addEventListener('click', function (e) { if (e.target === lb) close() })
+    /* geser kiri/kanan di HP; dua jari (zoom) diabaikan */
+    var sx = null
+    var sy = 0
+    lb.addEventListener('touchstart', function (e) {
+      sx = e.touches.length === 1 ? e.touches[0].clientX : null
+      sy = e.touches[0].clientY
+    }, { passive: true })
+    lb.addEventListener('touchend', function (e) {
+      if (sx === null) return
+      var dx = e.changedTouches[0].clientX - sx
+      var dy = e.changedTouches[0].clientY - sy
+      sx = null
+      if (window.visualViewport && window.visualViewport.scale > 1.05) return
+      if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.5) show(idx + (dx < 0 ? 1 : -1))
+    }, { passive: true })
     document.addEventListener('keydown', function (e) {
       if (lb.hidden) return
       if (e.key === 'Escape') close()
