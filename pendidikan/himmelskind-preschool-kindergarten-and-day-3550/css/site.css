@@ -318,11 +318,6 @@ button { font: inherit; }
 
 /* ---------- about ---------- */
 .name-block { display: flex; flex-wrap: wrap; align-items: center; gap: 48px 72px; }
-.name-split { flex: 1 1 420px; display: flex; align-items: center; justify-content: center; gap: 14px; }
-.name-word { background: var(--tint); color: var(--ink); border-radius: 36px; padding: 28px 26px; text-align: center; flex: 1 1 0; max-width: 240px; }
-.name-word b { display: block; font-family: var(--font-head); font-size: clamp(36px, 4vw, 56px); font-weight: 700; line-height: 1; }
-.name-word span { display: block; font-weight: 800; font-size: 20px; margin-top: 8px; color: var(--navy); }
-.name-plus { font-family: var(--font-head); font-size: 48px; color: var(--sun-d); font-weight: 700; }
 .name-copy { flex: 1 1 440px; }
 .name-copy .h2 { margin-top: 0; }
 .value-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; }
@@ -541,8 +536,6 @@ textarea.fld { resize: vertical; }
   .cta-actions .btn { flex: 1 1 100%; }
   .lightbox { padding: 70px 12px; }
   .lb-prev, .lb-next { top: auto; bottom: 14px; transform: none; }
-  .name-word { padding: 20px 12px; border-radius: 26px; }
-  .name-plus { font-size: 32px; }
   .nf-num { font-size: 88px; }
   .contact-form .btn { align-self: stretch; }
   .pk-opt { min-width: 0; }
@@ -639,7 +632,7 @@ textarea.fld { resize: vertical; }
 .name-block { align-items: flex-start; }
 .name-side { flex: 1 1 420px; min-width: 0; }
 .name-copy { min-width: 0; }
-.name-quote { margin: 28px 0 0; background: #FDE6EC; border-radius: var(--r-lg); padding: 30px 32px; font-family: var(--font-head); font-weight: 500; font-size: clamp(20px, 1.8vw, 24px); line-height: 1.45; }
+.name-quote { margin: 0; background: #FDE6EC; border-radius: var(--r-lg); padding: 30px 32px; font-family: var(--font-head); font-weight: 500; font-size: clamp(20px, 1.8vw, 24px); line-height: 1.45; }
 .name-quote svg { display: block; margin-bottom: 14px; }
 
 .vision { background: var(--sky); border-radius: var(--r-xl); padding: clamp(32px, 5vw, 72px); }
